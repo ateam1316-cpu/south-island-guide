@@ -863,6 +863,256 @@
           ]
         }
       ]
+    },
+    "a25-name": {
+      "query": "Takapo Regional Park, New Zealand",
+      "checkedAt": "2026-12-29T12:21:26.897232+00:00",
+      "items": [
+        {
+          "osm_type": "relation",
+          "osm_id": 18922454,
+          "lat": "-44.0049276",
+          "lon": "170.5079189",
+          "category": "boundary",
+          "type": "protected_area",
+          "name": "Takapō Regional Park",
+          "display_name": "Takapō Regional Park, Lake Tekapo, Mackenzie District, Canterbury, New Zealand / Aotearoa",
+          "address": {
+            "protected_area": "Takapō Regional Park",
+            "village": "Lake Tekapo",
+            "county": "Mackenzie District",
+            "state": "Canterbury",
+            "ISO3166-2-lvl4": "NZ-CAN",
+            "country": "New Zealand / Aotearoa",
+            "country_code": "nz"
+          },
+          "boundingbox": [
+            "-44.0150806",
+            "-43.9947494",
+            "170.4961371",
+            "170.5120037"
+          ]
+        }
+      ]
+    },
+    "a52-point": {
+      "query": "Eely Point, Wanaka, New Zealand",
+      "checkedAt": "2026-12-29T12:21:28.330418+00:00",
+      "items": [
+        {
+          "osm_type": "node",
+          "osm_id": 5651979366,
+          "lat": "-44.6803592",
+          "lon": "169.1194562",
+          "category": "natural",
+          "type": "cape",
+          "name": "Eely Point",
+          "display_name": "Eely Point, Peninsula Bay, Wānaka, Queenstown-Lakes District, Otago, 9305, New Zealand / Aotearoa",
+          "address": {
+            "cape": "Eely Point",
+            "suburb": "Peninsula Bay",
+            "town": "Wānaka",
+            "county": "Queenstown-Lakes District",
+            "state": "Otago",
+            "ISO3166-2-lvl4": "NZ-OTA",
+            "postcode": "9305",
+            "country": "New Zealand / Aotearoa",
+            "country_code": "nz"
+          },
+          "boundingbox": [
+            "-44.6804092",
+            "-44.6803092",
+            "169.1194062",
+            "169.1195062"
+          ]
+        }
+      ]
+    },
+    "a54-beach": {
+      "query": "Lake Hawea Beach, New Zealand",
+      "checkedAt": "2026-12-29T12:21:29.941931+00:00",
+      "items": []
+    },
+    "a54-capell": {
+      "query": "Capell Avenue, Lake Hawea, New Zealand",
+      "checkedAt": "2026-12-29T12:21:31.621720+00:00",
+      "items": [
+        {
+          "osm_type": "way",
+          "osm_id": 217327376,
+          "lat": "-44.6105646",
+          "lon": "169.2602191",
+          "category": "highway",
+          "type": "tertiary",
+          "name": "Capell Avenue",
+          "display_name": "Capell Avenue, Lake Hāwea, Queenstown-Lakes District, Otago, New Zealand / Aotearoa",
+          "address": {
+            "road": "Capell Avenue",
+            "town": "Lake Hāwea",
+            "county": "Queenstown-Lakes District",
+            "state": "Otago",
+            "ISO3166-2-lvl4": "NZ-OTA",
+            "country": "New Zealand / Aotearoa",
+            "country_code": "nz"
+          },
+          "boundingbox": [
+            "-44.6115844",
+            "-44.6103981",
+            "169.2556260",
+            "169.2646331"
+          ]
+        },
+        {
+          "osm_type": "way",
+          "osm_id": 89356375,
+          "lat": "-44.6125161",
+          "lon": "169.2648225",
+          "category": "highway",
+          "type": "residential",
+          "name": "Capell Avenue",
+          "display_name": "Capell Avenue, Lake Hāwea, Queenstown-Lakes District, Otago, New Zealand / Aotearoa",
+          "address": {
+            "road": "Capell Avenue",
+            "town": "Lake Hāwea",
+            "county": "Queenstown-Lakes District",
+            "state": "Otago",
+            "ISO3166-2-lvl4": "NZ-OTA",
+            "country": "New Zealand / Aotearoa",
+            "country_code": "nz"
+          },
+          "boundingbox": [
+            "-44.6134938",
+            "-44.6115844",
+            "169.2645704",
+            "169.2649062"
+          ]
+        }
+      ]
+    },
+    "f20-zone": {
+      "query": "Lakeside Drive, Lake Tekapo, New Zealand",
+      "checkedAt": "2026-12-29T12:21:33.159080+00:00",
+      "items": [
+        {
+          "osm_type": "way",
+          "osm_id": 26258301,
+          "lat": "-44.0013835",
+          "lon": "170.4704226",
+          "category": "highway",
+          "type": "residential",
+          "name": "Lakeside Drive",
+          "display_name": "Lakeside Drive, Station Bay, Lake Tekapo, Mackenzie District, Canterbury, New Zealand / Aotearoa",
+          "address": {
+            "road": "Lakeside Drive",
+            "neighbourhood": "Station Bay",
+            "village": "Lake Tekapo",
+            "county": "Mackenzie District",
+            "state": "Canterbury",
+            "ISO3166-2-lvl4": "NZ-CAN",
+            "country": "New Zealand / Aotearoa",
+            "country_code": "nz"
+          },
+          "boundingbox": [
+            "-44.0027233",
+            "-44.0010131",
+            "170.4666402",
+            "170.4737478"
+          ]
+        },
+        {
+          "osm_type": "way",
+          "osm_id": 403679568,
+          "lat": "-43.9951127",
+          "lon": "170.4619399",
+          "category": "highway",
+          "type": "residential",
+          "name": "Lakeside Drive",
+          "display_name": "Lakeside Drive, Lake Tekapo, Mackenzie District, Canterbury, New Zealand / Aotearoa",
+          "address": {
+            "road": "Lakeside Drive",
+            "village": "Lake Tekapo",
+            "county": "Mackenzie District",
+            "state": "Canterbury",
+            "ISO3166-2-lvl4": "NZ-CAN",
+            "country": "New Zealand / Aotearoa",
+            "country_code": "nz"
+          },
+          "boundingbox": [
+            "-43.9954636",
+            "-43.9948022",
+            "170.4615016",
+            "170.4624094"
+          ]
+        }
+      ]
+    },
+    "f31-marina": {
+      "query": "3 Sugar Lane, Queenstown, New Zealand",
+      "checkedAt": "2026-12-29T12:21:34.885737+00:00",
+      "items": [
+        {
+          "osm_type": "node",
+          "osm_id": 8597453931,
+          "lat": "-45.0179586",
+          "lon": "168.7170832",
+          "category": "place",
+          "type": "house",
+          "name": "",
+          "display_name": "3, Sugar Lane, Frankton, Queenstown-Lakes District, Otago, 9300, New Zealand / Aotearoa",
+          "address": {
+            "house_number": "3",
+            "road": "Sugar Lane",
+            "suburb": "Frankton",
+            "county": "Queenstown-Lakes District",
+            "state": "Otago",
+            "ISO3166-2-lvl4": "NZ-OTA",
+            "postcode": "9300",
+            "country": "New Zealand / Aotearoa",
+            "country_code": "nz"
+          },
+          "boundingbox": [
+            "-45.0180086",
+            "-45.0179086",
+            "168.7170332",
+            "168.7171332"
+          ]
+        }
+      ]
+    },
+    "f68-address": {
+      "query": "94 McAdam Drive, Jacks Point, New Zealand",
+      "checkedAt": "2026-12-29T12:21:36.474584+00:00",
+      "items": [
+        {
+          "osm_type": "node",
+          "osm_id": 5633862065,
+          "lat": "-45.0768113",
+          "lon": "168.7402958",
+          "category": "place",
+          "type": "house",
+          "name": "",
+          "display_name": "94, McAdam Drive, Homestead Bay, Hanleys Farm, Queenstown, Queenstown-Lakes District, Otago, 9371, New Zealand / Aotearoa",
+          "address": {
+            "house_number": "94",
+            "road": "McAdam Drive",
+            "quarter": "Homestead Bay",
+            "suburb": "Hanleys Farm",
+            "town": "Queenstown",
+            "county": "Queenstown-Lakes District",
+            "state": "Otago",
+            "ISO3166-2-lvl4": "NZ-OTA",
+            "postcode": "9371",
+            "country": "New Zealand / Aotearoa",
+            "country_code": "nz"
+          },
+          "boundingbox": [
+            "-45.0768613",
+            "-45.0767613",
+            "168.7402458",
+            "168.7403458"
+          ]
+        }
+      ]
     }
   }
 }
