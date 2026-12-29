@@ -51,13 +51,14 @@ with sync_playwright() as p:
  page.locator('.plan-card').first.get_by_label('Personal notes',exact=True).fill('<img src=x onerror=alert(1)>');page.locator('#plan-name').click()
  page.locator('.plan-card').first.get_by_role('button',name='Down',exact=True).click();assert page.locator('.plan-card').first.inner_text().find('Fantail')>=0
  page.set_viewport_size({'width':1440,'height':1400});page.locator('.plan-card').first.scroll_into_view_if_needed();page.locator('.plan-card').first.get_by_role('button',name='Drag to reorder').drag_to(page.locator('.plan-card').nth(1));assert page.locator('.plan-card').first.inner_text().find('Thunder')>=0
- page.set_viewport_size({'width':390,'height':1450});page.locator('.plan-card').first.scroll_into_view_if_needed()
+ page.set_viewport_size({'width':390,'height':1450});page.locator('.plan-card').first.evaluate('(e)=>window.scrollTo(0,e.getBoundingClientRect().top+scrollY-120)')
+ page.wait_for_function('document.querySelectorAll(".plan-card")[1].getBoundingClientRect().top+35 < innerHeight-100')
  handle=page.locator('.plan-card').first.get_by_role('button',name='Drag to reorder').bounding_box();target=page.locator('.plan-card').nth(1).bounding_box()
  cdp=context.new_cdp_session(page);x=handle['x']+handle['width']/2;y=handle['y']+handle['height']/2;end=target['y']+35
  cdp.send('Input.dispatchTouchEvent',{'type':'touchStart','touchPoints':[{'x':x,'y':y}]})
  for step in range(1,9):cdp.send('Input.dispatchTouchEvent',{'type':'touchMove','touchPoints':[{'x':x,'y':y+(end-y)*step/8}]})
  cdp.send('Input.dispatchTouchEvent',{'type':'touchEnd','touchPoints':[]})
- assert page.locator('.plan-card').first.inner_text().find('Fantail')>=0
+ page.wait_for_function('document.querySelector(".plan-card").textContent.includes("Fantail")')
  # Restore order for the cross-day backup checks.
  page.locator('.plan-card').first.get_by_role('button',name='Down',exact=True).click()
  page.get_by_role('button',name='＋ Add day',exact=True).click();page.locator('.plan-card').first.get_by_label('Move to another day',exact=True).select_option(index=1);assert page.locator('.plan-day').nth(1).locator('.plan-card').count()==1
