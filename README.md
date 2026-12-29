@@ -5,6 +5,7 @@
 - [網站首頁](https://ateam1316-cpu.github.io/south-island-guide/)
 - [景點圖鑑](https://ateam1316-cpu.github.io/south-island-guide/attractions/)
 - [美食指南](https://ateam1316-cpu.github.io/south-island-guide/food/)
+- [景點美食互動地圖](https://ateam1316-cpu.github.io/south-island-guide/map/)
 - [16 天範例行程](https://ateam1316-cpu.github.io/south-island-guide/itinerary/)
 - [互動行程編輯器](https://ateam1316-cpu.github.io/south-island-guide/planner/)
 
@@ -17,6 +18,16 @@
 ## 更新景點與美食頁面
 
 修改公開 JSON 後，執行 `python scripts/build-catalog.py` 重建兩頁；不需要私人 PDF。`data/catalog-notes.json` 保存原指南補充說明。頁面預設顯示精選，搜尋及條件篩選涵蓋完整資料，網址可使用 `?area=cook` 等地區參數，搭配穩定的景點／美食錨點。
+
+## 共用互動地圖
+
+地圖將 62 處景點與 70 筆飲食選擇放在同一畫面，可按 13 個地區、類型及關鍵字篩選。相近或相同位置會合併成數字標記；點選可查看名單與完整介紹，再加入既有行程。網址支援 `map/?area=cook` 或 `map/?place=f16`。
+
+`data/map-points.json` 是輕量的位置資料庫，以 `catalogId` 連結原介紹；`data/map-location-selections.json` 保存逐筆審閱的 OpenStreetMap 參考 ID 或公開地址結果。景區、步道路段、餐車停靠道路及僅核對地址的標記都有精度與提醒，不將範圍中心誤稱為停車入口。
+
+位置資料只在建置時取得並快取，瀏覽網站不會呼叫地址查詢服務。底圖使用 OpenStreetMap 標準圖磚，依使用者當下視窗載入，保留可見歸屬與瀏覽器快取；不預抓離線圖磚。底圖暫時無法連線時，位置名單、介紹與加入行程仍可使用。沒有 API 金鑰、付費地圖方案、登入或使用者定位要求。
+
+Leaflet 1.9.4 已隨站台保存，授權見 `assets/vendor/leaflet/LICENSE`。OSM 衍生位置資料依 ODbL-1.0 提供，見 `data/MAP-LICENSE.md`。更新已審閱位置後執行 `python scripts/build-map-points.py`；更新導覽與靜態檔版本可執行 `python scripts/update-map-navigation.py`。
 
 ## 編輯與保存
 

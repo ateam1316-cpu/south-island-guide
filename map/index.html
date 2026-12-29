@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#173e3b">
+  <meta name="description" content="在同一張互動地圖查看紐西蘭南島景點與美食，依地區篩選、閱讀介紹，並加入自己的行程。">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <link rel="canonical" href="https://ateam1316-cpu.github.io/south-island-guide/map/">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/site.css?v=map-v1">
+  <link rel="stylesheet" href="../assets/vendor/leaflet/leaflet.css?v=1.9.4">
+  <link rel="stylesheet" href="../assets/map.css?v=map-v1">
+  <script defer src="../assets/site.js?v=map-v1"></script>
+  <script defer src="../assets/vendor/leaflet/leaflet.js?v=1.9.4"></script>
+  <script defer src="../assets/map.js?v=map-v1"></script>
+  <title>景點美食互動地圖｜紐西蘭南島慢旅行</title>
+</head>
+<body data-page="map">
+  <a class="skip" href="#map-results">跳至地點名單</a>
+  <header class="site-header"><div class="header-inner"><a class="brand" href="../"><span class="brand-mark" aria-hidden="true">△</span><span>南島慢旅行<small>SOUTH ISLAND, SLOWLY</small></span></a><nav aria-label="主要導覽"><a href="../attractions/">景點圖鑑</a><a href="../food/">美食指南</a><a href="../map/" aria-current="page">互動地圖</a><a href="../itinerary/">範例行程</a><a href="../planner/">編輯行程</a></nav></div></header>
+  <main id="main" class="map-page">
+    <div class="map-heading"><div><p class="eyebrow">EXPLORE TOGETHER</p><h1>把景點與美食，放在同一張地圖。</h1></div><a class="map-plan-link" href="../planner/">我的行程 →</a></div>
+    <section class="map-toolbar" aria-label="地圖搜尋與篩選">
+      <label class="map-area-field">選擇地區<select id="map-area"><option value="">全部地區</option></select></label>
+      <label class="map-search-field">搜尋地點<input id="map-search" type="search" placeholder="中文、英文或店名" autocomplete="off"></label>
+      <div class="map-types" role="group" aria-label="地點類型"><label><input id="map-attractions" type="checkbox" checked><span class="legend-icon attraction" aria-hidden="true">景</span>景點</label><label><input id="map-foods" type="checkbox" checked><span class="legend-icon food" aria-hidden="true">食</span>美食</label></div>
+      <button id="map-fit" class="button" type="button">顯示全部結果</button>
+    </section>
+    <div class="map-status-row"><p id="map-count" role="status" aria-live="polite">正在載入地點…</p><span>數字標記表示多個相近地點，點一下可選擇。</span><a class="map-provider-credit" href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">© OpenStreetMap contributors</a></div>
+    <div class="map-workspace">
+      <div class="map-canvas-wrap"><div id="travel-map" aria-label="景點與美食互動地圖" tabindex="0"></div><div id="map-load-error" class="map-load-error" role="status" hidden><p>底圖暫時無法載入，標記與地點名單仍可使用。</p><button id="map-retry-tiles" type="button">重試底圖</button></div><div id="map-loading" class="map-loading">正在準備地圖…</div></div>
+      <aside id="map-results" class="map-sidebar" aria-label="地點介紹與名單" tabindex="-1"><div class="map-panel-heading"><h2 id="map-panel-title" tabindex="-1">地點名單</h2><button id="map-back" class="text-button" type="button" hidden>回名單</button></div><div id="map-panel-content" class="map-panel-content"><p class="map-empty">載入後可點地圖標記或名單查看介紹。</p></div><div id="map-panel-actions" class="map-panel-actions" hidden></div></aside>
+    </div>
+    <div class="map-bottom-note"><p id="map-data-note">地圖供行程位置比較；步道入口、車位與餐車位置以現場及官方資訊為準。</p><a href="https://www.openstreetmap.org/fixthemap" target="_blank" rel="noopener noreferrer">回報底圖問題 ↗</a></div>
+    <noscript><p class="error-panel">互動地圖需要 JavaScript。仍可使用<a href="../attractions/">景點圖鑑</a>與<a href="../food/">美食指南</a>。</p></noscript>
+  </main>
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+</body>
+</html>

@@ -1,0 +1,608 @@
+{
+  "schemaVersion": 1,
+  "note": "Reviewed references only; area/track/address pins are explicitly qualified in the map introduction. No coordinates are invented.",
+  "locations": {
+    "f01": {
+      "osm": "node/2549289285",
+      "precision": "point"
+    },
+    "f02": {
+      "osm": "way/291458845",
+      "precision": "point"
+    },
+    "f03": {
+      "osm": "way/316619837",
+      "precision": "point"
+    },
+    "f04": {
+      "osm": "node/2549289283",
+      "precision": "point"
+    },
+    "f05": {
+      "osm": "node/5257002743",
+      "precision": "point"
+    },
+    "f07": {
+      "osm": "node/5257055142",
+      "precision": "point"
+    },
+    "f08": {
+      "osm": "way/353704798",
+      "precision": "point"
+    },
+    "f09": {
+      "osm": "node/5623609200",
+      "precision": "point"
+    },
+    "f10": {
+      "osm": "way/88259125",
+      "precision": "point"
+    },
+    "f11": {
+      "osm": "relation/13640791",
+      "precision": "point"
+    },
+    "f12": {
+      "osm": "node/8386537926",
+      "precision": "point"
+    },
+    "f13": {
+      "osm": "way/269027500",
+      "precision": "point"
+    },
+    "f14": {
+      "osm": "node/4433180636",
+      "precision": "point"
+    },
+    "f15": {
+      "osm": "node/4433180637",
+      "precision": "point"
+    },
+    "f16": {
+      "osm": "node/3225854170",
+      "precision": "point"
+    },
+    "f17": {
+      "osm": "way/1018434773",
+      "precision": "point"
+    },
+    "f18": {
+      "osm": "way/1018434758",
+      "precision": "point"
+    },
+    "f19": {
+      "osm": "node/5262768634",
+      "precision": "point"
+    },
+    "f21": {
+      "osm": "node/13449450397",
+      "precision": "point"
+    },
+    "f22": {
+      "osm": "way/541462712",
+      "precision": "point"
+    },
+    "f23": {
+      "osm": "way/704234048",
+      "precision": "point"
+    },
+    "f24": {
+      "osm": "way/90273167",
+      "precision": "point"
+    },
+    "f25": {
+      "osm": "way/90273165",
+      "precision": "point"
+    },
+    "f26": {
+      "osm": "node/13380426201",
+      "precision": "point"
+    },
+    "f27": {
+      "osm": "node/4610359094",
+      "precision": "point"
+    },
+    "f29": {
+      "osm": "way/383955536",
+      "precision": "point"
+    },
+    "f30": {
+      "osm": "node/5874604385",
+      "precision": "point"
+    },
+    "f33": {
+      "osm": "node/12145073040",
+      "precision": "point"
+    },
+    "f34": {
+      "osm": "node/13724474328",
+      "precision": "point"
+    },
+    "f35": {
+      "osm": "node/12145073032",
+      "precision": "point"
+    },
+    "f36": {
+      "osm": "node/12145131016",
+      "precision": "point"
+    },
+    "f37": {
+      "osm": "node/12145072930",
+      "precision": "point"
+    },
+    "f38": {
+      "osm": "way/618753816",
+      "precision": "point"
+    },
+    "f39": {
+      "osm": "way/237661672",
+      "precision": "point"
+    },
+    "f40": {
+      "osm": "node/4780200721",
+      "precision": "point"
+    },
+    "f41": {
+      "osm": "node/336415647",
+      "precision": "point"
+    },
+    "f42": {
+      "osm": "node/4595260291",
+      "precision": "point"
+    },
+    "f43": {
+      "osm": "node/4595323090",
+      "precision": "point"
+    },
+    "f44": {
+      "osm": "node/5100432821",
+      "precision": "point"
+    },
+    "f45": {
+      "osm": "node/5573100522",
+      "precision": "point"
+    },
+    "f46": {
+      "osm": "node/10610387206",
+      "precision": "point"
+    },
+    "f47": {
+      "osm": "node/8912827729",
+      "precision": "point"
+    },
+    "f48": {
+      "osm": "node/4865632321",
+      "precision": "point"
+    },
+    "f49": {
+      "address": "f49",
+      "index": 0,
+      "precision": "address",
+      "note": "先依原指南的 88 Beach Street／Steamer Wharf 地址範圍標示；同名商家亦有舊地址資料，請以店家官方資訊確認現址。"
+    },
+    "f50": {
+      "osm": "node/4780411921",
+      "precision": "point"
+    },
+    "f51": {
+      "osm": "node/11505214669",
+      "precision": "point"
+    },
+    "f52": {
+      "osm": "node/776040308",
+      "precision": "point"
+    },
+    "f54": {
+      "osm": "node/776040915",
+      "precision": "point"
+    },
+    "f56": {
+      "osm": "node/10600420007",
+      "precision": "point"
+    },
+    "f57": {
+      "osm": "node/13447198793",
+      "precision": "point"
+    },
+    "f58": {
+      "osm": "node/4839328388",
+      "precision": "point"
+    },
+    "f59": {
+      "osm": "node/2553115471",
+      "precision": "point"
+    },
+    "f61": {
+      "osm": "node/10015189996",
+      "precision": "point"
+    },
+    "f62": {
+      "osm": "node/9903735907",
+      "precision": "point"
+    },
+    "f63": {
+      "osm": "node/9182507017",
+      "precision": "point"
+    },
+    "f64": {
+      "osm": "node/6469057385",
+      "precision": "point"
+    },
+    "f65": {
+      "osm": "way/401605122",
+      "precision": "point"
+    },
+    "f69": {
+      "address": "f69",
+      "index": 0,
+      "precision": "address",
+      "note": "依原指南的 221 Kent Street 地址定位，咖啡餐廳與火車營運須分別確認。"
+    },
+    "f70": {
+      "osm": "node/12018616297",
+      "precision": "point",
+      "note": "標記為 Queenstown Airport 航廈內店點，安檢前後位置與營業狀態請先確認。"
+    },
+    "a01": {
+      "osm": "relation/17061724",
+      "precision": "area",
+      "note": "標記為魯阿塔尼瓦湖區示意，不是停車位；請依公眾湖岸入口導航。"
+    },
+    "a02": {
+      "osm": "way/88259127",
+      "precision": "point"
+    },
+    "a03": {
+      "osm": "way/697948856",
+      "precision": "point"
+    },
+    "a04": {
+      "osm": "node/10666159406",
+      "precision": "point"
+    },
+    "a05": {
+      "osm": "way/551986431",
+      "precision": "area",
+      "note": "標記代表 Twizel River Track 的步道範圍，近鎮入口請依 SH8 指標與原介紹核對。"
+    },
+    "a06": {
+      "osm": "relation/2900116",
+      "precision": "area",
+      "note": "標記為歐豪湖區示意；公共湖岸與停車入口分散，請依原介紹選入口。"
+    },
+    "a07": {
+      "osm": "way/387487922",
+      "precision": "point"
+    },
+    "a08": {
+      "osm": "way/403387369",
+      "precision": "area",
+      "note": "標記代表黏土峭壁地貌區，車輛入口與短走起點請依導航及租車道路限制確認。"
+    },
+    "a09": {
+      "osm": "node/4118965089",
+      "precision": "point"
+    },
+    "a10": {
+      "osm": "node/4773885821",
+      "precision": "point"
+    },
+    "a11": {
+      "osm": "way/316619837",
+      "precision": "point"
+    },
+    "a12": {
+      "osm": "relation/22449587",
+      "precision": "area",
+      "note": "標記為班摩半島步道路線範圍，不是登山口；停車起點請依原介紹與官方資料確認。"
+    },
+    "a13": {
+      "osm": "node/4632876221",
+      "precision": "point",
+      "note": "標記為原指南建議的集合飯店，實際觀星集合地點與時間以訂單為準。"
+    },
+    "a14": {
+      "osm": "way/1018710655",
+      "precision": "point",
+      "note": "標記位在 White Horse Hill 公共停車區，步道開放與收費以 DOC 及現場公告為準。"
+    },
+    "a15": {
+      "osm": "way/1018710655",
+      "precision": "point",
+      "note": "從 White Horse Hill 停車區起走的短版路線；從村落出發是另一種走法。"
+    },
+    "a16": {
+      "osm": "way/697993014",
+      "precision": "point",
+      "note": "標記位在 Blue Lakes／Tasman Valley 停車區，觀景台與湖岸步道仍需步行。"
+    },
+    "a17": {
+      "osm": "way/403386429",
+      "precision": "area",
+      "note": "標記為 Glencoe 步道範圍；實際起點在 Hermitage 後方，請依現場指標。"
+    },
+    "a18": {
+      "osm": "relation/6630107",
+      "precision": "area",
+      "note": "標記為森林環線範圍，起點與公眾停車請依 Mount Cook Public Shelter 周邊資訊確認。"
+    },
+    "a19": {
+      "osm": "way/255279427",
+      "precision": "point"
+    },
+    "a20": {
+      "osm": "way/458200971",
+      "precision": "area",
+      "note": "標記為 Red Tarns 步道路段，不是停車入口；此路線有明顯爬升。"
+    },
+    "a21": {
+      "osm": "way/88254064",
+      "precision": "point"
+    },
+    "a22": {
+      "osm": "way/541462712",
+      "precision": "point"
+    },
+    "a23": {
+      "osm": "way/1588474249",
+      "precision": "point"
+    },
+    "a24": {
+      "osm": "way/102007584",
+      "precision": "area",
+      "note": "標記代表 Cowans Hill 步道的一段；從 Hamilton Drive 公眾入口進入，依現場指標選路線。"
+    },
+    "a26": {
+      "osm": "way/704226842",
+      "precision": "area",
+      "note": "以 Lake Alexandrina 南端營地周邊作為代表位置；Lake McGregor 是另一處湖泊。"
+    },
+    "a30": {
+      "osm": "way/30490708",
+      "precision": "area",
+      "note": "以 Jardine Park 作為半島代表點；雕塑步道與其他湖岸入口請另依原介紹選擇。"
+    },
+    "a31": {
+      "osm": "relation/5716936",
+      "precision": "area",
+      "note": "標記為 Lake Tewa 湖區範圍，公共步行與餐廳入口需依現場指標確認。"
+    },
+    "a33": {
+      "osm": "way/8109260",
+      "precision": "area",
+      "note": "標記代表 Lake Hayes 湖區，不是北端停車入口；北岸請走開放路段並確認橋梁公告。"
+    },
+    "a35": {
+      "osm": "way/30473059",
+      "precision": "area",
+      "note": "以 Queenstown Gardens 作為花園與市中心湖岸的代表位置；碼頭與商街是其他停靠點。"
+    },
+    "a36": {
+      "osm": "way/30471675",
+      "precision": "point"
+    },
+    "a37": {
+      "osm": "node/10976528619",
+      "precision": "point"
+    },
+    "a38": {
+      "osm": "node/10976528618",
+      "precision": "point"
+    },
+    "a39": {
+      "osm": "way/255369766",
+      "precision": "area",
+      "note": "標記為 Bobs Cove 步道路段，停車、湖岸與上坡展望點是不同位置。"
+    },
+    "a40": {
+      "osm": "way/274971974",
+      "precision": "point"
+    },
+    "a41": {
+      "osm": "way/442156629",
+      "precision": "point"
+    },
+    "a42": {
+      "osm": "way/300994940",
+      "precision": "area",
+      "note": "標記為 Lake Dispute 步道範圍；公路入口與公共停車區請另對照原介紹。"
+    },
+    "a43": {
+      "osm": "node/10156180723",
+      "precision": "point"
+    },
+    "a44": {
+      "osm": "way/1289096084",
+      "precision": "area",
+      "note": "以 Glenorchy Wharf 作為代表點，潟湖環線另由現場步道指標進入。"
+    },
+    "a45": {
+      "osm": "way/244432430",
+      "precision": "point",
+      "note": "標記為 Routeburn Shelter 起登區；請只選自然短環線，不把多日步道當短走。"
+    },
+    "a47": {
+      "osm": "node/3475246410",
+      "precision": "area",
+      "note": "標記為 Kawarau Bridge 一帶的河谷起點，Gibbston River Trail 延伸路線請依官方資訊。"
+    },
+    "a48": {
+      "osm": "node/3475246410",
+      "precision": "point"
+    },
+    "a51": {
+      "osm": "node/4396809376",
+      "precision": "point",
+      "note": "以 That Wānaka Tree 作為湖畔代表點；Waterfall Creek 與其他湖岸段另依原介紹選擇。"
+    },
+    "a53": {
+      "osm": "relation/10865944",
+      "precision": "area",
+      "note": "標記為 Glendhu Bay 公共保留地範圍，請依日間湖岸入口停車。"
+    },
+    "a54": {
+      "address": "a54-capell",
+      "index": 0,
+      "precision": "approach",
+      "note": "以 Capell Avenue 湖側道路作為城鎮湖岸的參考位置，並非指定停車位；請使用公眾湖岸入口。"
+    },
+    "a55": {
+      "osm": "node/2830853527",
+      "precision": "area",
+      "note": "標記為 Diamond Lake 步道位置，停車區與上方展望路線請依官方指標。"
+    },
+    "a56": {
+      "osm": "way/1124829079",
+      "precision": "point"
+    },
+    "a57": {
+      "osm": "node/269872458",
+      "precision": "point"
+    },
+    "a58": {
+      "osm": "node/12532818974",
+      "precision": "point"
+    },
+    "a59": {
+      "osm": "way/1018710655",
+      "precision": "point",
+      "note": "從 White Horse Hill 停車區起走；Sealy Tarns 是長階梯健行，不是湖邊散步。"
+    },
+    "a60": {
+      "osm": "way/355234009",
+      "precision": "area",
+      "note": "標記代表 Queenstown Hill 步道路段；起登入口在 Belfast Terrace，需另外計算接近時間。"
+    },
+    "a61": {
+      "osm": "way/30471675",
+      "precision": "point",
+      "note": "標記為 Skyline 山下站周邊起登區；Ben Lomond 山頂路線需要完整登山準備。"
+    },
+    "a62": {
+      "osm": "way/201008084",
+      "precision": "area",
+      "note": "標記為 Roys Peak 步道的一段；車輛停靠請使用官方登山口停車區。"
+    },
+    "a27": {
+      "address": "a27",
+      "index": 0,
+      "precision": "point"
+    },
+    "a28": {
+      "address": "a28",
+      "index": 0,
+      "precision": "point"
+    },
+    "a29": {
+      "address": "a29",
+      "index": 0,
+      "precision": "entrance",
+      "note": "標記為 Frankton Beach 公共入口；Frankton Marina 在另一段湖岸，可對照地圖中的碼頭餐飲。"
+    },
+    "a32": {
+      "address": "a32",
+      "index": 1,
+      "precision": "trail",
+      "note": "標記為 Tucker Beach Trail 的一段；Old Lower Shotover Bridge 周邊停車與入口請依原介紹確認。"
+    },
+    "a34": {
+      "address": "a34",
+      "index": 0,
+      "precision": "approach",
+      "note": "標記為 Deer Park Road 進入高地的道路範圍，不是售票入口；實際入口以官網導航為準。"
+    },
+    "a46": {
+      "address": "a46",
+      "index": 0,
+      "precision": "area",
+      "note": "以華人聚落一帶作為箭鎮代表位置；老街、河岸與停車入口請另依原介紹。"
+    },
+    "a49": {
+      "address": "a49",
+      "index": 0,
+      "precision": "area",
+      "note": "標記為 Cromwell 古蹟區，Lake Dunstan 湖岸可從周邊公眾區域短走。"
+    },
+    "a50": {
+      "address": "a50",
+      "index": 0,
+      "precision": "area",
+      "note": "標記代表淘金遺址保留區，登山口停車請依 Felton Road 指標。"
+    },
+    "f06": {
+      "address": "f06",
+      "index": 1,
+      "precision": "street",
+      "note": "這是 MacKenzie Drive 餐車停靠道路的參考位置，不是固定店面；出攤與實際停靠點請先確認。"
+    },
+    "f32": {
+      "address": "f32",
+      "index": 1,
+      "precision": "point"
+    },
+    "f53": {
+      "address": "f53",
+      "index": 0,
+      "precision": "address",
+      "note": "依原指南的 4 Buckingham Street 地址定位，入口與供餐狀態請看店家資訊。"
+    },
+    "f55": {
+      "address": "f55",
+      "index": 0,
+      "precision": "address",
+      "note": "依原指南的 265 Arrowtown–Lake Hayes Road 地址定位，餐廳入口與訂位先確認。"
+    },
+    "f60": {
+      "address": "f60",
+      "index": 0,
+      "precision": "address",
+      "note": "官網確認為 47 Helwick Street；店面在巷內，請找 Federal Diner 現場招牌。"
+    },
+    "f66": {
+      "address": "f66",
+      "index": 0,
+      "precision": "address",
+      "note": "依原指南的 2300 Gibbston Highway 地址定位，餐廳入口與供餐狀態請看店家資訊。"
+    },
+    "f67": {
+      "address": "f67",
+      "index": 0,
+      "precision": "address",
+      "note": "標記為 1820 Gibbston Highway 酒莊園區地址，起司店與餐廳入口請依現場指標。"
+    },
+    "f28": {
+      "osm": "node/4360923990",
+      "precision": "point"
+    },
+    "a25": {
+      "address": "a25-name",
+      "index": 0,
+      "precision": "area",
+      "note": "現名 Takapō Regional Park；標記為公園範圍，入口與停車可由 Lilybank Road 依現場指標選擇。"
+    },
+    "a52": {
+      "address": "a52-point",
+      "index": 0,
+      "precision": "area",
+      "note": "以 Eely Point 作為代表點；Bremner Bay 是另一處湖灣，停車及湖岸短段請依原介紹選擇。"
+    },
+    "f20": {
+      "address": "f20-zone",
+      "index": 0,
+      "precision": "street",
+      "note": "標記為原指南所列 Lakeside Drive 餐車停靠道路範圍，不是固定店面；出攤與實際位置請先確認。"
+    },
+    "f31": {
+      "address": "f31-marina",
+      "index": 0,
+      "precision": "address",
+      "note": "依店家官網的 3 Sugar Lane 地址定位；麵包店在 Queenstown Marina 的 Shed 1 & 2，與 Boat Shed Café 是不同店點。"
+    },
+    "f68": {
+      "address": "f68-address",
+      "index": 0,
+      "precision": "address",
+      "note": "依店家官網的 94 McAdam Drive 地址定位，餐廳位在 Lake Tewa 旁；請走餐廳入口，勿進球道。"
+    }
+  }
+}

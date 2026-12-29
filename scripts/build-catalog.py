@@ -49,7 +49,7 @@ def card(item,slug):
   facts=f'<div class="quick-price"><div><span>兩人合計 · NZD</span><strong>{e(item["price"])}</strong></div><span class="price-basis">{e(item["priceBasis"])}<small>{"依菜單估算" if item["priceBasis"]=="M" else "預算估值" if item["priceBasis"]=="B" else "依餐型區分"}</small></span></div><p class="order-take"><span>可以點什麼</span>{e(item["order"])}</p>'
   details=f'<details class="place-details"><summary>完整介紹、地址與供餐提醒</summary><p>{e(item["description"])}</p><p><strong>地址</strong> {e(item["address"])}</p><p><strong>順路與供餐</strong> {e(item["route"])}</p></details>'
   other=a('搭配這區景點 →','../attractions/?area='+area['id'],'pair-link')
- maps=a('Google Maps ↗',item['mapUrl'])
+ maps=a('在互動地圖看位置','../map/?place='+id)+a('Google Maps ↗',item['mapUrl'])
  source=a('官方資料 ↗' if scene else '菜單／店家資料 ↗',item['sourceUrl'])
  return f'<article class="place-card catalog-card quick-card" id="{id}" {attrs}><div class="card-body">{head}<div class="card-tags">{badges}</div>{summary}{facts}{details}<div class="card-links">{maps}{source}</div><div class="quick-card-actions"><button class="button primary add-plan" data-catalog-id="{id}" type="button">＋ 加入行程</button>{other}</div></div></article>'
 
@@ -78,4 +78,11 @@ for slug,items in [('attractions',attractions),('food',foods)]:
  prefix=re.sub(r'<body[^>]*>',f'<body data-page="{slug}" data-catalog-version="2">',prefix)
  if '../assets/catalog.css' not in prefix:prefix=prefix.replace('</head>','<link rel="stylesheet" href="../assets/catalog.css"><script defer src="../assets/catalog.js"></script></head>')
  p.write_text(prefix+'<main id="main">'+body+'</main>'+suffix,encoding='utf-8')
-print('Built attractions and food catalogues from public JSON.')
+for slug in ['attractions','food']:
+ p=ROOT/slug/'index.html';html=p.read_text(encoding='utf-8')
+ html=html.replace('<section class="area-navigation"','<a class="catalog-map-entry" href="../map/">在同一張地圖比較景點與美食 →</a><section class="area-navigation"',1)
+ for area in meta['areas']:
+  marker='<section class="area-panel" data-area-overview="'+area['id']+'" hidden>'
+  html=html.replace(marker,marker+'<a class="area-map-link" href="../map/?area='+area['id']+'">在地圖看這區景點＋美食 →</a>',1)
+ p.write_text(html,encoding='utf-8')
+print('Built attractions and food catalogues with shared map links.')

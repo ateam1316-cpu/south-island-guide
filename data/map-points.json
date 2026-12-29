@@ -1,0 +1,1199 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap contributors",
+  "license": "ODbL-1.0",
+  "sourceUrl": "https://www.openstreetmap.org/copyright",
+  "tileUrl": "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+  "checkedAt": "2026-12-29",
+  "points": [
+    {
+      "catalogId": "a01",
+      "lat": -44.2762041,
+      "lng": 170.0594138,
+      "precision": "area",
+      "label": "Lake Ruataniwha",
+      "note": "標記為魯阿塔尼瓦湖區示意，不是停車位；請依公眾湖岸入口導航。",
+      "sourceUrl": "https://www.openstreetmap.org/relation/17061724"
+    },
+    {
+      "catalogId": "a02",
+      "lat": -44.1900813,
+      "lng": 170.1398003,
+      "precision": "point",
+      "label": "Lake Pukaki Information Centre",
+      "note": "",
+      "sourceUrl": "https://www.openstreetmap.org/way/88259127"
+    },
+    {
+      "catalogId": "a03",
+      "lat": -44.0890557,
+      "lng": 170.1357284,
+      "precision": "point",
+      "label": "Tapataia Mahaka Peters Lookout Car Park",
+      "note": "",
+      "sourceUrl": "https://www.openstreetmap.org/way/697948856"
+    },
+    {
+      "catalogId": "a04",
+      "lat": -44.1839543,
+      "lng": 170.1582652,
+      "precision": "point",
+      "label": "Kettle Hole Track Car Park",
+      "note": "",
+      "sourceUrl": "https://www.openstreetmap.org/node/10666159406"
+    },
+    {
+      "catalogId": "a05",
+      "lat": -44.2943475,
+      "lng": 170.1457913,
+      "precision": "area",
+      "label": "Twizel River Track",
+      "note": "標記代表 Twizel River Track 的步道範圍，近鎮入口請依 SH8 指標與原介紹核對。",
+      "sourceUrl": "https://www.openstreetmap.org/way/551986431"
+    },
+    {
+      "catalogId": "a06",
+      "lat": -44.231506,
+      "lng": 169.8788414,
+      "precision": "area",
+      "label": "Lake Ōhau",
+      "note": "標記為歐豪湖區示意；公共湖岸與停車入口分散，請依原介紹選入口。",
+      "sourceUrl": "https://www.openstreetmap.org/relation/2900116"
+    },
+    {
+      "catalogId": "a07",
+      "lat": -44.2743271,
+      "lng": 169.8489889,
+      "precision": "point",
+      "label": "Lake Middleton Campsite",
+      "note": "",
+      "sourceUrl": "https://www.openstreetmap.org/way/387487922"
+    },
+    {
+      "catalogId": "a08",
+      "lat": -44.4886729,
+      "lng": 169.8657165,
+      "precision": "area",
+      "label": "Clay Cliffs",
+      "note": "標記代表黏土峭壁地貌區，車輛入口與短走起點請依導航及租車道路限制確認。",
+      "sourceUrl": "https://www.openstreetmap.org/way/403387369"
+    },
+    {
+      "catalogId": "a09",
+      "lat": -44.4847313,
+      "lng": 169.9701801,
+      "precision": "point",
+      "label": "Hot Tubs Omarama",
+      "note": "",
+      "sourceUrl": "https://www.openstreetmap.org/node/4118965089"
+    },
+    {
+      "catalogId": "a10",
+      "lat": -44.5888502,
+      "lng": 169.6430411,
+      "precision": "point",
+      "label": "Lindis Pass Summit Lookout",
+      "note": "",
+      "sourceUrl": "https://www.openstreetmap.org/node/4773885821"
+    },
+    {
+      "catalogId": "a11",
+      "lat": -44.2910595,
+      "lng": 170.0845061,
+      "precision": "point",
+      "label": "High Country Salmon",
+      "note": "",
+      "sourceUrl": "https://www.openstreetmap.org/way/316619837"
+    },
+    {
+      "catalogId": "a12",
+      "lat": -44.5576366,
+      "lng": 170.1976993,
+      "precision": "area",
+      "label": "Benmore Peninsula Walk",
+      "note": "標記為班摩半島步道路線範圍，不是登山口；停車起點請依原介紹與官方資料確認。",
+      "sourceUrl": "https://www.openstreetmap.org/relation/22449587"
+    },
+    {
+      "catalogId": "a13",
+      "lat": -44.2631293,
+      "lng": 170.1003782,
+      "precision": "point",
+      "label": "MacKenzie Country Hotel",
+      "note": "標記為原指南建議的集合飯店，實際觀星集合地點與時間以訂單為準。",
+      "sourceUrl": "https://www.openstreetmap.org/node/4632876221"
+    },
+    {
+      "catalogId": "a14",
+      "lat": -43.7196912,
+      "lng": 170.0928866,
+      "precision": "point",
+      "label": "White Horse Hill Car Park",
+      "note": "標記位在 White Horse Hill 公共停車區，步道開放與收費以 DOC 及現場公告為準。",
+      "sourceUrl": "https://www.openstreetmap.org/way/1018710655"
+    },
+    {
+      "catalogId": "a15",
+      "lat": -43.7196912,
+      "lng": 170.0928866,
+      "precision": "point",
+      "label": "White Horse Hill Car Park",
+      "note": "從 White Horse Hill 停車區起走的短版路線；從村落出發是另一種走法。",
+      "sourceUrl": "https://www.openstreetmap.org/way/1018710655"
+    },
+    {
+      "catalogId": "a16",
+      "lat": -43.6977972,
+      "lng": 170.1629368,
+      "precision": "point",
+      "label": "Blue Lakes Car Park",
+      "note": "標記位在 Blue Lakes／Tasman Valley 停車區，觀景台與湖岸步道仍需步行。",
+      "sourceUrl": "https://www.openstreetmap.org/way/697993014"
+    },
+    {
+      "catalogId": "a17",
+      "lat": -43.7339009,
+      "lng": 170.0915688,
+      "precision": "area",
+      "label": "Glencoe Walk",
+      "note": "標記為 Glencoe 步道範圍；實際起點在 Hermitage 後方，請依現場指標。",
+      "sourceUrl": "https://www.openstreetmap.org/way/403386429"
+    },
+    {
+      "catalogId": "a18",
+      "lat": -43.7390922,
+      "lng": 170.0967993,
+      "precision": "area",
+      "label": "Gouvernors Bush Walk",
+      "note": "標記為森林環線範圍，起點與公眾停車請依 Mount Cook Public Shelter 周邊資訊確認。",
+      "sourceUrl": "https://www.openstreetmap.org/relation/6630107"
+    },
+    {
+      "catalogId": "a19",
+      "lat": -43.733181,
+      "lng": 170.0953527,
+      "precision": "point",
+      "label": "Aoraki / Mount Cook National Park Visitor Centre",
+      "note": "",
+      "sourceUrl": "https://www.openstreetmap.org/way/255279427"
+    },
+    {
+      "catalogId": "a20",
+      "lat": -43.7415507,
+      "lng": 170.0984696,
+      "precision": "area",
+      "label": "Red Tarns Track",
+      "note": "標記為 Red Tarns 步道路段，不是停車入口；此路線有明顯爬升。",
+      "sourceUrl": "https://www.openstreetmap.org/way/458200971"
+    },
+    {
+      "catalogId": "a21",
+      "lat": -44.0033467,
+      "lng": 170.4824679,
+      "precision": "point",
+      "label": "Church of the Good Shepherd",
+      "note": "",
+      "sourceUrl": "https://www.openstreetmap.org/way/88254064"
+    },
+    {
+      "catalogId": "a22",
+      "lat": -43.9856321,
+      "lng": 170.4649774,
+      "precision": "point",
+      "label": "Astro Café",
+      "note": "",
+      "sourceUrl": "https://www.openstreetmap.org/way/541462712"
+    },
+    {
+      "catalogId": "a23",
+      "lat": -43.9611041,
+      "lng": 170.4804334,
+      "precision": "point",
+      "label": "Tekapo Peninsula Walkway Parking",
+      "note": "",
+      "sourceUrl": "https://www.openstreetmap.org/way/1588474249"
+    },
+    {
+      "catalogId": "a24",
+      "lat": -44.0075034,
+      "lng": 170.4808773,
+      "precision": "area",
+      "label": "Cowans Hill Track",
+      "note": "標記代表 Cowans Hill 步道的一段；從 Hamilton Drive 公眾入口進入，依現場指標選路線。",
+      "sourceUrl": "https://www.openstreetmap.org/way/102007584"
+    },
+    {
+      "catalogId": "a25",
+      "lat": -44.0049276,
+      "lng": 170.5079189,
+      "precision": "area",
+      "label": "Takapō Regional Park",
+      "note": "現名 Takapō Regional Park；標記為公園範圍，入口與停車可由 Lilybank Road 依現場指標選擇。",
+      "sourceUrl": "https://www.openstreetmap.org/relation/18922454"
+    },
+    {
+      "catalogId": "a26",
+      "lat": -43.9698595,
+      "lng": 170.4459827,
+      "precision": "area",
+      "label": "Lake Alexandrina Campground",
+      "note": "以 Lake Alexandrina 南端營地周邊作為代表位置；Lake McGregor 是另一處湖泊。",
+      "sourceUrl": "https://www.openstreetmap.org/way/704226842"
+    },
+    {
+      "catalogId": "a27",
+      "lat": -43.9947298,
+      "lng": 170.461178,
+      "precision": "point",
+      "label": "Tekapo Springs",
+      "note": "",
+      "sourceUrl": "https://www.openstreetmap.org/way/890896582"
+    },
+    {
+      "catalogId": "a28",
+      "lat": -44.0034018,
+      "lng": 170.4774533,
+      "precision": "point",
+      "label": "Dark Sky Project",
+      "note": "",
+      "sourceUrl": "https://www.openstreetmap.org/way/704234049"
+    },
+    {
+      "catalogId": "a29",
+      "lat": -45.0179649,
+      "lng": 168.7264269,
+      "precision": "entrance",
+      "label": "Frankton Beach Access",
+      "note": "標記為 Frankton Beach 公共入口；Frankton Marina 在另一段湖岸，可對照地圖中的碼頭餐飲。",
+      "sourceUrl": "https://www.openstreetmap.org/way/591942727"
+    },
+    {
+      "catalogId": "a30",
+      "lat": -45.0461954,
+      "lng": 168.6926613,
+      "precision": "area",
+      "label": "Jardine Park",
+      "note": "以 Jardine Park 作為半島代表點；雕塑步道與其他湖岸入口請另依原介紹選擇。",
+      "sourceUrl": "https://www.openstreetmap.org/way/30490708"
+    },
+    {
+      "catalogId": "a31",
+      "lat": -45.0767206,
+      "lng": 168.7398721,
+      "precision": "area",
+      "label": "Lake Tewa",
+      "note": "標記為 Lake Tewa 湖區範圍，公共步行與餐廳入口需依現場指標確認。",
+      "sourceUrl": "https://www.openstreetmap.org/relation/5716936"
+    },
+    {
+      "catalogId": "a32",
+      "lat": -44.9880974,
+      "lng": 168.752875,
+      "precision": "trail",
+      "label": "Tucker Beach Trail",
+      "note": "標記為 Tucker Beach Trail 的一段；Old Lower Shotover Bridge 周邊停車與入口請依原介紹確認。",
+      "sourceUrl": "https://www.openstreetmap.org/way/983566908"
+    },
+    {
+      "catalogId": "a33",
+      "lat": -44.9810494,
+      "lng": 168.8067181,
+      "precision": "area",
+      "label": "Waiwhakaata / Lake Hayes",
+      "note": "標記代表 Lake Hayes 湖區，不是北端停車入口；北岸請走開放路段並確認橋梁公告。",
+      "sourceUrl": "https://www.openstreetmap.org/way/8109260"
+    },
+    {
+      "catalogId": "a34",
+      "lat": -45.0414143,
+      "lng": 168.7049286,
+      "precision": "approach",
+      "label": "Deer Park Road",
+      "note": "標記為 Deer Park Road 進入高地的道路範圍，不是售票入口；實際入口以官網導航為準。",
+      "sourceUrl": "https://www.openstreetmap.org/way/863662322"
+    },
+    {
+      "catalogId": "a35",
+      "lat": -45.0363815,
+      "lng": 168.6604363,
+      "precision": "area",
+      "label": "Queenstown Gardens",
+      "note": "以 Queenstown Gardens 作為花園與市中心湖岸的代表位置；碼頭與商街是其他停靠點。",
+      "sourceUrl": "https://www.openstreetmap.org/way/30473059"
+    },
+    {
+      "catalogId": "a36",
+      "lat": -45.0283189,
+      "lng": 168.6561289,
+      "precision": "point",
+      "label": "Queenstown Skyline Gondola",
+      "note": "",
+      "sourceUrl": "https://www.openstreetmap.org/way/30471675"
+    },
+    {
+      "catalogId": "a37",
+      "lat": -45.048506,
+      "lng": 168.623261,
+      "precision": "point",
+      "label": "Sunshine Bay",
+      "note": "",
+      "sourceUrl": "https://www.openstreetmap.org/node/10976528619"
+    },
+    {
+      "catalogId": "a38",
+      "lat": -45.064653,
+      "lng": 168.559801,
+      "precision": "point",
+      "label": "Wilson Bay",
+      "note": "",
+      "sourceUrl": "https://www.openstreetmap.org/node/10976528618"
+    },
+    {
+      "catalogId": "a39",
+      "lat": -45.0704446,
+      "lng": 168.5078879,
+      "precision": "area",
+      "label": "Bobs Cove Track",
+      "note": "標記為 Bobs Cove 步道路段，停車、湖岸與上坡展望點是不同位置。",
+      "sourceUrl": "https://www.openstreetmap.org/way/255369766"
+    },
+    {
+      "catalogId": "a40",
+      "lat": -45.0671088,
+      "lng": 168.5448032,
+      "precision": "point",
+      "label": "Twelve Mile Delta Campsite",
+      "note": "",
+      "sourceUrl": "https://www.openstreetmap.org/way/274971974"
+    },
+    {
+      "catalogId": "a41",
+      "lat": -44.9988443,
+      "lng": 168.5738251,
+      "precision": "point",
+      "label": "Moke Lake Campsite",
+      "note": "",
+      "sourceUrl": "https://www.openstreetmap.org/way/442156629"
+    },
+    {
+      "catalogId": "a42",
+      "lat": -45.0555388,
+      "lng": 168.5481769,
+      "precision": "area",
+      "label": "Lake Dispute Walkway",
+      "note": "標記為 Lake Dispute 步道範圍；公路入口與公共停車區請另對照原介紹。",
+      "sourceUrl": "https://www.openstreetmap.org/way/300994940"
+    },
+    {
+      "catalogId": "a43",
+      "lat": -45.0279196,
+      "lng": 168.4409274,
+      "precision": "point",
+      "label": "Bennett's Bluff Viewpoint",
+      "note": "",
+      "sourceUrl": "https://www.openstreetmap.org/node/10156180723"
+    },
+    {
+      "catalogId": "a44",
+      "lat": -44.8515567,
+      "lng": 168.3814254,
+      "precision": "area",
+      "label": "Glenorchy Wharf",
+      "note": "以 Glenorchy Wharf 作為代表點，潟湖環線另由現場步道指標進入。",
+      "sourceUrl": "https://www.openstreetmap.org/way/1289096084"
+    },
+    {
+      "catalogId": "a45",
+      "lat": -44.7188348,
+      "lng": 168.2786793,
+      "precision": "point",
+      "label": "Routeburn Shelter",
+      "note": "標記為 Routeburn Shelter 起登區；請只選自然短環線，不把多日步道當短走。",
+      "sourceUrl": "https://www.openstreetmap.org/way/244432430"
+    },
+    {
+      "catalogId": "a46",
+      "lat": -44.9381863,
+      "lng": 168.8256885,
+      "precision": "area",
+      "label": "Arrowtown Chinese Settlement",
+      "note": "以華人聚落一帶作為箭鎮代表位置；老街、河岸與停車入口請另依原介紹。",
+      "sourceUrl": "https://www.openstreetmap.org/relation/18526680"
+    },
+    {
+      "catalogId": "a47",
+      "lat": -45.0091,
+      "lng": 168.9003502,
+      "precision": "area",
+      "label": "Kawarau Suspension Bridge",
+      "note": "標記為 Kawarau Bridge 一帶的河谷起點，Gibbston River Trail 延伸路線請依官方資訊。",
+      "sourceUrl": "https://www.openstreetmap.org/node/3475246410"
+    },
+    {
+      "catalogId": "a48",
+      "lat": -45.0091,
+      "lng": 168.9003502,
+      "precision": "point",
+      "label": "Kawarau Suspension Bridge",
+      "note": "",
+      "sourceUrl": "https://www.openstreetmap.org/node/3475246410"
+    },
+    {
+      "catalogId": "a49",
+      "lat": -45.0491301,
+      "lng": 169.2065971,
+      "precision": "area",
+      "label": "Cromwell Heritage Precinct",
+      "note": "標記為 Cromwell 古蹟區，Lake Dunstan 湖岸可從周邊公眾區域短走。",
+      "sourceUrl": "https://www.openstreetmap.org/relation/16032299"
+    },
+    {
+      "catalogId": "a50",
+      "lat": -45.0820522,
+      "lng": 169.1444317,
+      "precision": "area",
+      "label": "Bannockburn Sluicings Historic Reserve",
+      "note": "標記代表淘金遺址保留區，登山口停車請依 Felton Road 指標。",
+      "sourceUrl": "https://www.openstreetmap.org/relation/18179877"
+    },
+    {
+      "catalogId": "a51",
+      "lat": -44.6983546,
+      "lng": 169.1175644,
+      "precision": "point",
+      "label": "That Wānaka Tree",
+      "note": "以 That Wānaka Tree 作為湖畔代表點；Waterfall Creek 與其他湖岸段另依原介紹選擇。",
+      "sourceUrl": "https://www.openstreetmap.org/node/4396809376"
+    },
+    {
+      "catalogId": "a52",
+      "lat": -44.6803592,
+      "lng": 169.1194562,
+      "precision": "area",
+      "label": "Eely Point",
+      "note": "以 Eely Point 作為代表點；Bremner Bay 是另一處湖灣，停車及湖岸短段請依原介紹選擇。",
+      "sourceUrl": "https://www.openstreetmap.org/node/5651979366"
+    },
+    {
+      "catalogId": "a53",
+      "lat": -44.6707432,
+      "lng": 169.0099657,
+      "precision": "area",
+      "label": "Glendhu Bay Recreation Reserve",
+      "note": "標記為 Glendhu Bay 公共保留地範圍，請依日間湖岸入口停車。",
+      "sourceUrl": "https://www.openstreetmap.org/relation/10865944"
+    },
+    {
+      "catalogId": "a54",
+      "lat": -44.6105646,
+      "lng": 169.2602191,
+      "precision": "approach",
+      "label": "Capell Avenue",
+      "note": "以 Capell Avenue 湖側道路作為城鎮湖岸的參考位置，並非指定停車位；請使用公眾湖岸入口。",
+      "sourceUrl": "https://www.openstreetmap.org/way/217327376"
+    },
+    {
+      "catalogId": "a55",
+      "lat": -44.6465413,
+      "lng": 168.964965,
+      "precision": "area",
+      "label": "Diamond Lake Track",
+      "note": "標記為 Diamond Lake 步道位置，停車區與上方展望路線請依官方指標。",
+      "sourceUrl": "https://www.openstreetmap.org/node/2830853527"
+    },
+    {
+      "catalogId": "a56",
+      "lat": -44.6936216,
+      "lng": 169.1554203,
+      "precision": "point",
+      "label": "Mount Iron Track Car Park",
+      "note": "",
+      "sourceUrl": "https://www.openstreetmap.org/way/1124829079"
+    },
+    {
+      "catalogId": "a57",
+      "lat": -45.2457136,
+      "lng": 168.742857,
+      "precision": "point",
+      "label": "Devil's Staircase Lookout",
+      "note": "",
+      "sourceUrl": "https://www.openstreetmap.org/node/269872458"
+    },
+    {
+      "catalogId": "a58",
+      "lat": -45.3302568,
+      "lng": 168.7124894,
+      "precision": "point",
+      "label": "Kingston",
+      "note": "",
+      "sourceUrl": "https://www.openstreetmap.org/node/12532818974"
+    },
+    {
+      "catalogId": "a59",
+      "lat": -43.7196912,
+      "lng": 170.0928866,
+      "precision": "point",
+      "label": "White Horse Hill Car Park",
+      "note": "從 White Horse Hill 停車區起走；Sealy Tarns 是長階梯健行，不是湖邊散步。",
+      "sourceUrl": "https://www.openstreetmap.org/way/1018710655"
+    },
+    {
+      "catalogId": "a60",
+      "lat": -45.0242282,
+      "lng": 168.6751792,
+      "precision": "area",
+      "label": "Queenstown Hill Walkway",
+      "note": "標記代表 Queenstown Hill 步道路段；起登入口在 Belfast Terrace，需另外計算接近時間。",
+      "sourceUrl": "https://www.openstreetmap.org/way/355234009"
+    },
+    {
+      "catalogId": "a61",
+      "lat": -45.0283189,
+      "lng": 168.6561289,
+      "precision": "point",
+      "label": "Queenstown Skyline Gondola",
+      "note": "標記為 Skyline 山下站周邊起登區；Ben Lomond 山頂路線需要完整登山準備。",
+      "sourceUrl": "https://www.openstreetmap.org/way/30471675"
+    },
+    {
+      "catalogId": "a62",
+      "lat": -44.6727913,
+      "lng": 169.0716525,
+      "precision": "area",
+      "label": "Roys Peak Track",
+      "note": "標記為 Roys Peak 步道的一段；車輛停靠請使用官方登山口停車區。",
+      "sourceUrl": "https://www.openstreetmap.org/way/201008084"
+    },
+    {
+      "catalogId": "f01",
+      "lat": -44.25684,
+      "lng": 170.097992,
+      "precision": "point",
+      "label": "Mint Folk & Co",
+      "note": "",
+      "sourceUrl": "https://www.openstreetmap.org/node/2549289285"
+    },
+    {
+      "catalogId": "f02",
+      "lat": -44.2642567,
+      "lng": 170.1007379,
+      "precision": "point",
+      "label": "Poppies Café & Restaurant",
+      "note": "",
+      "sourceUrl": "https://www.openstreetmap.org/way/291458845"
+    },
+    {
+      "catalogId": "f03",
+      "lat": -44.2910595,
+      "lng": 170.0845061,
+      "precision": "point",
+      "label": "High Country Salmon",
+      "note": "",
+      "sourceUrl": "https://www.openstreetmap.org/way/316619837"
+    },
+    {
+      "catalogId": "f04",
+      "lat": -44.2566761,
+      "lng": 170.0979609,
+      "precision": "point",
+      "label": "Ministry of Works",
+      "note": "",
+      "sourceUrl": "https://www.openstreetmap.org/node/2549289283"
+    },
+    {
+      "catalogId": "f05",
+      "lat": -44.2565309,
+      "lng": 170.0979911,
+      "precision": "point",
+      "label": "Jasmine Thai",
+      "note": "",
+      "sourceUrl": "https://www.openstreetmap.org/node/5257002743"
+    },
+    {
+      "catalogId": "f06",
+      "lat": -44.2605012,
+      "lng": 170.0980029,
+      "precision": "street",
+      "label": "Mackenzie Drive",
+      "note": "這是 MacKenzie Drive 餐車停靠道路的參考位置，不是固定店面；出攤與實際停靠點請先確認。",
+      "sourceUrl": "https://www.openstreetmap.org/way/16865521"
+    },
+    {
+      "catalogId": "f07",
+      "lat": -44.2600913,
+      "lng": 170.1023196,
+      "precision": "point",
+      "label": "Musterers Hut",
+      "note": "",
+      "sourceUrl": "https://www.openstreetmap.org/node/5257055142"
+    },
+    {
+      "catalogId": "f08",
+      "lat": -44.2567679,
+      "lng": 170.0999249,
+      "precision": "point",
+      "label": "Four Square",
+      "note": "",
+      "sourceUrl": "https://www.openstreetmap.org/way/353704798"
+    },
+    {
+      "catalogId": "f09",
+      "lat": -44.257506,
+      "lng": 170.0981931,
+      "precision": "point",
+      "label": "Four Square",
+      "note": "",
+      "sourceUrl": "https://www.openstreetmap.org/node/5623609200"
+    },
+    {
+      "catalogId": "f10",
+      "lat": -44.1900363,
+      "lng": 170.1399751,
+      "precision": "point",
+      "label": "Mt Cook Alpine Salmon",
+      "note": "",
+      "sourceUrl": "https://www.openstreetmap.org/way/88259125"
+    },
+    {
+      "catalogId": "f11",
+      "lat": -44.1377527,
+      "lng": 170.1157041,
+      "precision": "point",
+      "label": "NZ Alpine Lavender",
+      "note": "",
+      "sourceUrl": "https://www.openstreetmap.org/relation/13640791"
+    },
+    {
+      "catalogId": "f12",
+      "lat": -43.7328301,
+      "lng": 170.093351,
+      "precision": "point",
+      "label": "The Sir Edmund Hillary Cafe",
+      "note": "",
+      "sourceUrl": "https://www.openstreetmap.org/node/8386537926"
+    },
+    {
+      "catalogId": "f13",
+      "lat": -43.7327414,
+      "lng": 170.0957567,
+      "precision": "point",
+      "label": "The Old Mountaineer Cafe",
+      "note": "",
+      "sourceUrl": "https://www.openstreetmap.org/way/269027500"
+    },
+    {
+      "catalogId": "f14",
+      "lat": -43.7364544,
+      "lng": 170.0987012,
+      "precision": "point",
+      "label": "Chamois Bar & Grill",
+      "note": "",
+      "sourceUrl": "https://www.openstreetmap.org/node/4433180636"
+    },
+    {
+      "catalogId": "f15",
+      "lat": -43.7327849,
+      "lng": 170.0939214,
+      "precision": "point",
+      "label": "The Alpine Restaurant",
+      "note": "",
+      "sourceUrl": "https://www.openstreetmap.org/node/4433180637"
+    },
+    {
+      "catalogId": "f16",
+      "lat": -44.0046971,
+      "lng": 170.4783927,
+      "precision": "point",
+      "label": "Kohan",
+      "note": "",
+      "sourceUrl": "https://www.openstreetmap.org/node/3225854170"
+    },
+    {
+      "catalogId": "f17",
+      "lat": -44.0050382,
+      "lng": 170.477944,
+      "precision": "point",
+      "label": "Blue Lake Eatery & Bar",
+      "note": "",
+      "sourceUrl": "https://www.openstreetmap.org/way/1018434773"
+    },
+    {
+      "catalogId": "f18",
+      "lat": -44.0040902,
+      "lng": 170.4769598,
+      "precision": "point",
+      "label": "The Greedy Cow",
+      "note": "",
+      "sourceUrl": "https://www.openstreetmap.org/way/1018434758"
+    },
+    {
+      "catalogId": "f19",
+      "lat": -44.0055625,
+      "lng": 170.4794283,
+      "precision": "point",
+      "label": "Jack Rabbit Cafe",
+      "note": "",
+      "sourceUrl": "https://www.openstreetmap.org/node/5262768634"
+    },
+    {
+      "catalogId": "f20",
+      "lat": -44.0013835,
+      "lng": 170.4704226,
+      "precision": "street",
+      "label": "Lakeside Drive",
+      "note": "標記為原指南所列 Lakeside Drive 餐車停靠道路範圍，不是固定店面；出攤與實際位置請先確認。",
+      "sourceUrl": "https://www.openstreetmap.org/way/26258301"
+    },
+    {
+      "catalogId": "f21",
+      "lat": -44.0051313,
+      "lng": 170.4780638,
+      "precision": "point",
+      "label": "Dolce Pizza",
+      "note": "",
+      "sourceUrl": "https://www.openstreetmap.org/node/13449450397"
+    },
+    {
+      "catalogId": "f22",
+      "lat": -43.9856321,
+      "lng": 170.4649774,
+      "precision": "point",
+      "label": "Astro Café",
+      "note": "",
+      "sourceUrl": "https://www.openstreetmap.org/way/541462712"
+    },
+    {
+      "catalogId": "f23",
+      "lat": -44.0026716,
+      "lng": 170.4759209,
+      "precision": "point",
+      "label": "Four Square",
+      "note": "",
+      "sourceUrl": "https://www.openstreetmap.org/way/704234048"
+    },
+    {
+      "catalogId": "f24",
+      "lat": -44.4862545,
+      "lng": 169.9699822,
+      "precision": "point",
+      "label": "The Wrinkly Rams",
+      "note": "",
+      "sourceUrl": "https://www.openstreetmap.org/way/90273167"
+    },
+    {
+      "catalogId": "f25",
+      "lat": -44.4877453,
+      "lng": 169.966306,
+      "precision": "point",
+      "label": "Boots and Jandals Hotel",
+      "note": "",
+      "sourceUrl": "https://www.openstreetmap.org/way/90273165"
+    },
+    {
+      "catalogId": "f26",
+      "lat": -45.0363802,
+      "lng": 169.2130404,
+      "precision": "point",
+      "label": "The Stoaker Room Cromwell",
+      "note": "",
+      "sourceUrl": "https://www.openstreetmap.org/node/13380426201"
+    },
+    {
+      "catalogId": "f27",
+      "lat": -45.0490965,
+      "lng": 169.2071346,
+      "precision": "point",
+      "label": "Grain & Seed Cafe",
+      "note": "",
+      "sourceUrl": "https://www.openstreetmap.org/node/4610359094"
+    },
+    {
+      "catalogId": "f28",
+      "lat": -45.058319,
+      "lng": 169.1464337,
+      "precision": "point",
+      "label": "Jones's Fruit Stall",
+      "note": "",
+      "sourceUrl": "https://www.openstreetmap.org/node/4360923990"
+    },
+    {
+      "catalogId": "f29",
+      "lat": -45.0377166,
+      "lng": 169.1943063,
+      "precision": "point",
+      "label": "New World",
+      "note": "",
+      "sourceUrl": "https://www.openstreetmap.org/way/383955536"
+    },
+    {
+      "catalogId": "f30",
+      "lat": -45.0186964,
+      "lng": 168.7152869,
+      "precision": "point",
+      "label": "Boat Shed Cafe & Bistro",
+      "note": "",
+      "sourceUrl": "https://www.openstreetmap.org/node/5874604385"
+    },
+    {
+      "catalogId": "f31",
+      "lat": -45.0179586,
+      "lng": 168.7170832,
+      "precision": "address",
+      "label": "3, Sugar Lane, Frankton, Queenstown-Lakes District, Otago, 9300, New Zealand / Aotearoa",
+      "note": "依店家官網的 3 Sugar Lane 地址定位；麵包店在 Queenstown Marina 的 Shed 1 & 2，與 Boat Shed Café 是不同店點。",
+      "sourceUrl": "https://www.openstreetmap.org/node/8597453931"
+    },
+    {
+      "catalogId": "f32",
+      "lat": -45.0125318,
+      "lng": 168.7367603,
+      "precision": "point",
+      "label": "Buzzstop",
+      "note": "",
+      "sourceUrl": "https://www.openstreetmap.org/node/14100493244"
+    },
+    {
+      "catalogId": "f33",
+      "lat": -45.0256515,
+      "lng": 168.7430138,
+      "precision": "point",
+      "label": "Saigon Kingdom",
+      "note": "",
+      "sourceUrl": "https://www.openstreetmap.org/node/12145073040"
+    },
+    {
+      "catalogId": "f34",
+      "lat": -45.0122737,
+      "lng": 168.7420115,
+      "precision": "point",
+      "label": "Tanoshi",
+      "note": "",
+      "sourceUrl": "https://www.openstreetmap.org/node/13724474328"
+    },
+    {
+      "catalogId": "f35",
+      "lat": -45.025704,
+      "lng": 168.7435839,
+      "precision": "point",
+      "label": "Giovi Fine Food",
+      "note": "",
+      "sourceUrl": "https://www.openstreetmap.org/node/12145073032"
+    },
+    {
+      "catalogId": "f36",
+      "lat": -45.0251528,
+      "lng": 168.7464959,
+      "precision": "point",
+      "label": "Eatery by Frank’s",
+      "note": "",
+      "sourceUrl": "https://www.openstreetmap.org/node/12145131016"
+    },
+    {
+      "catalogId": "f37",
+      "lat": -45.0265611,
+      "lng": 168.7427569,
+      "precision": "point",
+      "label": "The Shelter Bar and Kitchen",
+      "note": "",
+      "sourceUrl": "https://www.openstreetmap.org/node/12145072930"
+    },
+    {
+      "catalogId": "f38",
+      "lat": -45.0108752,
+      "lng": 168.7492078,
+      "precision": "point",
+      "label": "PAK'nSAVE",
+      "note": "",
+      "sourceUrl": "https://www.openstreetmap.org/way/618753816"
+    },
+    {
+      "catalogId": "f39",
+      "lat": -45.0257658,
+      "lng": 168.7415457,
+      "precision": "point",
+      "label": "New World Queenstown",
+      "note": "",
+      "sourceUrl": "https://www.openstreetmap.org/way/237661672"
+    },
+    {
+      "catalogId": "f40",
+      "lat": -45.0136555,
+      "lng": 168.742117,
+      "precision": "point",
+      "label": "Woolworths",
+      "note": "",
+      "sourceUrl": "https://www.openstreetmap.org/node/4780200721"
+    },
+    {
+      "catalogId": "f41",
+      "lat": -45.0317416,
+      "lng": 168.6594621,
+      "precision": "point",
+      "label": "Fergburger",
+      "note": "",
+      "sourceUrl": "https://www.openstreetmap.org/node/336415647"
+    },
+    {
+      "catalogId": "f42",
+      "lat": -45.0316688,
+      "lng": 168.6595555,
+      "precision": "point",
+      "label": "Fergbaker",
+      "note": "",
+      "sourceUrl": "https://www.openstreetmap.org/node/4595260291"
+    },
+    {
+      "catalogId": "f43",
+      "lat": -45.0316998,
+      "lng": 168.6595083,
+      "precision": "point",
+      "label": "Mrs Ferg",
+      "note": "",
+      "sourceUrl": "https://www.openstreetmap.org/node/4595323090"
+    },
+    {
+      "catalogId": "f44",
+      "lat": -45.0327078,
+      "lng": 168.6601383,
+      "precision": "point",
+      "label": "Patagonia Chocolates - Ice Creamery & Chocolaterie",
+      "note": "",
+      "sourceUrl": "https://www.openstreetmap.org/node/5100432821"
+    },
+    {
+      "catalogId": "f45",
+      "lat": -45.0332422,
+      "lng": 168.6620823,
+      "precision": "point",
+      "label": "Erik's Fish and Chips",
+      "note": "",
+      "sourceUrl": "https://www.openstreetmap.org/node/5573100522"
+    },
+    {
+      "catalogId": "f46",
+      "lat": -45.0325467,
+      "lng": 168.6614401,
+      "precision": "point",
+      "label": "Ramen Ramen",
+      "note": "",
+      "sourceUrl": "https://www.openstreetmap.org/node/10610387206"
+    },
+    {
+      "catalogId": "f47",
+      "lat": -45.0318396,
+      "lng": 168.6613763,
+      "precision": "point",
+      "label": "Caribe Latin Kitchen",
+      "note": "",
+      "sourceUrl": "https://www.openstreetmap.org/node/8912827729"
+    },
+    {
+      "catalogId": "f48",
+      "lat": -45.0301726,
+      "lng": 168.6578758,
+      "precision": "point",
+      "label": "Bespoke Kitchen",
+      "note": "",
+      "sourceUrl": "https://www.openstreetmap.org/node/4865632321"
+    },
+    {
+      "catalogId": "f49",
+      "lat": -45.0334862,
+      "lng": 168.6579231,
+      "precision": "address",
+      "label": "RealNZ Visitor Centre",
+      "note": "先依原指南的 88 Beach Street／Steamer Wharf 地址範圍標示；同名商家亦有舊地址資料，請以店家官方資訊確認現址。",
+      "sourceUrl": "https://www.openstreetmap.org/node/4884649722"
+    },
+    {
+      "catalogId": "f50",
+      "lat": -45.0330901,
+      "lng": 168.6615602,
+      "precision": "point",
+      "label": "Blue Kanu",
+      "note": "",
+      "sourceUrl": "https://www.openstreetmap.org/node/4780411921"
+    },
+    {
+      "catalogId": "f51",
+      "lat": -44.9389061,
+      "lng": 168.8346809,
+      "precision": "point",
+      "label": "Provisions of Arrowtown",
+      "note": "",
+      "sourceUrl": "https://www.openstreetmap.org/node/11505214669"
+    },
+    {
+      "catalogId": "f52",
+      "lat": -44.938885,
+      "lng": 168.8327834,
+      "precision": "point",
+      "label": "Slow Cuts",
+      "note": "",
+      "sourceUrl": "https://www.openstreetmap.org/node/776040308"
+    },
+    {
+      "catalogId": "f53",
+      "lat": -44.9381147,
+      "lng": 168.8292406,
+      "precision": "address",
+      "label": "4, Buckingham Street, Arrowtown, Queenstown-Lakes District, Otago, 9302, New Zealand / Aotearoa",
+      "note": "依原指南的 4 Buckingham Street 地址定位，入口與供餐狀態請看店家資訊。",
+      "sourceUrl": "https://www.openstreetmap.org/node/5625391470"
+    },
+    {
+      "catalogId": "f54",
+      "lat": -44.938361,
+      "lng": 168.8308623,
+      "precision": "point",
+      "label": "Arrowtown Bakery",
+      "note": "",
+      "sourceUrl": "https://www.openstreetmap.org/node/776040915"
+    },
+    {
+      "catalogId": "f55",
+      "lat": -44.9643596,
+      "lng": 168.8165851,
+      "precision": "address",
+      "label": "265, Arrowtown Lake Hayes Road, Lake Hayes, Arrowtown, Queenstown-Lakes District, Otago, 9302, New Zealand / Aotearoa",
+      "note": "依原指南的 265 Arrowtown–Lake Hayes Road 地址定位，餐廳入口與訂位先確認。",
+      "sourceUrl": "https://www.openstreetmap.org/node/5629821328"
+    },
+    {
+      "catalogId": "f56",
+      "lat": -44.9384757,
+      "lng": 168.831159,
+      "precision": "point",
+      "label": "Aosta Casa",
+      "note": "",
+      "sourceUrl": "https://www.openstreetmap.org/node/10600420007"
+    },
+    {
+      "catalogId": "f57",
+      "lat": -44.8508617,
+      "lng": 168.3886196,
+      "precision": "point",
+      "label": "Mrs Woolly's General Store & Cafe",
+      "note": "",
+      "sourceUrl": "https://www.openstreetmap.org/node/13447198793"
+    },
+    {
+      "catalogId": "f58",
+      "lat": -44.8499048,
+      "lng": 168.3850874,
+      "precision": "point",
+      "label": "Mr. Glen's Taphouse & Tapas",
+      "note": "",
+      "sourceUrl": "https://www.openstreetmap.org/node/4839328388"
+    },
+    {
+      "catalogId": "f59",
+      "lat": -44.6950464,
+      "lng": 169.1350784,
+      "precision": "point",
+      "label": "Big Fig",
+      "note": "",
+      "sourceUrl": "https://www.openstreetmap.org/node/2553115471"
+    },
+    {
+      "catalogId": "f60",
+      "lat": -44.6964317,
+      "lng": 169.1358897,
+      "precision": "address",
+      "label": "Fudog",
+      "note": "官網確認為 47 Helwick Street；店面在巷內，請找 Federal Diner 現場招牌。",
+      "sourceUrl": "https://www.openstreetmap.org/node/3370933250"
+    },
+    {
+      "catalogId": "f61",
+      "lat": -44.6962183,
+      "lng": 169.1377674,
+      "precision": "point",
+      "label": "Burrito Craft",
+      "note": "",
+      "sourceUrl": "https://www.openstreetmap.org/node/10015189996"
+    },
+    {
+      "catalogId": "f62",
+      "lat": -44.6942373,
+      "lng": 169.1373822,
+      "precision": "point",
+      "label": "Scroggin Coffee and Eatery",
+      "note": "",
+      "sourceUrl": "https://www.openstreetmap.org/node/9903735907"
+    },
+    {
+      "catalogId": "f63",
+      "lat": -44.6954585,
+      "lng": 169.1364661,
+      "precision": "point",
+      "label": "Kika",
+      "note": "",
+      "sourceUrl": "https://www.openstreetmap.org/node/9182507017"
+    },
+    {
+      "catalogId": "f64",
+      "lat": -44.6829198,
+      "lng": 169.1889578,
+      "precision": "point",
+      "label": "Pembroke Pâtisserie",
+      "note": "",
+      "sourceUrl": "https://www.openstreetmap.org/node/6469057385"
+    },
+    {
+      "catalogId": "f65",
+      "lat": -44.8815199,
+      "lng": 169.003378,
+      "precision": "point",
+      "label": "Cardrona Hotel",
+      "note": "",
+      "sourceUrl": "https://www.openstreetmap.org/way/401605122"
+    },
+    {
+      "catalogId": "f66",
+      "lat": -45.0285101,
+      "lng": 168.9698003,
+      "precision": "address",
+      "label": "2300, Gibbston Highway, Gibbston, Queenstown-Lakes District, Otago, New Zealand / Aotearoa",
+      "note": "依原指南的 2300 Gibbston Highway 地址定位，餐廳入口與供餐狀態請看店家資訊。",
+      "sourceUrl": "https://www.openstreetmap.org/node/5691853128"
+    },
+    {
+      "catalogId": "f67",
+      "lat": -45.0122608,
+      "lng": 168.9148156,
+      "precision": "address",
+      "label": "1820, Gibbston Highway, Gibbston, Queenstown-Lakes District, Otago, New Zealand / Aotearoa",
+      "note": "標記為 1820 Gibbston Highway 酒莊園區地址，起司店與餐廳入口請依現場指標。",
+      "sourceUrl": "https://www.openstreetmap.org/node/5691853026"
+    },
+    {
+      "catalogId": "f68",
+      "lat": -45.0768113,
+      "lng": 168.7402958,
+      "precision": "address",
+      "label": "94, McAdam Drive, Homestead Bay, Hanleys Farm, Queenstown, Queenstown-Lakes District, Otago, 9371, New Zealand / Aotearoa",
+      "note": "依店家官網的 94 McAdam Drive 地址定位，餐廳位在 Lake Tewa 旁；請走餐廳入口，勿進球道。",
+      "sourceUrl": "https://www.openstreetmap.org/node/5633862065"
+    },
+    {
+      "catalogId": "f69",
+      "lat": -45.330387,
+      "lng": 168.7120153,
+      "precision": "address",
+      "label": "221, Kent Street, Kingston, Queenstown-Lakes District, Otago, New Zealand / Aotearoa",
+      "note": "依原指南的 221 Kent Street 地址定位，咖啡餐廳與火車營運須分別確認。",
+      "sourceUrl": "https://www.openstreetmap.org/node/5648566942"
+    },
+    {
+      "catalogId": "f70",
+      "lat": -45.0217471,
+      "lng": 168.7397323,
+      "precision": "point",
+      "label": "Patagonia",
+      "note": "標記為 Queenstown Airport 航廈內店點，安檢前後位置與營業狀態請先確認。",
+      "sourceUrl": "https://www.openstreetmap.org/node/12018616297"
+    }
+  ],
+  "unlocatedIds": []
+}
