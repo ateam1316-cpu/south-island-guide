@@ -1,0 +1,571 @@
+{
+  "schemaVersion": 1,
+  "note": "地區、精選與組合屬編輯分類，依原指南內容整理；不是即時導航或新的營運查核。",
+  "featuredAttractions": [
+    "a02",
+    "a14",
+    "a16",
+    "a21",
+    "a29",
+    "a35",
+    "a44",
+    "a46"
+  ],
+  "featuredFoods": [
+    "f03",
+    "f12",
+    "f16",
+    "f30",
+    "f33",
+    "f41",
+    "f51",
+    "f59"
+  ],
+  "quickAreas": [
+    "twizel",
+    "pukaki",
+    "cook",
+    "tekapo",
+    "frankton",
+    "queenstown"
+  ],
+  "areas": [
+    {
+      "id": "twizel",
+      "name": "特威澤爾",
+      "englishName": "Twizel",
+      "tagline": "湖畔慢走，鮭魚與日常補給",
+      "description": "把小鎮、運河與湖邊排在一起；適合當作進山前後的休息日。",
+      "timeHint": "半日慢遊，或拆成住宿期間的短段",
+      "foodHint": "鮭魚主餐、咖啡早午餐、超市自煮",
+      "caution": "湖岸入口要走公共區；超市熟食依現場供應。",
+      "attractionIds": [
+        "a01",
+        "a05",
+        "a11",
+        "a13"
+      ],
+      "foodIds": [
+        "f01",
+        "f02",
+        "f03",
+        "f04",
+        "f05",
+        "f06",
+        "f07",
+        "f08",
+        "f09"
+      ],
+      "featuredAttractions": [
+        "a01",
+        "a11",
+        "a13"
+      ],
+      "featuredFoods": [
+        "f03",
+        "f02",
+        "f08"
+      ],
+      "combo": {
+        "name": "湖畔散步＋鮭魚午餐",
+        "description": "先在 Ruataniwha 湖岸短走，再到鮭魚農場吃午餐；點與點之間開車移動。",
+        "ids": [
+          "a01",
+          "f03"
+        ]
+      }
+    },
+    {
+      "id": "pukaki",
+      "name": "普卡基湖沿線",
+      "englishName": "Lake Pukaki / SH80",
+      "tagline": "牛奶藍湖水，順路看庫克山",
+      "description": "南端觀景區與 Peter’s Lookout 是快速認識湖景的兩個停靠。",
+      "timeHint": "每站 15–40 分鐘；可接庫克山路線",
+      "foodHint": "鮭魚野餐補給、季節冰淇淋",
+      "caution": "零售鮭魚不等於完整午餐；薰衣草小店有季節限制。",
+      "attractionIds": [
+        "a02",
+        "a03",
+        "a04"
+      ],
+      "foodIds": [
+        "f10",
+        "f11"
+      ],
+      "featuredAttractions": [
+        "a02",
+        "a03"
+      ],
+      "featuredFoods": [
+        "f10",
+        "f11"
+      ],
+      "combo": {
+        "name": "湖景兩站＋野餐補給",
+        "description": "到南端鮭魚店補給，再看南端觀景區與 Peter’s Lookout；另帶麵包、蔬菜和水。",
+        "ids": [
+          "f10",
+          "a02",
+          "a03"
+        ]
+      }
+    },
+    {
+      "id": "ohau",
+      "name": "歐豪湖與小湖",
+      "englishName": "Lake Ōhau / Middleton",
+      "tagline": "山湖放空，帶一份野餐就好",
+      "description": "大湖看開闊山景，小湖看樹影與水面；不用一直換景點。",
+      "timeHint": "放鬆半日，兩處各選一小段湖岸",
+      "foodHint": "這區未收錄可靠餐飲，先在 Twizel 採買",
+      "caution": "這裡的用餐推薦是出發前補給，與湖岸不在同一地點。",
+      "attractionIds": [
+        "a06",
+        "a07"
+      ],
+      "foodIds": [],
+      "featuredAttractions": [
+        "a06",
+        "a07"
+      ],
+      "featuredFoods": [],
+      "combo": {
+        "name": "先採買，再看兩座湖",
+        "description": "先在 Twizel 買野餐材料，再開車到 Ōhau 和 Middleton；不預設湖邊能買到午餐。",
+        "ids": [
+          "f08",
+          "a06",
+          "a07"
+        ]
+      }
+    },
+    {
+      "id": "omarama",
+      "name": "奧瑪拉馬與山口",
+      "englishName": "Omarama / Lindis Pass",
+      "tagline": "黏土地貌、泡湯與公路短停",
+      "description": "適合在兩個基地之間停留，或另留半日看地貌與泡熱水池。",
+      "timeHint": "移動日短停；峭壁加泡池另留半日",
+      "foodHint": "肉派、咖啡與小鎮熱食",
+      "caution": "Clay Cliffs 有碎石路；先查租車限制，泡池需預約。",
+      "attractionIds": [
+        "a08",
+        "a09",
+        "a10",
+        "a12"
+      ],
+      "foodIds": [
+        "f24",
+        "f25"
+      ],
+      "featuredAttractions": [
+        "a10",
+        "a08",
+        "a09"
+      ],
+      "featuredFoods": [
+        "f24",
+        "f25"
+      ],
+      "combo": {
+        "name": "小鎮午餐＋戶外熱水池",
+        "description": "在 Omarama 午餐後，到已預約的熱水池放鬆；不再硬加長健行。",
+        "ids": [
+          "f24",
+          "a09"
+        ]
+      }
+    },
+    {
+      "id": "cook",
+      "name": "奧拉基／庫克山",
+      "englishName": "Aoraki / Mount Cook",
+      "tagline": "冰河谷與山景，先決定走多遠",
+      "description": "Hooker 看冰河谷；Kea Point 適合較短路線；Tasman 看冰河湖地貌。",
+      "timeHint": "短線與長線擇一；Hooker 完整版另留 3.5–4.5 小時",
+      "foodHint": "山村景觀咖啡、健行自備午餐",
+      "caution": "山區依天氣與 DOC 公告調整；觀景台可能有階梯。",
+      "attractionIds": [
+        "a14",
+        "a15",
+        "a16",
+        "a17",
+        "a18",
+        "a19",
+        "a20",
+        "a59"
+      ],
+      "foodIds": [
+        "f12",
+        "f13",
+        "f14",
+        "f15"
+      ],
+      "featuredAttractions": [
+        "a14",
+        "a15",
+        "a16"
+      ],
+      "featuredFoods": [
+        "f12",
+        "f13"
+      ],
+      "combo": {
+        "name": "Kea Point＋山村午餐",
+        "description": "選一條中短步道，回山村吃午餐與看遊客中心；三處之間依入口開車移動。",
+        "ids": [
+          "a15",
+          "f12",
+          "a19"
+        ]
+      }
+    },
+    {
+      "id": "tekapo",
+      "name": "蒂卡波湖",
+      "englishName": "Lake Tekapo",
+      "tagline": "石教堂、藍湖與山頂全景",
+      "description": "第一次來先看教堂與湖岸，天氣允許再開車上 Mt John。",
+      "timeHint": "一日；泡池與較長步道擇一",
+      "foodHint": "日式鮭魚丼、咖啡、魚薯餐車",
+      "caution": "Mt John 道路有開放限制與通行費；餐車要查出攤。",
+      "attractionIds": [
+        "a21",
+        "a22",
+        "a23",
+        "a24",
+        "a25",
+        "a26",
+        "a27",
+        "a28"
+      ],
+      "foodIds": [
+        "f16",
+        "f17",
+        "f18",
+        "f19",
+        "f20",
+        "f21",
+        "f22",
+        "f23"
+      ],
+      "featuredAttractions": [
+        "a21",
+        "a22",
+        "a27"
+      ],
+      "featuredFoods": [
+        "f16",
+        "f18",
+        "f20"
+      ],
+      "combo": {
+        "name": "教堂湖岸＋日式午餐＋Mt John",
+        "description": "湖岸散步後在鎮上吃午餐，天候及道路開放時再上 Mt John；道路費另計。",
+        "ids": [
+          "a21",
+          "f16",
+          "a22"
+        ]
+      }
+    },
+    {
+      "id": "frankton",
+      "name": "法蘭克頓與半島",
+      "englishName": "Frankton / Kelvin Heights",
+      "tagline": "近郊湖岸，生活補給最方便",
+      "description": "碼頭、湖岸與 Kelvin 半島可分次短走，採買和用餐也好安排。",
+      "timeHint": "半日一段，不必走完整湖岸",
+      "foodHint": "碼頭早午餐、亞洲熱食、超市採買",
+      "caution": "Frankton 範圍大，碼頭與商圈不一定能短程步行。",
+      "attractionIds": [
+        "a29",
+        "a30",
+        "a32",
+        "a34"
+      ],
+      "foodIds": [
+        "f30",
+        "f31",
+        "f32",
+        "f33",
+        "f34",
+        "f35",
+        "f36",
+        "f37",
+        "f38",
+        "f39",
+        "f40",
+        "f70"
+      ],
+      "featuredAttractions": [
+        "a29",
+        "a30",
+        "a32"
+      ],
+      "featuredFoods": [
+        "f30",
+        "f33",
+        "f38"
+      ],
+      "combo": {
+        "name": "碼頭早餐＋湖岸慢走",
+        "description": "先在碼頭用餐，再選 Frankton 湖岸 30–45 分鐘短段；與 Kelvin 半島分開安排更輕鬆。",
+        "ids": [
+          "f30",
+          "a29"
+        ]
+      }
+    },
+    {
+      "id": "queenstown",
+      "name": "皇后鎮市中心",
+      "englishName": "Queenstown",
+      "tagline": "湖岸、公園與市區美食一次看",
+      "description": "把花園、湖灣與小店放同一天；想看高處全景再選纜車。",
+      "timeHint": "半日至一日，可搭公車往返",
+      "foodHint": "漢堡、烘焙、拉麵與慶祝餐",
+      "caution": "纜車與完整登山步道的活動量差很多，不能視為同類。",
+      "attractionIds": [
+        "a35",
+        "a36",
+        "a37",
+        "a60",
+        "a61"
+      ],
+      "foodIds": [
+        "f41",
+        "f42",
+        "f43",
+        "f44",
+        "f45",
+        "f46",
+        "f47",
+        "f48",
+        "f49",
+        "f50"
+      ],
+      "featuredAttractions": [
+        "a35",
+        "a36"
+      ],
+      "featuredFoods": [
+        "f41",
+        "f42",
+        "f46"
+      ],
+      "combo": {
+        "name": "花園湖岸＋市區一餐",
+        "description": "花園與湖岸分段散步，再選市區午餐；漢堡排隊過長就換同區其他店。",
+        "ids": [
+          "a35",
+          "f41"
+        ]
+      }
+    },
+    {
+      "id": "arrowtown",
+      "name": "箭鎮與海耶斯湖",
+      "englishName": "Arrowtown / Lake Hayes",
+      "tagline": "老街、河岸與湖面倒影",
+      "description": "箭鎮看歷史街屋與河岸，Lake Hayes 走一小段開放湖岸。",
+      "timeHint": "輕鬆半日至一日",
+      "foodHint": "庭院早午餐、肉派與慢煮料理",
+      "caution": "Lake Hayes 依步道與橋梁公告走開放段，不能預設全環線。",
+      "attractionIds": [
+        "a33",
+        "a46"
+      ],
+      "foodIds": [
+        "f51",
+        "f52",
+        "f53",
+        "f54",
+        "f55",
+        "f56"
+      ],
+      "featuredAttractions": [
+        "a46",
+        "a33"
+      ],
+      "featuredFoods": [
+        "f51",
+        "f53",
+        "f54"
+      ],
+      "combo": {
+        "name": "老街河岸＋庭院午餐",
+        "description": "先走箭鎮老街與短段河岸，再用午餐；若加 Lake Hayes，就縮短其中一段步行。",
+        "ids": [
+          "a46",
+          "f51"
+        ]
+      }
+    },
+    {
+      "id": "glenorchy",
+      "name": "格林諾奇湖景公路",
+      "englishName": "Glenorchy Road / Glenorchy",
+      "tagline": "沿湖公路、紅船屋與濕地",
+      "description": "去程挑一個觀景停靠，抵達後看碼頭和潟湖；回程湖灣擇一。",
+      "timeHint": "Glenorchy 一日；近處湖灣可只排半日",
+      "foodHint": "鎮上派、沙拉與野餐外帶",
+      "caution": "沿線湖灣到 Glenorchy 距離不同，不代表都在鎮上附近。",
+      "attractionIds": [
+        "a38",
+        "a39",
+        "a40",
+        "a41",
+        "a42",
+        "a43",
+        "a44",
+        "a45"
+      ],
+      "foodIds": [
+        "f57",
+        "f58"
+      ],
+      "featuredAttractions": [
+        "a43",
+        "a44",
+        "a39"
+      ],
+      "featuredFoods": [
+        "f57",
+        "f58"
+      ],
+      "combo": {
+        "name": "公路觀景＋碼頭潟湖＋外帶午餐",
+        "description": "先停 Bennetts Bluff，再到 Glenorchy 買午餐、看碼頭與潟湖；木棧道積水就取消。",
+        "ids": [
+          "a43",
+          "f57",
+          "a44"
+        ]
+      }
+    },
+    {
+      "id": "cromwell",
+      "name": "克倫威爾與河谷",
+      "englishName": "Cromwell / Gibbston",
+      "tagline": "古蹟湖岸，兩個基地間的停靠",
+      "description": "Cromwell 可走古蹟區；Gibbston 則看河谷與吊橋，不用一次全排。",
+      "timeHint": "移動日午餐加短走，或另排半日",
+      "foodHint": "古蹟區咖啡、果園補給、河谷餐廳",
+      "caution": "本區橫跨多處公路停靠，請按行進方向選店。",
+      "attractionIds": [
+        "a47",
+        "a48",
+        "a49",
+        "a50"
+      ],
+      "foodIds": [
+        "f26",
+        "f27",
+        "f28",
+        "f29",
+        "f66",
+        "f67"
+      ],
+      "featuredAttractions": [
+        "a49",
+        "a48"
+      ],
+      "featuredFoods": [
+        "f27",
+        "f26",
+        "f29"
+      ],
+      "combo": {
+        "name": "古蹟區短走＋咖啡午餐",
+        "description": "到 Cromwell 古蹟區與 Lake Dunstan 湖岸短走，再在古蹟區吃午餐；當日供餐先確認。",
+        "ids": [
+          "a49",
+          "f27"
+        ]
+      }
+    },
+    {
+      "id": "wanaka",
+      "name": "瓦納卡與周邊湖泊",
+      "englishName": "Wānaka / Cardrona",
+      "tagline": "湖中樹與湖畔，一天少選幾站",
+      "description": "先看 Wānaka 湖岸；想更安靜可改 Eely Point，不必一直追拍照點。",
+      "timeHint": "從 Frankton 出發以一日為主",
+      "foodHint": "熟食餐盤、墨西哥捲餅、咖啡烘焙",
+      "caution": "Cardrona 只在走 Crown Range 時順路，Albert Town 烘焙店也須看方向。",
+      "attractionIds": [
+        "a51",
+        "a52",
+        "a53",
+        "a54",
+        "a55",
+        "a56",
+        "a62"
+      ],
+      "foodIds": [
+        "f59",
+        "f60",
+        "f61",
+        "f62",
+        "f63",
+        "f64",
+        "f65"
+      ],
+      "featuredAttractions": [
+        "a51",
+        "a52"
+      ],
+      "featuredFoods": [
+        "f59",
+        "f61",
+        "f60"
+      ],
+      "combo": {
+        "name": "湖畔水中樹＋熟食餐盤",
+        "description": "Wānaka 湖岸分段散步，中午選 Big Fig；想坐著野餐可換 Eely Point。",
+        "ids": [
+          "a51",
+          "f59"
+        ]
+      }
+    },
+    {
+      "id": "kingston",
+      "name": "傑克角與金斯頓方向",
+      "englishName": "Jack’s Point / Kingston",
+      "tagline": "換個方向看湖，山壁更開闊",
+      "description": "Jack’s Point 看草坡湖景；Devil’s Staircase 與 Kingston 是另一段南向公路。",
+      "timeHint": "近處半日，或沿 SH6 南向看湖",
+      "foodHint": "湖畔會所早午餐、小鎮咖啡",
+      "caution": "Jack’s Point 與 Kingston 不在同一小鎮，用餐依實際停靠位置選。",
+      "attractionIds": [
+        "a31",
+        "a57",
+        "a58"
+      ],
+      "foodIds": [
+        "f68",
+        "f69"
+      ],
+      "featuredAttractions": [
+        "a31",
+        "a58"
+      ],
+      "featuredFoods": [
+        "f68",
+        "f69"
+      ],
+      "combo": {
+        "name": "南向觀景短停＋金斯頓午餐",
+        "description": "沿 SH6 到 Devil’s Staircase 正規停車區短停，再到 Kingston 湖岸與小鎮用餐。",
+        "ids": [
+          "a57",
+          "a58",
+          "f69"
+        ]
+      }
+    }
+  ]
+}

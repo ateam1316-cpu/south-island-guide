@@ -20,7 +20,11 @@
       "sourceUrl": "https://www.mackenzienz.com/visit-twizel/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Lake%20Ruataniwha%20Lake%20Ruataniwha%20Reserve%EF%BC%8CMax%20Smith%20Drive%EF%BC%8CTwizel",
       "photo": null,
-      "pageUrl": "attractions/#a01"
+      "pageUrl": "attractions/#a01",
+      "areaId": "twizel",
+      "summary": "湖面寬闊、遠方有山稜，適合看水色與湖畔野餐；划船賽事期間會較熱鬧。",
+      "planningMode": "stroll",
+      "planningLabel": "散步可分段"
     },
     {
       "id": "a02",
@@ -40,7 +44,11 @@
       "sourceUrl": "https://www.mackenzienz.com/visit-lake-pukaki/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Lake%20Pukaki%20Visitor%20Centre%20%26%20Viewpoint%20SH8%EF%BC%8FTekapo%E2%80%93Twizel%20Road%EF%BC%8CLake%20Pukaki%20Visitor%20Centre%20%E5%85%AC%E5%85%B1%E8%A7%80%E6%99%AF%E5%81%9C%E8%BB%8A%E5%8D%80",
       "photo": "pukaki",
-      "pageUrl": "attractions/#a02"
+      "pageUrl": "attractions/#a02",
+      "areaId": "pukaki",
+      "summary": "經典牛奶藍湖水與庫克山（Aoraki/Mount Cook）遠景。",
+      "planningMode": "view",
+      "planningLabel": "少走路看景"
     },
     {
       "id": "a03",
@@ -60,7 +68,11 @@
       "sourceUrl": "https://www.mackenzienz.com/visit-lake-pukaki/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Peter%E2%80%99s%20Lookout%20SH80%EF%BC%8FMount%20Cook%20Road%EF%BC%8CPeter%E2%80%99s%20Lookout%20%E6%8C%87%E6%A8%99%E5%81%9C%E8%BB%8A%E5%8D%80%EF%BC%8CLake%20Pukaki%20%E8%A5%BF%E5%B2%B8",
       "photo": "pukaki",
-      "pageUrl": "attractions/#a03"
+      "pageUrl": "attractions/#a03",
+      "areaId": "pukaki",
+      "summary": "從較高的位置看彎曲湖岸、公路與雪山，是前往庫克山（Aoraki/Mount Cook）沿線很值得停的一站。",
+      "planningMode": "view",
+      "planningLabel": "少走路看景"
     },
     {
       "id": "a04",
@@ -80,7 +92,11 @@
       "sourceUrl": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/canterbury/places/lake-pukaki-area/things-to-do/pukaki-kettle-hole-track/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Pukaki%20Kettle%20Hole%20Track%20SH8%20%E6%97%81%20Pukaki%20Kettle%20Hole%20Track%20%E6%8C%87%E6%A8%99%E7%A2%8E%E7%9F%B3%E6%94%AF%E8%B7%AF%E5%8F%8A%E7%99%BB%E5%B1%B1%E5%8F%A3%E5%81%9C%E8%BB%8A%E5%8D%80",
       "photo": null,
-      "pageUrl": "attractions/#a04"
+      "pageUrl": "attractions/#a04",
+      "areaId": "pukaki",
+      "summary": "冰河遺留的壺穴地形、草原與湖景，視野開闊，與湖岸拍照的感受不同。",
+      "planningMode": "hike",
+      "planningLabel": "步道／有起伏"
     },
     {
       "id": "a05",
@@ -100,7 +116,11 @@
       "sourceUrl": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/canterbury/places/twizel-area/things-to-do/twizel-river-trail/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Twizel%20River%20Trail%20SH8%20%E5%B0%8D%E9%9D%A2%20Twizel%20River%20Trail%20%E6%8C%87%E6%A8%99%E5%85%A5%E5%8F%A3%EF%BC%8CTwizel%EF%BC%9B%E4%BE%9D%E7%8F%BE%E5%A0%B4%E5%85%AC%E5%85%B1%E5%85%A5%E5%8F%A3%E5%81%9C%E8%BB%8A",
       "photo": null,
-      "pageUrl": "attractions/#a05"
+      "pageUrl": "attractions/#a05",
+      "areaId": "twizel",
+      "summary": "河岸、柳樹與鄉間景觀，比大景點更貼近日常自然環境。",
+      "planningMode": "stroll",
+      "planningLabel": "散步可分段"
     },
     {
       "id": "a06",
@@ -120,7 +140,11 @@
       "sourceUrl": "https://www.mackenzienz.com/visit-lake-ohau/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Lake%20%C5%8Chau%20Lake%20%C5%8Chau%20Road%EF%BC%8CLake%20%C5%8Chau%20%E6%9D%91%E8%90%BD%E9%99%84%E8%BF%91%E6%9C%89%E6%A8%99%E7%A4%BA%E7%9A%84%E5%85%AC%E5%85%B1%E6%B9%96%E5%B2%B8%E5%85%A5%E5%8F%A3",
       "photo": null,
-      "pageUrl": "attractions/#a06"
+      "pageUrl": "attractions/#a06",
+      "areaId": "ohau",
+      "summary": "山脈夾著長湖，湖岸較有空曠感，是很適合替換購物或趕景點的一個放鬆半日。",
+      "planningMode": "stroll",
+      "planningLabel": "散步可分段"
     },
     {
       "id": "a07",
@@ -140,7 +164,11 @@
       "sourceUrl": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/canterbury/places/twizel-area/things-to-do/lake-middleton-campsite/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Lake%20Middleton%20Lake%20Middleton%20Campsite%20%E5%85%AC%E5%85%B1%E5%85%A5%E5%8F%A3%EF%BC%8CLake%20%C5%8Chau%20Road%EF%BC%8CLake%20%C5%8Chau",
       "photo": null,
-      "pageUrl": "attractions/#a07"
+      "pageUrl": "attractions/#a07",
+      "areaId": "ohau",
+      "summary": "緊鄰 Ōhau 的小湖，尺度親切、適合看樹影與水面，與大湖可形成不同的景色。",
+      "planningMode": "stroll",
+      "planningLabel": "散步可分段"
     },
     {
       "id": "a08",
@@ -160,7 +188,11 @@
       "sourceUrl": "https://www.newzealand.com/int/feature/omarama-clay-cliffs/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Omarama%20Clay%20Cliffs%20Henburn%20Road%EF%BC%8C%E7%B6%93%20Quailburn%20Road%20%E9%80%B2%E5%85%A5%EF%BC%8COmarama%20Clay%20Cliffs%20%E5%85%A5%E5%8F%A3",
       "photo": null,
-      "pageUrl": "attractions/#a08"
+      "pageUrl": "attractions/#a08",
+      "areaId": "omarama",
+      "summary": "尖塔與溝壑組成的乾燥地貌，風景與南島常見的湖泊、雪山明顯不同。",
+      "planningMode": "hike",
+      "planningLabel": "步道／有起伏"
     },
     {
       "id": "a09",
@@ -180,7 +212,11 @@
       "sourceUrl": "https://www.hottubsomarama.co.nz/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Hot%20Tubs%20Omarama%2029%20Omarama%20Avenue%EF%BC%88SH8%EF%BC%89%EF%BC%8COmarama",
       "photo": null,
-      "pageUrl": "attractions/#a09"
+      "pageUrl": "attractions/#a09",
+      "areaId": "omarama",
+      "summary": "戶外私人熱水池可望向鄉間，是適合兩人放鬆的付費體驗；它是經營式泡湯設施。",
+      "planningMode": "activity",
+      "planningLabel": "泡湯／觀星體驗"
     },
     {
       "id": "a10",
@@ -200,7 +236,11 @@
       "sourceUrl": "https://www.newzealand.com/int/feature/lindis-pass/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Lindis%20Pass%20Summit%20Lookout%20SH8%EF%BC%8FOmarama%E2%80%93Lindis%20Pass%20Road%EF%BC%8CLindis%20Pass%20Summit%20Scenic%20Lookout%20%E5%81%9C%E8%BB%8A%E5%8D%80",
       "photo": null,
-      "pageUrl": "attractions/#a10"
+      "pageUrl": "attractions/#a10",
+      "areaId": "omarama",
+      "summary": "金褐色叢草山丘與高地公路，是皇后鎮（Queenstown）和 Twizel 之間很有代表性的路景。",
+      "planningMode": "view",
+      "planningLabel": "少走路看景"
     },
     {
       "id": "a11",
@@ -220,7 +260,11 @@
       "sourceUrl": "https://www.highcountrysalmon.co.nz/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=High%20Country%20Salmon%202602%20Twizel%E2%80%93Omarama%20Highway%EF%BC%8CGlenbrook%EF%BC%8CTwizel%20%E5%8D%97%E5%81%B4",
       "photo": null,
-      "pageUrl": "attractions/#a11"
+      "pageUrl": "attractions/#a11",
+      "areaId": "twizel",
+      "summary": "在運河水色旁看鮭魚養殖，也可吃點東西或買魚回住宿料理，是生活採買與景觀兼具的停靠。",
+      "planningMode": "view",
+      "planningLabel": "少走路看景"
     },
     {
       "id": "a12",
@@ -240,7 +284,11 @@
       "sourceUrl": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/canterbury/places/lake-benmore-and-lake-aviemore-area/things-to-do/benmore-peninsula-walk/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Benmore%20Peninsula%20Walk%20Benmore%20Dam%20%E4%B8%8A%E6%96%B9%E5%85%AC%E8%B7%AF%E7%9B%A1%E9%A0%AD%E5%81%9C%E8%BB%8A%E5%8D%80%EF%BC%8C%E7%B6%93%20Otematata%E3%80%81Loch%20Laird%20Road%20%E5%89%8D%E5%BE%80",
       "photo": null,
-      "pageUrl": "attractions/#a12"
+      "pageUrl": "attractions/#a12",
+      "areaId": "omarama",
+      "summary": "半島上的樹林、湖灣與水壩周邊景色，適合想看不同湖泊並願意多開一段的人。",
+      "planningMode": "hike",
+      "planningLabel": "步道／有起伏"
     },
     {
       "id": "a13",
@@ -260,7 +308,11 @@
       "sourceUrl": "https://twizel-stargazing.com/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Twizel%20Stargazing%20Distinction%20Mackenzie%20Country%20Hotel%20%E9%9B%86%E5%90%88%E5%8D%80%EF%BC%8COstler%20Road%20%26%20Wairepo%20Road%20%E8%B7%AF%E5%8F%A3%EF%BC%8CTwizel%EF%BC%9B%E4%BB%A5%E8%A8%82%E5%96%AE%E7%82%BA%E6%BA%96",
       "photo": null,
-      "pageUrl": "attractions/#a13"
+      "pageUrl": "attractions/#a13",
+      "areaId": "twizel",
+      "summary": "不用夜間遠程往返 Tekapo，就有機會在麥肯錫盆地（Mackenzie Basin）觀星；導覽也有助辨認南半球星座。",
+      "planningMode": "activity",
+      "planningLabel": "泡湯／觀星體驗"
     },
     {
       "id": "a14",
@@ -280,7 +332,11 @@
       "sourceUrl": "https://www.doc.govt.nz/hooker-valley-track",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Hooker%20Valley%20Track%20White%20Horse%20Hill%20car%20park%EF%BC%8CHooker%20Valley%20Road%EF%BC%8CAoraki/Mount%20Cook",
       "photo": "hooker",
-      "pageUrl": "attractions/#a14"
+      "pageUrl": "attractions/#a14",
+      "areaId": "cook",
+      "summary": "吊橋、冰河谷、山峰與冰河湖構成經典庫克山（Aoraki/Mount Cook）風景；視野很值得留給好天氣。",
+      "planningMode": "hike",
+      "planningLabel": "步道／有起伏"
     },
     {
       "id": "a15",
@@ -300,7 +356,11 @@
       "sourceUrl": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/canterbury/places/aoraki-mount-cook-national-park/things-to-do/tracks/kea-point-track/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Kea%20Point%20Track%20White%20Horse%20Hill%20car%20park%EF%BC%8CHooker%20Valley%20Road%EF%BC%8CAoraki/Mount%20Cook",
       "photo": "kea",
-      "pageUrl": "attractions/#a15"
+      "pageUrl": "attractions/#a15",
+      "areaId": "cook",
+      "summary": "可看 Mueller Glacier 冰磧與山壁，和 Hooker Valley 的吊橋湖景不同，適合旅客的中短程散步。",
+      "planningMode": "stroll",
+      "planningLabel": "散步可分段"
     },
     {
       "id": "a16",
@@ -320,7 +380,11 @@
       "sourceUrl": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/canterbury/places/aoraki-mount-cook-national-park/things-to-do/tracks/tasman-glacier-view-track/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Tasman%20Glacier%20View%20/%20Lake%20Walks%20Tasman%20Glacier%20car%20park%EF%BC%88Blue%20Lakes%20car%20park%EF%BC%89%EF%BC%8CTasman%20Valley%20Road",
       "photo": "tasman",
-      "pageUrl": "attractions/#a16"
+      "pageUrl": "attractions/#a16",
+      "areaId": "cook",
+      "summary": "可從高處看冰河湖與遠方冰河末端；湖中是否有浮冰並不固定。",
+      "planningMode": "hike",
+      "planningLabel": "步道／有起伏"
     },
     {
       "id": "a17",
@@ -340,7 +404,11 @@
       "sourceUrl": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/canterbury/places/aoraki-mount-cook-national-park/things-to-do/tracks/glencoe-walk/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Glencoe%20Walk%20The%20Hermitage%20%E5%BE%8C%E6%96%B9%E6%AD%A5%E9%81%93%E5%85%A5%E5%8F%A3%EF%BC%8CTerrace%20Road%EF%BC%8CAoraki/Mount%20Cook%20Village",
       "photo": null,
-      "pageUrl": "attractions/#a17"
+      "pageUrl": "attractions/#a17",
+      "areaId": "cook",
+      "summary": "從林間走到小展望點，看村落與山景，適合在咖啡、午餐前後補一段自然活動。",
+      "planningMode": "stroll",
+      "planningLabel": "散步可分段"
     },
     {
       "id": "a18",
@@ -360,7 +428,11 @@
       "sourceUrl": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/canterbury/places/aoraki-mount-cook-national-park/things-to-do/tracks/governors-bush-walk/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Governors%20Bush%20Walk%20Mount%20Cook%20Public%20Shelter%EF%BC%8CBowen%20Drive%EF%BC%8CAoraki/Mount%20Cook%20Village",
       "photo": null,
-      "pageUrl": "attractions/#a18"
+      "pageUrl": "attractions/#a18",
+      "areaId": "cook",
+      "summary": "原生林、鳥聲與局部山景，比空曠冰河谷更有遮蔽，適合想看森林的一天。",
+      "planningMode": "stroll",
+      "planningLabel": "散步可分段"
     },
     {
       "id": "a19",
@@ -380,7 +452,11 @@
       "sourceUrl": "https://www.doc.govt.nz/footer-links/contact-us/visitor-centres/aoraki-mount-cook-national-park-visitor-centre/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Aoraki/Mount%20Cook%20Village%20%26%20Visitor%20Centre%20Aoraki/Mount%20Cook%20National%20Park%20Visitor%20Centre%EF%BC%8C1%20Larch%20Grove%EF%BC%9B%E6%9D%91%E5%85%A7%20Terrace%20Road%20%E4%B8%80%E5%B8%B6",
       "photo": null,
-      "pageUrl": "attractions/#a19"
+      "pageUrl": "attractions/#a19",
+      "areaId": "cook",
+      "summary": "認識冰河、登山與地方故事，也能在村中以低體力方式看山。",
+      "planningMode": "stroll",
+      "planningLabel": "散步可分段"
     },
     {
       "id": "a20",
@@ -400,7 +476,11 @@
       "sourceUrl": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/canterbury/places/aoraki-mount-cook-national-park/things-to-do/tracks/red-tarns-track/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Red%20Tarns%20Track%20Mount%20Cook%20Public%20Shelter%EF%BC%8CBowen%20Drive%EF%BC%8CAoraki/Mount%20Cook%20Village",
       "photo": null,
-      "pageUrl": "attractions/#a20"
+      "pageUrl": "attractions/#a20",
+      "areaId": "cook",
+      "summary": "高處小池、紅色水生植物與整個谷地的展望，適合想比 Kea Point 再多一點爬升的人。",
+      "planningMode": "hike",
+      "planningLabel": "步道／有起伏"
     },
     {
       "id": "a21",
@@ -420,7 +500,11 @@
       "sourceUrl": "https://www.churchofthegoodshepherd.org.nz/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Church%20of%20the%20Good%20Shepherd%20%26%20Lakeshore%20Pioneer%20Drive%EF%BC%8CLake%20Tekapo%EF%BC%9B%E6%95%99%E5%A0%82%E8%88%87%E7%89%A7%E7%BE%8A%E7%8A%AC%E9%9B%95%E5%83%8F%E5%91%A8%E9%82%8A%E5%85%AC%E5%85%B1%E6%B9%96%E5%B2%B8",
       "photo": "tekapo",
-      "pageUrl": "attractions/#a21"
+      "pageUrl": "attractions/#a21",
+      "areaId": "tekapo",
+      "summary": "小教堂、石造建築與藍湖是 Tekapo 經典畫面，湖岸可延伸短走。",
+      "planningMode": "stroll",
+      "planningLabel": "散步可分段"
     },
     {
       "id": "a22",
@@ -440,7 +524,11 @@
       "sourceUrl": "https://www.darkskyproject.com/dine/astro-cafe/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Mt%20John%20Summit%20%26%20Astro%20Caf%C3%A9%20Godley%20Peaks%20Road%20%E8%BD%89%20Mt%20John%20%E7%A7%81%E4%BA%BA%E6%94%B6%E8%B2%BB%E9%81%93%E8%B7%AF%EF%BC%8CLake%20Tekapo",
       "photo": null,
-      "pageUrl": "attractions/#a22"
+      "pageUrl": "attractions/#a22",
+      "areaId": "tekapo",
+      "summary": "從高處看 Tekapo、周邊小湖與盆地，是低步行量取得大景的選擇。",
+      "planningMode": "view",
+      "planningLabel": "少走路看景"
     },
     {
       "id": "a23",
@@ -460,7 +548,11 @@
       "sourceUrl": "https://www.laketekaponz.co.nz/walks-bike-rides",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Lake%20Tekapo%20Peninsula%20Walkway%20Godley%20Peaks%20Road%EF%BC%8CMt%20John%20%E5%8C%97%E5%81%B4%20Peninsula%20Walkway%20%E6%8C%87%E6%A8%99%E5%81%9C%E8%BB%8A%E5%8D%80",
       "photo": null,
-      "pageUrl": "attractions/#a23"
+      "pageUrl": "attractions/#a23",
+      "areaId": "tekapo",
+      "summary": "開闊半島與較少建築的湖景，適合想遠離教堂人潮、看廣闊景色的人。",
+      "planningMode": "hike",
+      "planningLabel": "步道／有起伏"
     },
     {
       "id": "a24",
@@ -480,7 +572,11 @@
       "sourceUrl": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/canterbury/places/lake-tekapo-area/things-to-do/cowans-hill-track/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Cowans%20Hill%20Track%20Hamilton%20Drive%20%E5%85%AC%E5%85%B1%E5%81%9C%E8%BB%8A%E5%8D%80%EF%BC%8CLake%20Tekapo%EF%BC%9B%E4%BE%9D%20Cowans%20Hill%20%E6%8C%87%E6%A8%99%E5%85%A5%E5%BE%91",
       "photo": null,
-      "pageUrl": "attractions/#a24"
+      "pageUrl": "attractions/#a24",
+      "areaId": "tekapo",
+      "summary": "森林、草地、小池與局部展望，和 Tekapo 西側湖岸的風景不同。",
+      "planningMode": "hike",
+      "planningLabel": "步道／有起伏"
     },
     {
       "id": "a25",
@@ -500,7 +596,11 @@
       "sourceUrl": "https://www.laketekaponz.co.nz/walks-bike-rides",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Lake%20Tekapo%20Regional%20Park%20Lilybank%20Road%20%E5%85%AC%E5%85%B1%E5%81%9C%E8%BB%8A%E5%8D%80%EF%BC%8C%E8%B7%9D%20SH8%20%E8%B7%AF%E5%8F%A3%E7%B4%84%201.5%20%E5%85%AC%E9%87%8C%EF%BC%8CLake%20Tekapo%20%E6%9D%B1%E5%B2%B8",
       "photo": null,
-      "pageUrl": "attractions/#a25"
+      "pageUrl": "attractions/#a25",
+      "areaId": "tekapo",
+      "summary": "東岸林地與湖畔路徑，可用較彈性的方式散步，風吹時也能挑有樹木遮蔽的區段。",
+      "planningMode": "stroll",
+      "planningLabel": "散步可分段"
     },
     {
       "id": "a26",
@@ -520,7 +620,11 @@
       "sourceUrl": "https://www.laketekaponz.co.nz/walks-bike-rides",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Lake%20Alexandrina%20%26%20Lake%20McGregor%20Godley%20Peaks%20Road%20%E5%8F%8A%E6%B9%96%E6%B3%8A%E5%85%AC%E5%85%B1%E6%94%AF%E8%B7%AF%E5%85%A5%E5%8F%A3%EF%BC%8CLake%20Alexandrina%20%E5%8D%97%E7%AB%AF%EF%BC%8FLake%20McGregor",
       "photo": null,
-      "pageUrl": "attractions/#a26"
+      "pageUrl": "attractions/#a26",
+      "areaId": "tekapo",
+      "summary": "小湖、草坡與山地背景，比 Tekapo 大湖更有寧靜感，適合兩人慢慢坐著看水。",
+      "planningMode": "stroll",
+      "planningLabel": "散步可分段"
     },
     {
       "id": "a27",
@@ -540,7 +644,11 @@
       "sourceUrl": "https://tekaposprings.co.nz/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Tekapo%20Springs%20300%20Lakeside%20Drive%EF%BC%8CLake%20Tekapo",
       "photo": null,
-      "pageUrl": "attractions/#a27"
+      "pageUrl": "attractions/#a27",
+      "areaId": "tekapo",
+      "summary": "在山坡與湖景旁泡熱水池，適合做為健行後的放鬆活動；屬加熱池設施。",
+      "planningMode": "activity",
+      "planningLabel": "泡湯／觀星體驗"
     },
     {
       "id": "a28",
@@ -560,7 +668,11 @@
       "sourceUrl": "https://www.darkskyproject.com/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Dark%20Sky%20Project%201%20Motuariki%20Lane%EF%BC%8CLake%20Tekapo%EF%BC%9B%E5%A4%9C%E9%96%93%E8%A1%8C%E7%A8%8B%E9%9B%86%E5%90%88%E4%BE%9D%E8%A8%82%E5%96%AE",
       "photo": null,
-      "pageUrl": "attractions/#a28"
+      "pageUrl": "attractions/#a28",
+      "areaId": "tekapo",
+      "summary": "室內天文體驗與預約觀星是不同產品，可增加對南半球天空與文化的理解。",
+      "planningMode": "activity",
+      "planningLabel": "泡湯／觀星體驗"
     },
     {
       "id": "a29",
@@ -580,7 +692,11 @@
       "sourceUrl": "https://www.queenstowntrails.org.nz/trails/frankton-track",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Frankton%20Beach%2C%20Marina%20%26%20Track%20Frankton%20Beach%EF%BC%9ALake%20Avenue%EF%BC%9BFrankton%20Marina%EF%BC%9ASugar%20Lane%EF%BC%8CFrankton",
       "photo": null,
-      "pageUrl": "attractions/#a29"
+      "pageUrl": "attractions/#a29",
+      "areaId": "frankton",
+      "summary": "湖面、碼頭與對岸山景都很近，是還車後仍可享受的核心自然環境。",
+      "planningMode": "stroll",
+      "planningLabel": "散步可分段"
     },
     {
       "id": "a30",
@@ -600,7 +716,11 @@
       "sourceUrl": "https://www.queenstowntrails.org.nz/trails/kelvin-peninsula-sculpture-trail",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Kelvin%20Peninsula%20Sculpture%20Trail%20%26%20Jardine%20Park%20Kelvin%20Grove%20%E5%85%AC%E5%85%B1%E8%88%B9%E5%9D%A1%E5%81%9C%E8%BB%8A%E5%8D%80%EF%BC%8CPeninsula%20Road%EF%BC%9BJardine%20Park%EF%BC%9APoplar%20Drive%EF%BC%8CKelvin%20Heights",
       "photo": null,
-      "pageUrl": "attractions/#a30"
+      "pageUrl": "attractions/#a30",
+      "areaId": "frankton",
+      "summary": "湖岸、雕塑、松林與對岸皇后鎮（Queenstown）景色，近而有變化，非常適合不趕路的慢旅行半日。",
+      "planningMode": "stroll",
+      "planningLabel": "散步可分段"
     },
     {
       "id": "a31",
@@ -620,7 +740,11 @@
       "sourceUrl": "https://www.jackspoint.com/trails",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Jack%E2%80%99s%20Point%20%26%20Lake%20Tewa%20Jack%E2%80%99s%20Point%20Clubhouse%EF%BC%8FLake%20Tewa%EF%BC%8CMaori%20Jack%20Road%EF%BC%8CJack%E2%80%99s%20Point",
       "photo": null,
-      "pageUrl": "attractions/#a31"
+      "pageUrl": "attractions/#a31",
+      "areaId": "kingston",
+      "summary": "湖邊、草坡與 Remarkables 山壁形成開闊景觀；Lake Tewa 周邊比越嶺連接步道更適合慢走。",
+      "planningMode": "stroll",
+      "planningLabel": "散步可分段"
     },
     {
       "id": "a32",
@@ -640,7 +764,11 @@
       "sourceUrl": "https://www.queenstowntrail.org.nz/maps-and-trails/all-trails/tucker-beach-trail/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Tucker%20Beach%20Trail%20Old%20Lower%20Shotover%20Bridge%20%E8%A5%BF%E5%81%B4%E5%81%9C%E8%BB%8A%E5%8D%80%EF%BC%8CTucker%20Beach%20Road%EF%BC%8CLower%20Shotover",
       "photo": null,
-      "pageUrl": "attractions/#a32"
+      "pageUrl": "attractions/#a32",
+      "areaId": "frankton",
+      "summary": "Shotover 河岸、開闊河谷與山景，離 Frankton 近，適合把原本的空檔換成自然散步。",
+      "planningMode": "stroll",
+      "planningLabel": "散步可分段"
     },
     {
       "id": "a33",
@@ -660,7 +788,11 @@
       "sourceUrl": "https://www.queenstowntrails.org.nz/prepare/trail-conditions",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Lake%20Hayes%20North%20Shore%20Lake%20Hayes%20Picnic%20Area%EF%BC%8CArrowtown%E2%80%93Lake%20Hayes%20Road%EF%BC%8CLake%20Hayes%20%E5%8C%97%E5%B2%B8",
       "photo": null,
-      "pageUrl": "attractions/#a33"
+      "pageUrl": "attractions/#a33",
+      "areaId": "arrowtown",
+      "summary": "天氣平穩時可看倒影、湖水與周圍樹色；是很省車程的慢遊選擇。",
+      "planningMode": "stroll",
+      "planningLabel": "散步可分段"
     },
     {
       "id": "a34",
@@ -680,7 +812,11 @@
       "sourceUrl": "https://deerparkheights.co.nz/visiting/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Deer%20Park%20Heights%20Peninsula%20Road%EF%BC%8CKelvin%20Heights%EF%BC%9B%E4%BD%BF%E7%94%A8%E5%AE%98%E7%B6%B2%E6%8F%90%E4%BE%9B%E7%9A%84%E7%8F%BE%E8%A1%8C%E5%85%A5%E5%8F%A3%E5%B0%8E%E8%88%AA",
       "photo": null,
-      "pageUrl": "attractions/#a34"
+      "pageUrl": "attractions/#a34",
+      "areaId": "frankton",
+      "summary": "高地牧場、動物與俯瞰湖區的視野，適合想看高處風景又少爬山的兩人。",
+      "planningMode": "view",
+      "planningLabel": "少走路看景"
     },
     {
       "id": "a35",
@@ -700,7 +836,11 @@
       "sourceUrl": "https://www.queenstownnz.co.nz/things-to-do/outdoor-activities/walking-and-hiking/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Queenstown%20Gardens%20%26%20Central%20Waterfront%20Queenstown%20Gardens%EF%BC%9APark%20Street%EF%BC%9BMarine%20Parade%20%E8%87%B3%20Steamer%20Wharf%EF%BC%8CQueenstown",
       "photo": null,
-      "pageUrl": "attractions/#a35"
+      "pageUrl": "attractions/#a35",
+      "areaId": "queenstown",
+      "summary": "花園步道、湖岸、碼頭與山景連在一起，走到公園較外側往往比商街更放鬆。",
+      "planningMode": "stroll",
+      "planningLabel": "散步可分段"
     },
     {
       "id": "a36",
@@ -720,7 +860,11 @@
       "sourceUrl": "https://queenstown.skyline.co.nz/visiting-skyline-queenstown/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Skyline%20Gondola%20/%20Bob%E2%80%99s%20Peak%2053%20Brecon%20Street%EF%BC%8CQueenstown%EF%BC%8CSkyline%20Gondola%20%E5%B1%B1%E4%B8%8B%E7%AB%99",
       "photo": null,
-      "pageUrl": "attractions/#a36"
+      "pageUrl": "attractions/#a36",
+      "areaId": "queenstown",
+      "summary": "纜車上山即可看皇后鎮（Queenstown）、Whakatipu 湖與群山，是很省體力的高處展望。",
+      "planningMode": "view",
+      "planningLabel": "少走路看景"
     },
     {
       "id": "a37",
@@ -740,7 +884,11 @@
       "sourceUrl": "https://www.queenstownnz.co.nz/stories/post/the-best-of-queenstowns-beaches/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Sunshine%20Bay%20Sunshine%20Bay%20%E5%85%AC%E5%85%B1%E6%B5%B7%E7%81%98%EF%BC%8F%E6%AD%A5%E9%81%93%E5%85%A5%E5%8F%A3%EF%BC%8CGlenorchy%E2%80%93Queenstown%20Road%EF%BC%8CQueenstown",
       "photo": null,
-      "pageUrl": "attractions/#a37"
+      "pageUrl": "attractions/#a37",
+      "areaId": "queenstown",
+      "summary": "離市區不遠的湖灣，林緣與湖面交錯，可當作短程替代方案。",
+      "planningMode": "stroll",
+      "planningLabel": "散步可分段"
     },
     {
       "id": "a38",
@@ -760,7 +908,11 @@
       "sourceUrl": "https://www.queenstownnz.co.nz/stories/post/the-best-of-queenstowns-beaches/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Wilson%20Bay%20Wilson%20Bay%20Reserve%EF%BC%8CGlenorchy%E2%80%93Queenstown%20Road",
       "photo": null,
-      "pageUrl": "attractions/#a38"
+      "pageUrl": "attractions/#a38",
+      "areaId": "glenorchy",
+      "summary": "小海灘、透明湖水與山壁，距離近且很適合短停野餐，不一定要開到 Glenorchy。",
+      "planningMode": "stroll",
+      "planningLabel": "散步可分段"
     },
     {
       "id": "a39",
@@ -780,7 +932,11 @@
       "sourceUrl": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/otago/places/queenstown-area/things-to-do/bobs-cove-track-and-nature-walk/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Bob%E2%80%99s%20Cove%20Bob%E2%80%99s%20Cove%20Track%20%E5%85%AC%E5%85%B1%E5%81%9C%E8%BB%8A%E5%85%A5%E5%8F%A3%EF%BC%8CGlenorchy%E2%80%93Queenstown%20Road",
       "photo": null,
-      "pageUrl": "attractions/#a39"
+      "pageUrl": "attractions/#a39",
+      "areaId": "glenorchy",
+      "summary": "林間小徑通往湖灣與碼頭，水色與近距離湖景很吸引人。",
+      "planningMode": "stroll",
+      "planningLabel": "散步可分段"
     },
     {
       "id": "a40",
@@ -800,7 +956,11 @@
       "sourceUrl": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/otago/places/queenstown-area/things-to-do/twelve-mile-delta-campsite/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Twelve%20Mile%20Delta%20Twelve%20Mile%20Delta%20Campsite%EF%BC%8F%E5%85%AC%E5%85%B1%E6%97%A5%E9%96%93%E5%85%A5%E5%8F%A3%EF%BC%8CGlenorchy%E2%80%93Queenstown%20Road%20%E6%94%AF%E8%B7%AF",
       "photo": null,
-      "pageUrl": "attractions/#a40"
+      "pageUrl": "attractions/#a40",
+      "areaId": "glenorchy",
+      "summary": "溪口、林地與寬闊湖岸，適合野餐、看山，通常比只拍熱門碼頭更有空間。",
+      "planningMode": "stroll",
+      "planningLabel": "散步可分段"
     },
     {
       "id": "a41",
@@ -820,7 +980,11 @@
       "sourceUrl": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/otago/places/queenstown-area/things-to-do/moke-lake-loop-track/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Moke%20Lake%20Moke%20Lake%20Campsite%EF%BC%8FMoke%20Lake%20Loop%20Track%20%E5%81%9C%E8%BB%8A%E5%8D%80%EF%BC%8CMoke%20Lake%20Road",
       "photo": null,
-      "pageUrl": "attractions/#a41"
+      "pageUrl": "attractions/#a41",
+      "areaId": "glenorchy",
+      "summary": "山丘環抱的小湖，天氣穩定時容易感受到安靜開闊的高地氛圍。",
+      "planningMode": "hike",
+      "planningLabel": "步道／有起伏"
     },
     {
       "id": "a42",
@@ -840,7 +1004,11 @@
       "sourceUrl": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/otago/places/queenstown-area/things-to-do/lake-dispute-walkway/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Lake%20Dispute%20Walkway%20Glenorchy%E2%80%93Queenstown%20Road%EF%BC%8CWilson%20Bay%20%E5%BE%80%E8%A5%BF%E7%B4%84%201.4%20%E5%85%AC%E9%87%8C%E7%9A%84%E6%8C%87%E6%A8%99%E5%85%A5%E5%8F%A3%EF%BC%8F%E5%B0%8D%E5%81%B4%E5%85%AC%E5%85%B1%E5%81%9C%E8%BB%8A%E5%8D%80",
       "photo": null,
-      "pageUrl": "attractions/#a42"
+      "pageUrl": "attractions/#a42",
+      "areaId": "glenorchy",
+      "summary": "山谷內的小湖與牧地感景觀，適合想離開主公路、願意多走一點的人。",
+      "planningMode": "hike",
+      "planningLabel": "步道／有起伏"
     },
     {
       "id": "a43",
@@ -860,7 +1028,11 @@
       "sourceUrl": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/otago/places/glenorchy-area/things-to-do/bennetts-bluff-view-point-walk/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Bennetts%20Bluff%20Lookout%20Bennetts%20Bluff%20Lookout%20%E6%AD%A3%E5%BC%8F%E8%A7%80%E6%99%AF%E5%81%9C%E8%BB%8A%E5%A0%B4%EF%BC%8CGlenorchy%E2%80%93Queenstown%20Road",
       "photo": null,
-      "pageUrl": "attractions/#a43"
+      "pageUrl": "attractions/#a43",
+      "areaId": "glenorchy",
+      "summary": "從高處看 Whakatipu 湖轉折與山稜，是 Glenorchy 公路最值得留下的一個觀景停靠。",
+      "planningMode": "view",
+      "planningLabel": "少走路看景"
     },
     {
       "id": "a44",
@@ -880,7 +1052,11 @@
       "sourceUrl": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/otago/places/glenorchy-area/things-to-do/glenorchy-walkway/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Glenorchy%20Wharf%20%26%20Lagoon%20Walkway%20Glenorchy%20Wharf%EF%BC%8F%E7%B4%85%E8%89%B2%E5%B0%8F%E5%B1%8B%EF%BC%9AMull%20Street%20%E6%B9%96%E7%AB%AF%EF%BC%9B%E6%BD%9F%E6%B9%96%E4%BE%9D%20Glenorchy%20Lagoon%20Walkway%20%E6%8C%87%E6%A8%99",
       "photo": "glenorchy",
-      "pageUrl": "attractions/#a44"
+      "pageUrl": "attractions/#a44",
+      "areaId": "glenorchy",
+      "summary": "碼頭、紅色小屋、濕地倒影與雪山背景，一次看見湖岸和谷地，是很適合慢遊的半日核心。",
+      "planningMode": "stroll",
+      "planningLabel": "散步可分段"
     },
     {
       "id": "a45",
@@ -900,7 +1076,11 @@
       "sourceUrl": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/otago/places/mount-aspiring-national-park/things-to-do/tracks/routeburn-nature-walk/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Routeburn%20Nature%20Walk%20Routeburn%20Shelter%20car%20park%EF%BC%8CGlenorchy%E2%80%93Routeburn%20Road%20%E7%9B%A1%E9%A0%AD",
       "photo": null,
-      "pageUrl": "attractions/#a45"
+      "pageUrl": "attractions/#a45",
+      "areaId": "glenorchy",
+      "summary": "紅山毛櫸森林、溪流與谷底環境，短環線即可體驗 Routeburn 的森林，無需走多日大健行。",
+      "planningMode": "hike",
+      "planningLabel": "步道／有起伏"
     },
     {
       "id": "a46",
@@ -920,7 +1100,11 @@
       "sourceUrl": "https://www.arrowtown.com/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Arrowtown%20%26%20Arrow%20River%20Buckingham%20Street%EF%BC%8FRamshaw%20Lane%20%E5%85%AC%E5%85%B1%E5%81%9C%E8%BB%8A%E5%8D%80%EF%BC%8CArrowtown%EF%BC%9B%E8%8F%AF%E4%BA%BA%E8%81%9A%E8%90%BD%E5%85%A5%E5%8F%A3%E4%BE%9D%E6%8C%87%E6%A8%99",
       "photo": "arrowtown",
-      "pageUrl": "attractions/#a46"
+      "pageUrl": "attractions/#a46",
+      "areaId": "arrowtown",
+      "summary": "歷史小鎮、礦業故事與河畔樹色，適合文化散步和自然景觀一起看。",
+      "planningMode": "stroll",
+      "planningLabel": "散步可分段"
     },
     {
       "id": "a47",
@@ -940,7 +1124,11 @@
       "sourceUrl": "https://www.queenstowntrails.org.nz/trails/gibbston-river-trail",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Gibbston%20River%20Trail%20Kawarau%20Suspension%20Bridge%EF%BC%8FGibbston%20River%20Trail%20%E5%85%A5%E5%8F%A3%EF%BC%8CSH6%EF%BC%8CGibbston",
       "photo": null,
-      "pageUrl": "attractions/#a47"
+      "pageUrl": "attractions/#a47",
+      "areaId": "cromwell",
+      "summary": "Kawarau 峽谷、葡萄園與河水，適合想看不同於湖泊的自然環境。",
+      "planningMode": "stroll",
+      "planningLabel": "散步可分段"
     },
     {
       "id": "a48",
@@ -960,7 +1148,11 @@
       "sourceUrl": "https://www.bungy.co.nz/queenstown/kawarau-bungy-centre/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Kawarau%20Suspension%20Bridge%20Kawarau%20Bungy%20Centre%EF%BC%8CSH6%EF%BC%8FKawarau%20Gorge%20Road%EF%BC%8CGibbston",
       "photo": null,
-      "pageUrl": "attractions/#a48"
+      "pageUrl": "attractions/#a48",
+      "areaId": "cromwell",
+      "summary": "歷史吊橋、峽谷河色與高空彈跳現場，即使不參加活動也能欣賞景觀。",
+      "planningMode": "view",
+      "planningLabel": "少走路看景"
     },
     {
       "id": "a49",
@@ -980,7 +1172,11 @@
       "sourceUrl": "https://www.centralotagonz.com/explore/listing/cromwell-heritage-precinct/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Cromwell%20Heritage%20Precinct%20%26%20Lake%20Dunstan%20Cromwell%20Heritage%20Precinct%EF%BC%8CMelmore%20Terrace%EF%BC%8CCromwell",
       "photo": null,
-      "pageUrl": "attractions/#a49"
+      "pageUrl": "attractions/#a49",
+      "areaId": "cromwell",
+      "summary": "舊街屋、湖岸和較乾燥的中奧塔哥山景，適合在兩個住宿基地之間緩慢停靠。",
+      "planningMode": "stroll",
+      "planningLabel": "散步可分段"
     },
     {
       "id": "a50",
@@ -1000,7 +1196,11 @@
       "sourceUrl": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/otago/places/bannockburn-area/things-to-do/bannockburn-sluicings-track/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Bannockburn%20Sluicings%20Bannockburn%20Sluicings%20car%20park%EF%BC%8CFelton%20Road%EF%BC%8CBannockburn",
       "photo": null,
-      "pageUrl": "attractions/#a50"
+      "pageUrl": "attractions/#a50",
+      "areaId": "cromwell",
+      "summary": "淘金留下的土崖與乾燥丘陵地形，景觀像小型荒漠，與皇后鎮（Queenstown）湖景有鮮明差異。",
+      "planningMode": "hike",
+      "planningLabel": "步道／有起伏"
     },
     {
       "id": "a51",
@@ -1020,7 +1220,11 @@
       "sourceUrl": "https://www.wanaka.co.nz/wanaka-stories/the-5-best-short-walks-in-wanaka/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=W%C4%81naka%20Lakeshore%2C%20That%20W%C4%81naka%20Tree%20%26%20Waterfall%20Creek%20W%C4%81naka%20Station%20Park%20%E5%85%AC%E5%85%B1%E5%85%A5%E5%8F%A3%EF%BC%8CMount%20Aspiring%20Road%EF%BC%9BRoys%20Bay%20%E6%B9%96%E5%B2%B8%EF%BC%8CW%C4%81naka",
       "photo": "wanaka",
-      "pageUrl": "attractions/#a51"
+      "pageUrl": "attractions/#a51",
+      "areaId": "wanaka",
+      "summary": "湖灣、山景與水中樹是經典畫面；離開拍照點沿湖走，感受會更放鬆。",
+      "planningMode": "stroll",
+      "planningLabel": "散步可分段"
     },
     {
       "id": "a52",
@@ -1040,7 +1244,11 @@
       "sourceUrl": "https://www.wanaka.co.nz/explore/eely-point-track/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Eely%20Point%20%26%20Bremner%20Bay%20Eely%20Point%20Recreation%20Reserve%20%E5%85%AC%E5%85%B1%E5%85%A5%E5%8F%A3%EF%BC%8CLakeside%20Road%20%E4%B8%80%E5%B8%B6%EF%BC%8CW%C4%81naka%EF%BC%9B%E7%BA%8C%E5%90%91%20Bremner%20Bay",
       "photo": null,
-      "pageUrl": "attractions/#a52"
+      "pageUrl": "attractions/#a52",
+      "areaId": "wanaka",
+      "summary": "小海灣、林蔭與湖岸步道，比水中樹周圍更適合找地方坐下野餐。",
+      "planningMode": "stroll",
+      "planningLabel": "散步可分段"
     },
     {
       "id": "a53",
@@ -1060,7 +1268,11 @@
       "sourceUrl": "https://www.wanaka.co.nz/wanaka-stories/the-5-best-short-walks-in-wanaka/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Glendhu%20Bay%20Glendhu%20Bay%20%E5%85%AC%E5%85%B1%E6%B9%96%E5%B2%B8%EF%BC%8F%E6%97%A5%E9%96%93%E5%81%9C%E9%9D%A0%E5%8D%80%EF%BC%8CW%C4%81naka%E2%80%93Mount%20Aspiring%20Road",
       "photo": null,
-      "pageUrl": "attractions/#a53"
+      "pageUrl": "attractions/#a53",
+      "areaId": "wanaka",
+      "summary": "寬闊湖灣與山稜讓景觀更有延伸感，很適合野餐、拍全景，少走路也能享受。",
+      "planningMode": "stroll",
+      "planningLabel": "散步可分段"
     },
     {
       "id": "a54",
@@ -1080,7 +1292,11 @@
       "sourceUrl": "https://www.wanaka.co.nz/about-wanaka/explore-the-region/lake-hawea/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Lake%20H%C4%81wea%20Township%20Foreshore%20Lake%20H%C4%81wea%20Foreshore%20Reserve%EF%BC%8CLake%20H%C4%81wea%20township%EF%BC%8FCapell%20Avenue%20%E6%B9%96%E5%81%B4%E5%85%AC%E5%85%B1%E5%85%A5%E5%8F%A3",
       "photo": null,
-      "pageUrl": "attractions/#a54"
+      "pageUrl": "attractions/#a54",
+      "areaId": "wanaka",
+      "summary": "大湖、山稜與較少城鎮建築的視線，適合喜歡空曠湖景的兩人。",
+      "planningMode": "stroll",
+      "planningLabel": "散步可分段"
     },
     {
       "id": "a55",
@@ -1100,7 +1316,11 @@
       "sourceUrl": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/otago/places/diamond-lake-and-hospital-flat/things-to-do/diamond-lake-loop-track/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Diamond%20Lake%20Loop%20Track%20Diamond%20Lake%20Conservation%20Area%20car%20park%EF%BC%8CW%C4%81naka%E2%80%93Mount%20Aspiring%20Road%EF%BC%8CW%C4%81naka%20%E8%A5%BF%E5%81%B4",
       "photo": null,
-      "pageUrl": "attractions/#a55"
+      "pageUrl": "attractions/#a55",
+      "areaId": "wanaka",
+      "summary": "小湖、森林與冰河塑造的地形，適合想在 Wānaka 周邊加一段短健行的人。",
+      "planningMode": "hike",
+      "planningLabel": "步道／有起伏"
     },
     {
       "id": "a56",
@@ -1120,7 +1340,11 @@
       "sourceUrl": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/otago/places/wanaka-area/things-to-do/mount-iron-track/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Mount%20Iron%20Track%20Mount%20Iron%20public%20car%20park%EF%BC%8FSH84%EF%BC%88W%C4%81naka%E2%80%93Luggate%20Highway%EF%BC%89%E6%AD%A5%E9%81%93%E5%85%A5%E5%8F%A3%EF%BC%8CW%C4%81naka",
       "photo": null,
-      "pageUrl": "attractions/#a56"
+      "pageUrl": "attractions/#a56",
+      "areaId": "wanaka",
+      "summary": "低山頂能看 Wānaka、盆地與遠方山脈，所需時間比 Roys Peak 少，仍能得到較高處展望。",
+      "planningMode": "hike",
+      "planningLabel": "步道／有起伏"
     },
     {
       "id": "a57",
@@ -1140,7 +1364,11 @@
       "sourceUrl": "https://www.queenstownnz.co.nz/stories/post/top-ten-most-photogenic-spots-in-queenstown/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Devil%E2%80%99s%20Staircase%20Lookout%20SH6%EF%BC%8FKingston%20Road%EF%BC%8CDevil%E2%80%99s%20Staircase%20%E6%AD%A3%E5%BC%8F%E8%A7%80%E6%99%AF%E5%81%9C%E9%9D%A0%E5%8D%80",
       "photo": null,
-      "pageUrl": "attractions/#a57"
+      "pageUrl": "attractions/#a57",
+      "areaId": "kingston",
+      "summary": "沿山腰公路俯看深色湖水與陡峭山壁，是和 Glenorchy 公路不同方向的經典湖景。",
+      "planningMode": "view",
+      "planningLabel": "少走路看景"
     },
     {
       "id": "a58",
@@ -1160,7 +1388,11 @@
       "sourceUrl": "https://www.queenstownnz.co.nz/plan/surrounding-region/kingston/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Kingston%20Lakefront%20Kingston%20Foreshore%EF%BC%8CKent%20Street%20%E6%B9%96%E7%AB%AF%E5%85%AC%E5%85%B1%E5%8D%80%EF%BC%8CKingston",
       "photo": null,
-      "pageUrl": "attractions/#a58"
+      "pageUrl": "attractions/#a58",
+      "areaId": "kingston",
+      "summary": "Whakatipu 湖最南端的小鎮與山景，步調安靜，適合不想去大觀光點的一個半日。",
+      "planningMode": "stroll",
+      "planningLabel": "散步可分段"
     },
     {
       "id": "a59",
@@ -1180,7 +1412,11 @@
       "sourceUrl": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/canterbury/places/aoraki-mount-cook-national-park/things-to-do/tracks/sealy-tarns-track/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Sealy%20Tarns%20Track%20White%20Horse%20Hill%20car%20park%EF%BC%8CHooker%20Valley%20Road%EF%BC%8CAoraki/Mount%20Cook",
       "photo": null,
-      "pageUrl": "attractions/#a59"
+      "pageUrl": "attractions/#a59",
+      "areaId": "cook",
+      "summary": "高處池塘與 Hooker 谷展望非常經典，但景色是靠大量爬升換來的。",
+      "planningMode": "hike",
+      "planningLabel": "步道／有起伏"
     },
     {
       "id": "a60",
@@ -1200,7 +1436,11 @@
       "sourceUrl": "https://www.queenstownnz.co.nz/listing/queenstown-hill-time-walk/2039/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Queenstown%20Hill%20Time%20Walk%20Belfast%20Terrace%20%E6%AD%A5%E9%81%93%E5%85%A5%E5%8F%A3%EF%BC%8CQueenstown%20Hill",
       "photo": null,
-      "pageUrl": "attractions/#a60"
+      "pageUrl": "attractions/#a60",
+      "areaId": "queenstown",
+      "summary": "森林上坡後看市區、湖灣與「夢之籃」雕塑，適合想在皇后鎮（Queenstown）做一次中等健行的人。",
+      "planningMode": "hike",
+      "planningLabel": "步道／有起伏"
     },
     {
       "id": "a61",
@@ -1220,7 +1460,11 @@
       "sourceUrl": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/otago/places/queenstown-area/things-to-do/ben-lomond-track/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Ben%20Lomond%20Track%20Tiki%20Trail%EF%BC%8FSkyline%20%E5%B1%B1%E4%B8%8B%E7%AB%99%E9%99%84%E8%BF%91%E8%B5%B7%E9%BB%9E%EF%BC%8CBrecon%20Street%EF%BC%8CQueenstown%EF%BC%9B%E5%AF%A6%E9%9A%9B%E8%B5%B7%E7%99%BB%E4%BE%9D%E6%89%80%E9%81%B8%E8%B7%AF%E7%B7%9A",
       "photo": null,
-      "pageUrl": "attractions/#a61"
+      "pageUrl": "attractions/#a61",
+      "areaId": "queenstown",
+      "summary": "高處可見廣闊湖區與山系，是著名登山路線，但遠超過一般湖邊散步的負荷。",
+      "planningMode": "hike",
+      "planningLabel": "步道／有起伏"
     },
     {
       "id": "a62",
@@ -1240,7 +1484,11 @@
       "sourceUrl": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/otago/places/wanaka-area/things-to-do/roys-peak-track/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Roys%20Peak%20Track%20Roys%20Peak%20car%20park%EF%BC%8CW%C4%81naka%E2%80%93Mount%20Aspiring%20Road%EF%BC%8CW%C4%81naka%20%E8%A5%BF%E5%81%B4",
       "photo": null,
-      "pageUrl": "attractions/#a62"
+      "pageUrl": "attractions/#a62",
+      "areaId": "wanaka",
+      "summary": "山稜、Wānaka 湖與群峰的著名全景，但熱門拍照點可能排隊，不屬清幽路線。",
+      "planningMode": "hike",
+      "planningLabel": "步道／有起伏"
     }
   ]
 }

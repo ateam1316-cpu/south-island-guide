@@ -29,7 +29,8 @@
     input.addEventListener('input', () => onInput(input.value.slice(0, maxLength)));
     wrapper.append(input); return wrapper;
   }
-  let state, template, catalog = [], byId, pickerDayId, storageAvailable = true, currentPickerFocus, lastSavedValue = null;
+  let state, template, catalog = [], byId, pickerDayId, storageAvailable = true, currentPickerFocus, lastSavedValue = null, areaById = new Map(), activeBundle = [];
+  const placeRegion = place => areaById.get(place.areaId)?.englishName || place.region;
   const errorPanel = $('#planner-error');
   function report(message) { errorPanel.textContent = message; errorPanel.hidden = !message; }
   function save() {
@@ -147,7 +148,7 @@
   function renderItem(day, item, index) {
     const place = byId.get(item.catalogId); const card = node('article', null, 'plan-item'); card.id = 'item-' + item.id; card.dataset.catalogId = item.catalogId;
     const top = node('div', null, 'plan-item-top'); const info = node('div');
-    info.append(node('span', `${place.type === 'food' ? '美食' : '景點'} · ${place.region}`, 'small'), node('h3', place.name));
+    info.append(node('span', `${place.type === 'food' ? '美食' : '景點'} · ${placeRegion(place)}`, 'small'), node('h3', place.name));
     if (place.englishName) info.append(node('p', place.englishName, 'small'));
     if (place.price) info.append(node('p', `兩人 NZD ${place.price} · ${place.priceBasis}`, 'small'));
     const controls = node('div', null, 'item-controls');
@@ -199,28 +200,48 @@
     renderNav(); updateSummary();
   }
   const picker = $('#catalog-dialog');
+  const bundlePanel = node('section', null, 'bundle-panel'); bundlePanel.id = 'bundle-panel'; bundlePanel.hidden = true;
+  const bundleText = node('p');
+  const bundleAdd = button('加入整組', () => {
+    const day = state.days.find(value => value.id === pickerDayId); if (!day) return;
+    const additions = activeBundle.filter(id => !day.items.some(item => item.catalogId === id));
+    if (!additions.length) { window.travelToast('這一組已在這一天的行程裡。'); return; }
+    if (state.days.flatMap(value => value.items).length + additions.length > MAX_ITEMS) { window.travelToast('一份行程最多 1000 個項目。'); return; }
+    additions.forEach(id => day.items.push({id: uid(), catalogId: id, time: '', note: '', descriptionOverride: ''}));
+    save(); render(); closePicker(); scrollToDay(day.id); window.travelToast(`已將 ${additions.length} 站加入第 ${state.days.indexOf(day) + 1} 天。`);
+  }, 'button primary'); bundleAdd.id = 'add-bundle';
+  const browseAll = button('改為瀏覽全部資料庫', () => { activeBundle = []; bundlePanel.hidden = true; $('#picker-type').value = ''; $('#picker-region').value = ''; $('#picker-search').value = ''; renderPicker(); }, 'text-button');
+  bundlePanel.append(bundleText, bundleAdd, browseAll); $('.picker-tools').before(bundlePanel);
   const dayLabel = node('label', '加入哪一天'); const daySelect = node('select'); daySelect.id = 'picker-day'; dayLabel.append(daySelect); $('.picker-tools').prepend(dayLabel);
-  daySelect.addEventListener('change', () => { pickerDayId = daySelect.value; updatePickerTitle(); });
+  daySelect.addEventListener('change', () => { pickerDayId = daySelect.value; updatePickerTitle(); updateBundle(); });
+  function updateBundle() {
+    bundlePanel.hidden = !activeBundle.length; if (!activeBundle.length) return;
+    const day = state.days.find(value => value.id === pickerDayId); const index = state.days.indexOf(day);
+    bundleText.textContent = '這個搭配組合：' + activeBundle.map(id => byId.get(id).name).join(' → ') + '。已在這一天的相同項目會略過。';
+    bundleAdd.textContent = `把整組 ${activeBundle.length} 站加入第 ${index + 1} 天`;
+    bundleAdd.disabled = activeBundle.every(id => day.items.some(item => item.catalogId === id));
+  }
   function updatePickerTitle() {
     const index = state.days.findIndex(day => day.id === pickerDayId); $('#picker-title').textContent = '加入第 ' + (index + 1) + ' 天';
   }
-  function openPicker(dayId, pendingId = '', trigger) {
-    pickerDayId = dayId; currentPickerFocus = trigger;
+  function openPicker(dayId, pendingId = '', trigger, bundleIds = []) {
+    pickerDayId = dayId; currentPickerFocus = trigger; activeBundle = bundleIds;
     daySelect.replaceChildren(); state.days.forEach((day, i) => { const option = node('option', '第 ' + (i + 1) + ' 天 · ' + day.title); option.value = day.id; option.selected = day.id === dayId; daySelect.append(option); });
     $('#picker-type').value = ''; $('#picker-region').value = ''; $('#picker-search').value = pendingId && byId.has(pendingId) ? byId.get(pendingId).name : '';
-    updatePickerTitle(); renderPicker(); picker.showModal(); $('#picker-search').focus();
+    updatePickerTitle(); updateBundle(); renderPicker(); picker.showModal(); if (activeBundle.length) daySelect.focus(); else $('#picker-search').focus();
   }
   function closePicker() { picker.close(); currentPickerFocus?.focus(); }
   $('#close-picker').addEventListener('click', closePicker);
   function renderPicker() {
     const query = normalize($('#picker-search').value.trim()); const type = $('#picker-type').value; const region = $('#picker-region').value;
-    const results = catalog.filter(place => (!type || place.type === type) && (!region || place.region === region) && (!query || normalize([place.name, place.englishName, place.region, place.description, place.address, place.kind].filter(Boolean).join(' ')).includes(query)));
-    $('#picker-count').textContent = `顯示 ${results.length} / ${catalog.length} 筆。加入後可繼續選取，也可關閉視窗調整。`;
+    const candidates = activeBundle.length ? activeBundle.map(id => byId.get(id)) : catalog;
+    const results = candidates.filter(place => (!type || place.type === type) && (!region || place.areaId === region) && (!query || normalize([place.name, place.englishName, place.region, placeRegion(place), place.description, place.address, place.kind].filter(Boolean).join(' ')).includes(query)));
+    $('#picker-count').textContent = `顯示 ${results.length} / ${candidates.length} 筆。${activeBundle.length ? '可一次加入整組，也能逐一挑選。' : '加入後可繼續選取，也可關閉視窗調整。'}`;
     const container = $('#picker-results'); container.replaceChildren();
     if (!results.length) container.append(node('p', '找不到符合的景點或美食，試試其他關鍵字。', 'picker-empty'));
     results.forEach(place => {
       const card = node('article', null, 'picker-card'); card.dataset.catalogId = place.id;
-      card.append(node('p', `${place.type === 'food' ? '美食' : '景點'} · ${place.region}`, 'small'), node('h3', place.name));
+      card.append(node('p', `${place.type === 'food' ? '美食' : '景點'} · ${placeRegion(place)}`, 'small'), node('h3', place.name));
       if (place.englishName) card.append(node('p', place.englishName, 'small'));
       if (place.price) card.append(node('p', `兩人 NZD ${place.price} · ${place.priceBasis}`, 'small'));
       if (place.stay) card.append(node('p', `停留 ${place.stay} · ${place.base} 出發約 ${place.drive}`, 'small'));
@@ -234,7 +255,7 @@
         const day = state.days.find(value => value.id === pickerDayId);
         if (!day) return;
         day.items.push({id: uid(), catalogId: place.id, time: '', note: '', descriptionOverride: ''});
-        save(); render(); window.travelToast(`已將「${place.name}」加入第 ${state.days.indexOf(day) + 1} 天`);
+        save(); render(); updateBundle(); window.travelToast(`已將「${place.name}」加入第 ${state.days.indexOf(day) + 1} 天`);
       }, 'button primary'));
       container.append(card);
     });
@@ -293,8 +314,9 @@
   });
   async function start() {
     try {
-      const urls = ['../data/attractions.json', '../data/foods.json', '../data/itinerary-template.json'];
-      const [attractions, foods, original] = await Promise.all(urls.map(async url => { const response = await fetch(url); if (!response.ok) throw new Error('HTTP ' + response.status); return response.json(); }));
+      const urls = ['../data/attractions.json', '../data/foods.json', '../data/itinerary-template.json', '../data/areas.json'];
+      const [attractions, foods, original, areaData] = await Promise.all(urls.map(async url => { const response = await fetch(url); if (!response.ok) throw new Error('HTTP ' + response.status); return response.json(); }));
+      areaById = new Map(areaData.areas.map(area => [area.id, area]));
       catalog = [...attractions.items, ...foods.items]; byId = new Map(catalog.map(place => [place.id, place])); template = validate(original);
       let saved = null;
       try { saved = localStorage.getItem(STORAGE_KEY); lastSavedValue = saved; } catch { storageAvailable = false; }
@@ -304,12 +326,16 @@
       } else {
         state = clone(template); $('#save-status').textContent = storageAvailable ? '已載入公開範例 · 修改後自動保存' : '無法使用瀏覽器儲存，請匯出備份';
       }
-      [...new Set(catalog.map(place => place.region))].forEach(region => { const option = node('option', region); option.value = region; $('#picker-region').append(option); });
+      areaData.areas.forEach(area => { const option = node('option', area.englishName + '｜' + area.name); option.value = area.id; $('#picker-region').append(option); });
       render();
-      const addId = new URLSearchParams(location.search).get('add');
-      if (addId) {
-        const cleanUrl = new URL(location.href); cleanUrl.searchParams.delete('add'); history.replaceState(null, '', cleanUrl.pathname + cleanUrl.search + cleanUrl.hash);
-        if (byId.has(addId)) openPicker(state.days[0].id, addId);
+      const params = new URLSearchParams(location.search); const addId = params.get('add'); const bundle = params.get('bundle');
+      if (addId || bundle) {
+        const cleanUrl = new URL(location.href); cleanUrl.searchParams.delete('add'); cleanUrl.searchParams.delete('bundle'); history.replaceState(null, '', cleanUrl.pathname + cleanUrl.search + cleanUrl.hash);
+        if (bundle) {
+          const ids = [...new Set(bundle.split(','))];
+          if (ids.length > 0 && ids.length <= 10 && ids.every(id => byId.has(id))) openPicker(state.days[0].id, '', undefined, ids);
+          else report('這個搭配組合的資料不完整，請從資料庫重新選取。');
+        } else if (byId.has(addId)) openPicker(state.days[0].id, addId);
         else report('找不到指定的景點或美食，請從資料庫重新選取。');
       }
     } catch (error) {

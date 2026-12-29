@@ -12,6 +12,12 @@
 
 `data/attractions.json` 收錄 62 處景點；`data/foods.json` 收錄 70 筆飲食選擇。每筆都有穩定 ID、地區、介紹、來源和地圖連結。`data/itinerary-template.json` 是可編輯的 16 天公開範例，以 `catalogId` 連結景點或美食。`data/itinerary-guide.json` 保留每日詳細建議。
 
+`data/areas.json` 將景點與美食對應到 13 個共用旅遊地區，包含地區特色、時間抓法、精選名單與可帶入行程的組合。地區分類與精選屬編輯建議，不是新的營業或價格查核。飲食預算分組依原估值上限，原價目及 M／B 依據保留。
+
+## 更新景點與美食頁面
+
+修改公開 JSON 後，執行 `python scripts/build-catalog.py` 重建兩頁；不需要私人 PDF。`data/catalog-notes.json` 保存原指南補充說明。頁面預設顯示精選，搜尋及條件篩選涵蓋完整資料，網址可使用 `?area=cook` 等地區參數，搭配穩定的景點／美食錨點。
+
 ## 編輯與保存
 
 個人行程只存在使用者瀏覽器的 localStorage。沒有登入、伺服器資料庫、追蹤程式或自動上傳；換瀏覽器前請匯出 JSON。匯入會驗證格式和資料庫 ID。個人時間、日期、備註及介紹修改只影響本機行程副本，不改動公開資料庫。

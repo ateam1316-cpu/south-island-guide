@@ -11,7 +11,7 @@
     toastTimer = setTimeout(() => { box.hidden = true; }, 4200);
   };
   const search = $('#catalog-search');
-  if (search) {
+  if (search && document.body.dataset.catalogVersion !== '2') {
     const region = $('#catalog-region');
     const mood = $('#catalog-mood');
     const priority = $('#catalog-priority');

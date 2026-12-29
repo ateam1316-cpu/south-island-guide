@@ -19,7 +19,16 @@
       "sourceUrl": "https://mintfolks.co.nz/hours",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Mint%20Folk%20%26%20Co%204%20Market%20Place%2C%20Twizel",
       "priority": true,
-      "pageUrl": "food/#f01"
+      "pageUrl": "food/#f01",
+      "areaId": "twizel",
+      "summary": "鎮中心的季節料理與咖啡，適合較完整的一餐。",
+      "foodModes": [
+        "meal",
+        "cafe"
+      ],
+      "budgetCap": 120,
+      "budgetTier": "high",
+      "servingLabel": "餐型見價格說明"
     },
     {
       "id": "f02",
@@ -38,7 +47,16 @@
       "sourceUrl": "https://poppiescafe.com/menu/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Poppies%20Caf%C3%A9%201%20Benmore%20Place%2C%20Twizel",
       "priority": true,
-      "pageUrl": "food/#f02"
+      "pageUrl": "food/#f02",
+      "areaId": "twizel",
+      "summary": "庭院與高地小鎮氛圍，想坐下慢吃可優先考慮。",
+      "foodModes": [
+        "meal",
+        "cafe"
+      ],
+      "budgetCap": 130,
+      "budgetTier": "high",
+      "servingLabel": "餐型見價格說明"
     },
     {
       "id": "f03",
@@ -57,7 +75,15 @@
       "sourceUrl": "https://www.highcountrysalmon.co.nz/pages/cafe-menus",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Logans%20%40%20High%20Country%20Salmon%202602%20Twizel-Omarama%20Highway%2C%20Glenbrook%EF%BC%8CTwizel%20%E5%8D%97%E5%81%B4%20SH8",
       "priority": true,
-      "pageUrl": "food/#f03"
+      "pageUrl": "food/#f03",
+      "areaId": "twizel",
+      "summary": "運河景觀旁吃鮭魚；也能買鮮魚回住宿煎。",
+      "foodModes": [
+        "meal"
+      ],
+      "budgetCap": 110,
+      "budgetTier": "high",
+      "servingLabel": "餐型見價格說明"
     },
     {
       "id": "f04",
@@ -76,7 +102,15 @@
       "sourceUrl": "https://mowbar.co.nz/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Ministry%20of%20Works%20Bar%20%26%20Eatery%202%20Market%20Place%2C%20Twizel",
       "priority": false,
-      "pageUrl": "food/#f04"
+      "pageUrl": "food/#f04",
+      "areaId": "twizel",
+      "summary": "鎮中心的休閒晚餐選擇，餐點風格較多元。",
+      "foodModes": [
+        "meal"
+      ],
+      "budgetCap": 100,
+      "budgetTier": "mid",
+      "servingLabel": "餐型見價格說明"
     },
     {
       "id": "f05",
@@ -95,7 +129,16 @@
       "sourceUrl": "https://www.google.com/maps/search/?api=1&query=Jasmine+Thai+Restaurant+1+Market+Place+Twizel",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Jasmine%20Thai%20Restaurant%201%20Market%20Place%2C%20Twizel",
       "priority": false,
-      "pageUrl": "food/#f05"
+      "pageUrl": "food/#f05",
+      "areaId": "twizel",
+      "summary": "想吃米飯、咖哩與炒菜時很實用，外帶也方便。",
+      "foodModes": [
+        "meal",
+        "takeaway"
+      ],
+      "budgetCap": 70,
+      "budgetTier": "mid",
+      "servingLabel": "餐型見價格說明"
     },
     {
       "id": "f06",
@@ -114,7 +157,16 @@
       "sourceUrl": "https://www.google.com/maps/search/?api=1&query=Foodelicious+MacKenzie+Drive+Twizel",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Foodelicious%20MacKenzie%20Drive%20%E9%A4%90%E8%BB%8A%EF%BC%8F%E8%87%A8%E6%99%82%E5%95%86%E8%B2%A9%E5%81%9C%E9%9D%A0%E5%8D%80%EF%BC%8CTwizel%EF%BC%9B%E4%BB%A5%E5%87%BA%E6%94%A4%E5%85%AC%E5%91%8A%E7%82%BA%E6%BA%96",
       "priority": false,
-      "pageUrl": "food/#f06"
+      "pageUrl": "food/#f06",
+      "areaId": "twizel",
+      "summary": "以外帶餐食與漢堡為主，適合想簡單吃的一餐。",
+      "foodModes": [
+        "meal",
+        "takeaway"
+      ],
+      "budgetCap": 55,
+      "budgetTier": "low",
+      "servingLabel": "餐型見價格說明"
     },
     {
       "id": "f07",
@@ -133,7 +185,16 @@
       "sourceUrl": "https://www.google.com/maps/search/?api=1&query=The+Musterers+Hut+20+Ruataniwha+Road+Twizel",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=The%20Musterers%20Hut%20Caf%C3%A9%2020%20Ruataniwha%20Road%2C%20Twizel",
       "priority": false,
-      "pageUrl": "food/#f07"
+      "pageUrl": "food/#f07",
+      "areaId": "twizel",
+      "summary": "鄉村風格咖啡館，可選現成櫃餐或坐下吃早午餐。",
+      "foodModes": [
+        "meal",
+        "cafe"
+      ],
+      "budgetCap": 75,
+      "budgetTier": "mid",
+      "servingLabel": "餐型見價格說明"
     },
     {
       "id": "f08",
@@ -152,7 +213,15 @@
       "sourceUrl": "https://www.foursquare.co.nz/south-island/canterbury/mackenzie",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Four%20Square%20Mackenzie%2027%20Market%20Place%2C%20Twizel",
       "priority": true,
-      "pageUrl": "food/#f08"
+      "pageUrl": "food/#f08",
+      "areaId": "twizel",
+      "summary": "住宿自煮與健行便當的重要補給；熟食和沙拉供應看當天。",
+      "foodModes": [
+        "grocery"
+      ],
+      "budgetCap": 40,
+      "budgetTier": "low",
+      "servingLabel": "採買補給"
     },
     {
       "id": "f09",
@@ -171,7 +240,16 @@
       "sourceUrl": "https://www.foursquare.co.nz/south-island/canterbury/twizel",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Four%20Square%20Twizel%2020%20Market%20Place%2C%20Twizel",
       "priority": false,
-      "pageUrl": "food/#f09"
+      "pageUrl": "food/#f09",
+      "areaId": "twizel",
+      "summary": "與另一家 Four Square 同在鎮中心，可比較當天庫存與餐食。",
+      "foodModes": [
+        "takeaway",
+        "grocery"
+      ],
+      "budgetCap": 40,
+      "budgetTier": "low",
+      "servingLabel": "餐型見價格說明"
     },
     {
       "id": "f10",
@@ -190,7 +268,16 @@
       "sourceUrl": "https://alpinesalmon.co.nz/visit-us/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Mt%20Cook%20Alpine%20Salmon%20-%20Lake%20Pukaki%20Store%20Lake%20Pukaki%20Information%20Centre%EF%BC%8CSH8%EF%BC%8FTekapo-Twizel%20Road%EF%BC%8CPukaki%20%E5%8D%97%E7%AB%AF",
       "priority": true,
-      "pageUrl": "food/#f10"
+      "pageUrl": "food/#f10",
+      "areaId": "pukaki",
+      "summary": "在藍湖與庫克山背景旁選購鮭魚、煙燻魚等。",
+      "foodModes": [
+        "takeaway",
+        "grocery"
+      ],
+      "budgetCap": 60,
+      "budgetTier": "low",
+      "servingLabel": "餐型見價格說明"
     },
     {
       "id": "f11",
@@ -209,7 +296,15 @@
       "sourceUrl": "https://nzalpinelavender.com/contact/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=NZ%20Alpine%20Lavender%20%E5%86%B0%E6%B7%87%E6%B7%8B%E5%BA%97%20657%20Mount%20Cook%20Road%2C%20Ben%20Ohau%EF%BC%8FTwizel%EF%BC%8CSH80",
       "priority": false,
-      "pageUrl": "food/#f11"
+      "pageUrl": "food/#f11",
+      "areaId": "pukaki",
+      "summary": "薰衣草風味冰淇淋與小店，是順路短停的點心選項。",
+      "foodModes": [
+        "cafe"
+      ],
+      "budgetCap": 24,
+      "budgetTier": "low",
+      "servingLabel": "點心／輕食"
     },
     {
       "id": "f12",
@@ -228,7 +323,15 @@
       "sourceUrl": "https://www.hermitage.co.nz/dine/the-sir-edmund-hillary-cafe",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Sir%20Edmund%20Hillary%20Caf%C3%A9%20%26%20Bar%20The%20Hermitage%EF%BC%8C89%20Terrace%20Road%2C%20Aoraki/Mount%20Cook%20Village",
       "priority": true,
-      "pageUrl": "food/#f12"
+      "pageUrl": "food/#f12",
+      "areaId": "cook",
+      "summary": "大片山景窗戶，適合健行前後坐下休息。",
+      "foodModes": [
+        "cafe"
+      ],
+      "budgetCap": 80,
+      "budgetTier": "mid",
+      "servingLabel": "點心／輕食"
     },
     {
       "id": "f13",
@@ -247,7 +350,16 @@
       "sourceUrl": "https://www.mackenzienz.com/visit/old-mountaineers-cafe-bar-and-restaurant/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=The%20Old%20Mountaineers%E2%80%99%20Caf%C3%A9%203%20Larch%20Grove%2C%20Aoraki/Mount%20Cook%20Village",
       "priority": false,
-      "pageUrl": "food/#f13"
+      "pageUrl": "food/#f13",
+      "areaId": "cook",
+      "summary": "登山小屋風格與地方歷史氛圍，和飯店內咖啡館的感受不同。",
+      "foodModes": [
+        "meal",
+        "cafe"
+      ],
+      "budgetCap": 95,
+      "budgetTier": "mid",
+      "servingLabel": "餐型見價格說明"
     },
     {
       "id": "f14",
@@ -266,7 +378,15 @@
       "sourceUrl": "https://www.hermitage.co.nz/dine",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Chamois%20Bar%20%26%20Grill%20Mt%20Cook%20Lodge%EF%BC%8CGlencoe%20Access%20Road%2C%20Aoraki/Mount%20Cook%20Village",
       "priority": false,
-      "pageUrl": "food/#f14"
+      "pageUrl": "food/#f14",
+      "areaId": "cook",
+      "summary": "相較正式餐廳較休閒，供健行後的主餐與小食。",
+      "foodModes": [
+        "meal"
+      ],
+      "budgetCap": 105,
+      "budgetTier": "high",
+      "servingLabel": "餐型見價格說明"
     },
     {
       "id": "f15",
@@ -285,7 +405,15 @@
       "sourceUrl": "https://www.hermitage.co.nz/dine",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Alpine%20Restaurant%20-%20%E5%8D%88%E9%A4%90%E8%87%AA%E5%8A%A9%E9%A4%90%20The%20Hermitage%EF%BC%8C89%20Terrace%20Road%2C%20Aoraki/Mount%20Cook%20Village",
       "priority": false,
-      "pageUrl": "food/#f15"
+      "pageUrl": "food/#f15",
+      "areaId": "cook",
+      "summary": "想在山景旁完整吃一餐時的較高預算選項。",
+      "foodModes": [
+        "meal"
+      ],
+      "budgetCap": 155,
+      "budgetTier": "high",
+      "servingLabel": "餐型見價格說明"
     },
     {
       "id": "f16",
@@ -304,7 +432,15 @@
       "sourceUrl": "https://kohannz.com/?page_id=16",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Kohan%20Japanese%20Restaurant%206%20Rapuwai%20Lane%2C%20Lake%20Tekapo",
       "priority": true,
-      "pageUrl": "food/#f16"
+      "pageUrl": "food/#f16",
+      "areaId": "tekapo",
+      "summary": "湖畔知名日式餐廳，想吃米飯與魚肉很合適。",
+      "foodModes": [
+        "meal"
+      ],
+      "budgetCap": 100,
+      "budgetTier": "mid",
+      "servingLabel": "餐型見價格說明"
     },
     {
       "id": "f17",
@@ -323,7 +459,15 @@
       "sourceUrl": "https://www.bluelake.kiwi/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Blue%20Lake%20Eatery%20%26%20Bar%206%20Rapuwai%20Lane%EF%BC%8FSH8%2C%20Lake%20Tekapo",
       "priority": false,
-      "pageUrl": "food/#f17"
+      "pageUrl": "food/#f17",
+      "areaId": "tekapo",
+      "summary": "想吃較正式的西式主餐時，可在鎮中心完成一餐。",
+      "foodModes": [
+        "meal"
+      ],
+      "budgetCap": 130,
+      "budgetTier": "high",
+      "servingLabel": "餐型見價格說明"
     },
     {
       "id": "f18",
@@ -342,7 +486,16 @@
       "sourceUrl": "https://www.google.com/maps/search/?api=1&query=The+Greedy+Cow+16+Rapuwai+Lane+Lake+Tekapo",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=The%20Greedy%20Cow%20Caf%C3%A9%2016%20Rapuwai%20Lane%2C%20Lake%20Tekapo",
       "priority": false,
-      "pageUrl": "food/#f18"
+      "pageUrl": "food/#f18",
+      "areaId": "tekapo",
+      "summary": "櫃餐、烘焙與坐下吃的早午餐都有，選擇彈性。",
+      "foodModes": [
+        "meal",
+        "cafe"
+      ],
+      "budgetCap": 75,
+      "budgetTier": "mid",
+      "servingLabel": "餐型見價格說明"
     },
     {
       "id": "f19",
@@ -361,7 +514,17 @@
       "sourceUrl": "https://www.laketekaponz.co.nz/eat-drink/jack-rabbit",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Jack%20Rabbit%20Caf%C3%A9%20%26%20Bar%20Neil%20Anderson%20Way%20%E8%88%87%20Motuariki%20Lane%20%E8%BD%89%E8%A7%92%EF%BC%8CLake%20Tekapo",
       "priority": false,
-      "pageUrl": "food/#f19"
+      "pageUrl": "food/#f19",
+      "areaId": "tekapo",
+      "summary": "日間咖啡與全日早午餐，適合不想排長晚餐的一餐。",
+      "foodModes": [
+        "meal",
+        "cafe",
+        "takeaway"
+      ],
+      "budgetCap": 75,
+      "budgetTier": "mid",
+      "servingLabel": "餐型見價格說明"
     },
     {
       "id": "f20",
@@ -380,7 +543,16 @@
       "sourceUrl": "https://www.google.com/maps/search/?api=1&query=The+Better+Batter+NZ+Lakeside+Drive+Lake+Tekapo",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=The%20Better%20Batter%20NZ%20Lakeside%20Drive%20%E6%B9%96%E7%95%94%E9%A4%90%E8%BB%8A%E5%81%9C%E9%9D%A0%E9%BB%9E%EF%BC%8CLake%20Tekapo%EF%BC%9B%E4%BB%A5%E5%87%BA%E6%94%A4%E5%85%AC%E5%91%8A%E7%82%BA%E6%BA%96",
       "priority": false,
-      "pageUrl": "food/#f20"
+      "pageUrl": "food/#f20",
+      "areaId": "tekapo",
+      "summary": "經典外帶魚薯，在天氣舒服時配湖景吃很有旅行感。",
+      "foodModes": [
+        "meal",
+        "takeaway"
+      ],
+      "budgetCap": 60,
+      "budgetTier": "low",
+      "servingLabel": "餐型見價格說明"
     },
     {
       "id": "f21",
@@ -399,7 +571,16 @@
       "sourceUrl": "https://dolcepizza.co.nz/menu.html",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Dolce%20Pizza%206%20Rapuwai%20Lane%20%E4%B8%80%E5%B8%B6%EF%BC%8CLake%20Tekapo%EF%BC%9B%E7%8F%BE%E8%A1%8C%E9%A4%90%E8%BB%8A%E4%BD%8D%E7%BD%AE%E5%86%8D%E7%A2%BA%E8%AA%8D",
       "priority": false,
-      "pageUrl": "food/#f21"
+      "pageUrl": "food/#f21",
+      "areaId": "tekapo",
+      "summary": "現做窯烤披薩，適合外帶；可以回住宿或在開放湖岸用餐。",
+      "foodModes": [
+        "meal",
+        "takeaway"
+      ],
+      "budgetCap": 66,
+      "budgetTier": "mid",
+      "servingLabel": "餐型見價格說明"
     },
     {
       "id": "f22",
@@ -418,7 +599,15 @@
       "sourceUrl": "https://darkskyproject.com/dine/astro-cafe/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Astro%20Caf%C3%A9%20-%20Mt%20John%20Mt%20John%20%E5%B1%B1%E9%A0%82%EF%BC%8C%E7%B6%93%20Godley%20Peaks%20Road%20%E7%A7%81%E4%BA%BA%E4%B8%8A%E5%B1%B1%E9%81%93%E8%B7%AF%EF%BC%8CLake%20Tekapo",
       "priority": true,
-      "pageUrl": "food/#f22"
+      "pageUrl": "food/#f22",
+      "areaId": "tekapo",
+      "summary": "高處看湖與盆地，特色主要是景觀，適合咖啡和簡單食物。",
+      "foodModes": [
+        "cafe"
+      ],
+      "budgetCap": 50,
+      "budgetTier": "low",
+      "servingLabel": "點心／輕食"
     },
     {
       "id": "f23",
@@ -437,7 +626,16 @@
       "sourceUrl": "https://www.foursquare.co.nz/south-island/canterbury/tekapo",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Four%20Square%20Tekapo%2022%20Rapuwai%20Lane%EF%BC%8FTekapo-Twizel%20Road%EF%BC%88SH8%EF%BC%89%2C%20Lake%20Tekapo",
       "priority": false,
-      "pageUrl": "food/#f23"
+      "pageUrl": "food/#f23",
+      "areaId": "tekapo",
+      "summary": "臨時補麵包、水果、飲品與自備野餐材料很方便。",
+      "foodModes": [
+        "takeaway",
+        "grocery"
+      ],
+      "budgetCap": 40,
+      "budgetTier": "low",
+      "servingLabel": "餐型見價格說明"
     },
     {
       "id": "f24",
@@ -456,7 +654,16 @@
       "sourceUrl": "https://the-wrinkly-rams.appropo.io/pickup",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=The%20Wrinkly%20Rams%2010%20Twizel-Omarama%20Road%2C%20Omarama",
       "priority": false,
-      "pageUrl": "food/#f24"
+      "pageUrl": "food/#f24",
+      "areaId": "omarama",
+      "summary": "公路旁很實用的咖啡與熱食休息點。",
+      "foodModes": [
+        "meal",
+        "cafe"
+      ],
+      "budgetCap": 85,
+      "budgetTier": "mid",
+      "servingLabel": "餐型見價格說明"
     },
     {
       "id": "f25",
@@ -475,7 +682,15 @@
       "sourceUrl": "https://www.google.com/maps/search/?api=1&query=Boots+and+Jandals+1+Chain+Hills+Highway+Omarama",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Boots%20and%20Jandals%20-%20Omarama%20Hotel%201%20Chain%20Hills%20Highway%2C%20Omarama",
       "priority": false,
-      "pageUrl": "food/#f25"
+      "pageUrl": "food/#f25",
+      "areaId": "omarama",
+      "summary": "不想只吃麵包時，可選較完整的休閒熱食。",
+      "foodModes": [
+        "meal"
+      ],
+      "budgetCap": 95,
+      "budgetTier": "mid",
+      "servingLabel": "餐型見價格說明"
     },
     {
       "id": "f26",
@@ -494,7 +709,15 @@
       "sourceUrl": "https://www.thestoakerroom.co.nz/restaurant",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=The%20Stoaker%20Room%20-%20Cromwell%20180%20State%20Highway%208B%2C%20Cromwell",
       "priority": false,
-      "pageUrl": "food/#f26"
+      "pageUrl": "food/#f26",
+      "areaId": "cromwell",
+      "summary": "以橡木桶烹調為特色，想在移動日吃一餐有記憶點的料理可考慮。",
+      "foodModes": [
+        "meal"
+      ],
+      "budgetCap": 140,
+      "budgetTier": "high",
+      "servingLabel": "餐型見價格說明"
     },
     {
       "id": "f27",
@@ -513,7 +736,16 @@
       "sourceUrl": "https://www.google.com/maps/search/?api=1&query=Grain+and+Seed+Cafe+71+Melmore+Terrace+Cromwell",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Grain%20%26%20Seed%20Caf%C3%A9%2071%20Melmore%20Terrace%2C%20Cromwell%20Heritage%20Precinct",
       "priority": true,
-      "pageUrl": "food/#f27"
+      "pageUrl": "food/#f27",
+      "areaId": "cromwell",
+      "summary": "走老街與 Lake Dunstan 湖岸時就能順路坐下休息。",
+      "foodModes": [
+        "meal",
+        "cafe"
+      ],
+      "budgetCap": 70,
+      "budgetTier": "mid",
+      "servingLabel": "餐型見價格說明"
     },
     {
       "id": "f28",
@@ -532,7 +764,16 @@
       "sourceUrl": "https://www.google.com/maps/search/?api=1&query=Jones+Family+Fruit+Stall+489+State+Highway+6+Cromwell",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Jones%20Family%20Fruit%20Stall%EF%BC%8FMrs%20Jones%20Orchard%20489%20State%20Highway%206%2C%20Kawarau%20Gorge%20Road%2C%20Cromwell",
       "priority": false,
-      "pageUrl": "food/#f28"
+      "pageUrl": "food/#f28",
+      "areaId": "cromwell",
+      "summary": "可買當季水果與旅途點心；季節和成熟狀況決定當日選擇。",
+      "foodModes": [
+        "cafe",
+        "grocery"
+      ],
+      "budgetCap": 30,
+      "budgetTier": "low",
+      "servingLabel": "餐型見價格說明"
     },
     {
       "id": "f29",
@@ -551,7 +792,15 @@
       "sourceUrl": "https://www.newworld.co.nz/south-island/otago-and-southland/cromwell",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=New%20World%20Cromwell%202%20Murray%20Terrace%2C%20Cromwell",
       "priority": false,
-      "pageUrl": "food/#f29"
+      "pageUrl": "food/#f29",
+      "areaId": "cromwell",
+      "summary": "移動日補現成午餐、麵包、飲品或晚餐食材的選擇。",
+      "foodModes": [
+        "grocery"
+      ],
+      "budgetCap": 40,
+      "budgetTier": "low",
+      "servingLabel": "採買補給"
     },
     {
       "id": "f30",
@@ -570,7 +819,16 @@
       "sourceUrl": "https://www.boatshedqueenstown.co.nz/menu",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=The%20Boat%20Shed%20Caf%C3%A9%20847%20Frankton%20Road%EF%BC%8CFrankton%20Marina%2C%20Queenstown",
       "priority": true,
-      "pageUrl": "food/#f30"
+      "pageUrl": "food/#f30",
+      "areaId": "frankton",
+      "summary": "歷史建築和碼頭湖景，是很符合旅客慢遊步調的一餐。",
+      "foodModes": [
+        "meal",
+        "cafe"
+      ],
+      "budgetCap": 85,
+      "budgetTier": "mid",
+      "servingLabel": "餐型見價格說明"
     },
     {
       "id": "f31",
@@ -589,7 +847,16 @@
       "sourceUrl": "https://www.boatshedbakeryqt.co.nz/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=The%20Boat%20Shed%20Bakery%20Queenstown%20Marina%EF%BC%8CShed%201%20%26%202%EF%BC%8F3%20Sugar%20Lane%2C%20Frankton",
       "priority": false,
-      "pageUrl": "food/#f31"
+      "pageUrl": "food/#f31",
+      "areaId": "frankton",
+      "summary": "碼頭邊買麵包、鹹點和咖啡，比完整早午餐更省時彈性。",
+      "foodModes": [
+        "cafe",
+        "takeaway"
+      ],
+      "budgetCap": 50,
+      "budgetTier": "low",
+      "servingLabel": "點心／輕食"
     },
     {
       "id": "f32",
@@ -608,7 +875,16 @@
       "sourceUrl": "https://buzzstop.co.nz/pages/queenstown-cafe",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=The%20BuzzStop%20Caf%C3%A9%20%26%20Honey%20Centre%2026%20Hansen%20Road%2C%20Frankton",
       "priority": false,
-      "pageUrl": "food/#f32"
+      "pageUrl": "food/#f32",
+      "areaId": "frankton",
+      "summary": "蜂蜜產品與花園型環境，可把喝咖啡和買伴手禮一次完成。",
+      "foodModes": [
+        "meal",
+        "cafe"
+      ],
+      "budgetCap": 80,
+      "budgetTier": "mid",
+      "servingLabel": "餐型見價格說明"
     },
     {
       "id": "f33",
@@ -627,7 +903,16 @@
       "sourceUrl": "https://remarkablesparktowncentre.co.nz/store/saigon-kingdom/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Saigon%20Kingdom%20-%20Remarkables%20Park%2012%20Hawthorne%20Drive%2C%20Remarkables%20Park%2C%20Frankton",
       "priority": true,
-      "pageUrl": "food/#f33"
+      "pageUrl": "food/#f33",
+      "areaId": "frankton",
+      "summary": "想吃熱湯、米飯和較清爽的亞洲料理時很實用。",
+      "foodModes": [
+        "meal",
+        "takeaway"
+      ],
+      "budgetCap": 70,
+      "budgetTier": "mid",
+      "servingLabel": "餐型見價格說明"
     },
     {
       "id": "f34",
@@ -646,7 +931,15 @@
       "sourceUrl": "https://www.tanoshi.co.nz/five-mile",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Tanoshi%20Five%20Mile%2020%20Grant%20Road%2C%20FiveMile%2C%20Frankton",
       "priority": false,
-      "pageUrl": "food/#f34"
+      "pageUrl": "food/#f34",
+      "areaId": "frankton",
+      "summary": "FiveMile 一帶的日式熱食選擇，不需要進皇后鎮市區。",
+      "foodModes": [
+        "meal"
+      ],
+      "budgetCap": 75,
+      "budgetTier": "mid",
+      "servingLabel": "餐型見價格說明"
     },
     {
       "id": "f35",
@@ -665,7 +958,16 @@
       "sourceUrl": "https://www.giovifinefood.co.nz/giovi",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Giovi%20Fine%20Food%20-%20Frankton%20Shop%201%2C%20Building%2010/12%20Hawthorne%20Drive%2C%20Frankton",
       "priority": false,
-      "pageUrl": "food/#f35"
+      "pageUrl": "food/#f35",
+      "areaId": "frankton",
+      "summary": "義式舒適料理，想吃麵與較完整的一餐可選。",
+      "foodModes": [
+        "meal",
+        "takeaway"
+      ],
+      "budgetCap": 100,
+      "budgetTier": "mid",
+      "servingLabel": "餐型見價格說明"
     },
     {
       "id": "f36",
@@ -684,7 +986,16 @@
       "sourceUrl": "https://eaterybyfranks.co.nz/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Eatery%20by%20Frank%E2%80%99s%20Shop%207%2C%20Ramada%20Hotel%2C%2024%20Hawthorne%20Drive%2C%20Frankton",
       "priority": false,
-      "pageUrl": "food/#f36"
+      "pageUrl": "food/#f36",
+      "areaId": "frankton",
+      "summary": "住宿商圈旁的咖啡與早午餐，適合不想進市區的一天。",
+      "foodModes": [
+        "meal",
+        "cafe"
+      ],
+      "budgetCap": 80,
+      "budgetTier": "mid",
+      "servingLabel": "餐型見價格說明"
     },
     {
       "id": "f37",
@@ -703,7 +1014,15 @@
       "sourceUrl": "https://www.google.com/maps/search/?api=1&query=The+Shelter+Bar+and+Kitchen+12+Hawthorne+Drive+Frankton",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=The%20Shelter%20Bar%20%26%20Kitchen%208/12%20Hawthorne%20Drive%2C%20Frankton",
       "priority": false,
-      "pageUrl": "food/#f37"
+      "pageUrl": "food/#f37",
+      "areaId": "frankton",
+      "summary": "商圈附近較完整的晚餐備案，適合購物後直接坐下吃。",
+      "foodModes": [
+        "meal"
+      ],
+      "budgetCap": 100,
+      "budgetTier": "mid",
+      "servingLabel": "餐型見價格說明"
     },
     {
       "id": "f38",
@@ -722,7 +1041,15 @@
       "sourceUrl": "https://www.paknsave.co.nz/south-island/otago-and-southland/queenstown",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=PAK%E2%80%99nSAVE%20Queenstown%20302%20Hawthorne%20Drive%2C%20Frankton",
       "priority": true,
-      "pageUrl": "food/#f38"
+      "pageUrl": "food/#f38",
+      "areaId": "frankton",
+      "summary": "適合集中買乾糧、調味品和自煮材料；實際價格看當日品項。",
+      "foodModes": [
+        "grocery"
+      ],
+      "budgetCap": 40,
+      "budgetTier": "low",
+      "servingLabel": "採買補給"
     },
     {
       "id": "f39",
@@ -741,7 +1068,15 @@
       "sourceUrl": "https://www.newworld.co.nz/south-island/otago-and-southland/queenstown",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=New%20World%20Queenstown%20-%20Remarkables%20Park%201/12%20Hawthorne%20Drive%2C%20Remarkables%20Park%2C%20Frankton",
       "priority": false,
-      "pageUrl": "food/#f39"
+      "pageUrl": "food/#f39",
+      "areaId": "frankton",
+      "summary": "和多家餐廳在同一商圈，買餐食與補水果很方便。",
+      "foodModes": [
+        "grocery"
+      ],
+      "budgetCap": 40,
+      "budgetTier": "low",
+      "servingLabel": "採買補給"
     },
     {
       "id": "f40",
@@ -760,7 +1095,15 @@
       "sourceUrl": "https://www.fivemilecentre.co.nz/shop/woolworths",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Woolworths%20Queenstown%20-%20FiveMile%2030%20Grant%20Road%2C%20FiveMile%2C%20Frankton",
       "priority": false,
-      "pageUrl": "food/#f40"
+      "pageUrl": "food/#f40",
+      "areaId": "frankton",
+      "summary": "購物日可一起完成日常補給；方便程度依住宿位置而定。",
+      "foodModes": [
+        "grocery"
+      ],
+      "budgetCap": 40,
+      "budgetTier": "low",
+      "servingLabel": "採買補給"
     },
     {
       "id": "f41",
@@ -779,7 +1122,16 @@
       "sourceUrl": "https://www.fergburger.com/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Fergburger%2042%20Shotover%20Street%2C%20Queenstown",
       "priority": true,
-      "pageUrl": "food/#f41"
+      "pageUrl": "food/#f41",
+      "areaId": "queenstown",
+      "summary": "知名度高、份量較大的漢堡店，適合安排一次體驗。",
+      "foodModes": [
+        "meal",
+        "takeaway"
+      ],
+      "budgetCap": 65,
+      "budgetTier": "mid",
+      "servingLabel": "餐型見價格說明"
     },
     {
       "id": "f42",
@@ -798,7 +1150,17 @@
       "sourceUrl": "https://www.fergbaker.com/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Fergbaker%2040%20Shotover%20Street%2C%20Queenstown",
       "priority": true,
-      "pageUrl": "food/#f42"
+      "pageUrl": "food/#f42",
+      "areaId": "queenstown",
+      "summary": "肉派、麵包和甜點可外帶，比坐下吃一餐更彈性。",
+      "foodModes": [
+        "meal",
+        "cafe",
+        "takeaway"
+      ],
+      "budgetCap": 45,
+      "budgetTier": "low",
+      "servingLabel": "餐型見價格說明"
     },
     {
       "id": "f43",
@@ -817,7 +1179,15 @@
       "sourceUrl": "https://www.mrsferg.com/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Mrs%20Ferg%20Gelateria%2040%20Shotover%20Street%2C%20Queenstown%EF%BC%88Fergbaker%20%E4%B8%80%E5%B8%B6%EF%BC%89",
       "priority": false,
-      "pageUrl": "food/#f43"
+      "pageUrl": "food/#f43",
+      "areaId": "queenstown",
+      "summary": "和 Ferg 系列店同一街區，很適合只選一次飯後甜點。",
+      "foodModes": [
+        "cafe"
+      ],
+      "budgetCap": 26,
+      "budgetTier": "low",
+      "servingLabel": "點心／輕食"
     },
     {
       "id": "f44",
@@ -836,7 +1206,15 @@
       "sourceUrl": "https://www.patagoniachocolates.co.nz/pages/queenstown",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Patagonia%20Chocolates%20-%20Rees%20Street%202%20Rees%20Street%EF%BC%8CThe%20Mall%20%E8%BD%89%E8%A7%92%EF%BC%8CQueenstown",
       "priority": false,
-      "pageUrl": "food/#f44"
+      "pageUrl": "food/#f44",
+      "areaId": "queenstown",
+      "summary": "靠湖岸的巧克力與冰淇淋店，散步後休息很順路。",
+      "foodModes": [
+        "cafe"
+      ],
+      "budgetCap": 35,
+      "budgetTier": "low",
+      "servingLabel": "點心／輕食"
     },
     {
       "id": "f45",
@@ -855,7 +1233,16 @@
       "sourceUrl": "https://www.eriks.nz/menu/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Erik%E2%80%99s%20Fish%20and%20Chips%2013%20Earl%20Street%2C%20Queenstown",
       "priority": true,
-      "pageUrl": "food/#f45"
+      "pageUrl": "food/#f45",
+      "areaId": "queenstown",
+      "summary": "價格和點法相對直覺，是市區較容易控制預算的一餐。",
+      "foodModes": [
+        "meal",
+        "takeaway"
+      ],
+      "budgetCap": 65,
+      "budgetTier": "mid",
+      "servingLabel": "餐型見價格說明"
     },
     {
       "id": "f46",
@@ -874,7 +1261,15 @@
       "sourceUrl": "https://www.tanoshi.co.nz/menu",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Ramen%20Ramen%20by%20Tanoshi%20Searle%20Lane%20%E8%88%87%20Church%20Street%20%E4%B9%8B%E9%96%93%EF%BC%8CQueenstown%EF%BC%9B%E4%BE%9D%E5%BA%97%E5%90%8D%E5%85%A5%E5%8F%A3%E5%B0%8E%E8%88%AA",
       "priority": false,
-      "pageUrl": "food/#f46"
+      "pageUrl": "food/#f46",
+      "areaId": "queenstown",
+      "summary": "想吃熱湯麵時很實用，與 Tanoshi 其他分店菜單不同。",
+      "foodModes": [
+        "meal"
+      ],
+      "budgetCap": 55,
+      "budgetTier": "low",
+      "servingLabel": "餐型見價格說明"
     },
     {
       "id": "f47",
@@ -893,7 +1288,16 @@
       "sourceUrl": "https://www.caribelatinkitchen.com/Home_s-QT.html",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Caribe%20Latin%20Kitchen%2036%20Ballarat%20Street%2C%20Queenstown",
       "priority": false,
-      "pageUrl": "food/#f47"
+      "pageUrl": "food/#f47",
+      "areaId": "queenstown",
+      "summary": "飯、豆、肉與餅類主食可選，適合簡單吃飽的一餐。",
+      "foodModes": [
+        "meal",
+        "takeaway"
+      ],
+      "budgetCap": 60,
+      "budgetTier": "low",
+      "servingLabel": "餐型見價格說明"
     },
     {
       "id": "f48",
@@ -912,7 +1316,16 @@
       "sourceUrl": "https://www.bespokekitchen.nz/menu",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Bespoke%20Kitchen%209%20Isle%20Street%2C%20Queenstown",
       "priority": true,
-      "pageUrl": "food/#f48"
+      "pageUrl": "food/#f48",
+      "areaId": "queenstown",
+      "summary": "季節早午餐與烘焙，想吃較多蔬菜或換掉漢堡時可選。",
+      "foodModes": [
+        "meal",
+        "cafe"
+      ],
+      "budgetCap": 80,
+      "budgetTier": "mid",
+      "servingLabel": "餐型見價格說明"
     },
     {
       "id": "f49",
@@ -931,7 +1344,15 @@
       "sourceUrl": "https://www.flamegrill.co.nz/menu",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Flame%20Bar%20%26%20Grill%20Steamer%20Wharf%EF%BC%8C88%20Beach%20Street%2C%20Queenstown",
       "priority": false,
-      "pageUrl": "food/#f49"
+      "pageUrl": "food/#f49",
+      "areaId": "queenstown",
+      "summary": "適合喜歡烤肉的人，位在市中心碼頭用餐區。",
+      "foodModes": [
+        "meal"
+      ],
+      "budgetCap": 170,
+      "budgetTier": "high",
+      "servingLabel": "餐型見價格說明"
     },
     {
       "id": "f50",
@@ -950,7 +1371,15 @@
       "sourceUrl": "https://bluekanu.co.nz/menus/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Blue%20Kanu%2016%20Church%20Street%2C%20Queenstown",
       "priority": true,
-      "pageUrl": "food/#f50"
+      "pageUrl": "food/#f50",
+      "areaId": "queenstown",
+      "summary": "餐點有變化、適合兩人分享，可當一次慢旅行晚餐。",
+      "foodModes": [
+        "meal"
+      ],
+      "budgetCap": 210,
+      "budgetTier": "high",
+      "servingLabel": "餐型見價格說明"
     },
     {
       "id": "f51",
@@ -969,7 +1398,16 @@
       "sourceUrl": "https://www.provisionsofarrowtown.co.nz/provisions-menu",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Provisions%20of%20Arrowtown%2065%20Buckingham%20Street%2C%20Arrowtown",
       "priority": true,
-      "pageUrl": "food/#f51"
+      "pageUrl": "food/#f51",
+      "areaId": "arrowtown",
+      "summary": "歷史小屋與庭院，步調適合兩人慢慢吃。",
+      "foodModes": [
+        "meal",
+        "cafe"
+      ],
+      "budgetCap": 85,
+      "budgetTier": "mid",
+      "servingLabel": "餐型見價格說明"
     },
     {
       "id": "f52",
@@ -988,7 +1426,15 @@
       "sourceUrl": "https://slowcuts.co.nz/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Slow%20Cuts%2046-50%20Buckingham%20Street%2C%20Arrowtown",
       "priority": false,
-      "pageUrl": "food/#f52"
+      "pageUrl": "food/#f52",
+      "areaId": "arrowtown",
+      "summary": "較有飽足感的休閒用餐，適合不想吃精緻套餐的一餐。",
+      "foodModes": [
+        "meal"
+      ],
+      "budgetCap": 100,
+      "budgetTier": "mid",
+      "servingLabel": "餐型見價格說明"
     },
     {
       "id": "f53",
@@ -1007,7 +1453,15 @@
       "sourceUrl": "https://www.dishery.co.nz/menu",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Dishery%204%20Buckingham%20Street%2C%20Arrowtown",
       "priority": true,
-      "pageUrl": "food/#f53"
+      "pageUrl": "food/#f53",
+      "areaId": "arrowtown",
+      "summary": "靠河岸與華人聚落入口，走完自然散步就能坐下吃飯。",
+      "foodModes": [
+        "meal"
+      ],
+      "budgetCap": 90,
+      "budgetTier": "mid",
+      "servingLabel": "餐型見價格說明"
     },
     {
       "id": "f54",
@@ -1026,7 +1480,16 @@
       "sourceUrl": "https://www.google.com/maps/search/?api=1&query=Arrowtown+Bakery+14+Buckingham+Street",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Arrowtown%20Bakery%2014%20Buckingham%20Street%2C%20Arrowtown",
       "priority": false,
-      "pageUrl": "food/#f54"
+      "pageUrl": "food/#f54",
+      "areaId": "arrowtown",
+      "summary": "不想花一小時吃正餐時，可買肉派與咖啡外帶。",
+      "foodModes": [
+        "meal",
+        "cafe"
+      ],
+      "budgetCap": 50,
+      "budgetTier": "low",
+      "servingLabel": "餐型見價格說明"
     },
     {
       "id": "f55",
@@ -1045,7 +1508,15 @@
       "sourceUrl": "https://mora.co.nz/restaurant",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Mora%20Wines%20%26%20Artisan%20Kitchen%20265%20Arrowtown-Lake%20Hayes%20Road%2C%20Lake%20Hayes",
       "priority": false,
-      "pageUrl": "food/#f55"
+      "pageUrl": "food/#f55",
+      "areaId": "arrowtown",
+      "summary": "有戶外庭園感，想把一餐當作慢遊重點時很適合。",
+      "foodModes": [
+        "meal"
+      ],
+      "budgetCap": 160,
+      "budgetTier": "high",
+      "servingLabel": "餐型見價格說明"
     },
     {
       "id": "f56",
@@ -1064,7 +1535,15 @@
       "sourceUrl": "https://aosta.nz/menu/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Aosta%2018%20Buckingham%20Street%2C%20Arrowtown",
       "priority": false,
-      "pageUrl": "food/#f56"
+      "pageUrl": "food/#f56",
+      "areaId": "arrowtown",
+      "summary": "想在老街安排較精緻的一餐時列為慢旅行備選。",
+      "foodModes": [
+        "meal"
+      ],
+      "budgetCap": 340,
+      "budgetTier": "high",
+      "servingLabel": "餐型見價格說明"
     },
     {
       "id": "f57",
@@ -1083,7 +1562,16 @@
       "sourceUrl": "https://mrswoollysgeneralstore.nz/pages/healthy-fresh-food",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Mrs%20Woolly%E2%80%99s%20General%20Store%2064%20Oban%20Street%2C%20Glenorchy",
       "priority": true,
-      "pageUrl": "food/#f57"
+      "pageUrl": "food/#f57",
+      "areaId": "glenorchy",
+      "summary": "可買新鮮製作食物、點心與野餐材料，和旅客輕鬆走湖岸的玩法很搭。",
+      "foodModes": [
+        "cafe",
+        "takeaway"
+      ],
+      "budgetCap": 60,
+      "budgetTier": "low",
+      "servingLabel": "點心／輕食"
     },
     {
       "id": "f58",
@@ -1102,7 +1590,16 @@
       "sourceUrl": "https://www.theboldpeak.co.nz/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Mrs%20Glens%20Caf%C3%A9%EF%BC%8FMr%20Glens%20Tap%20House%2025%20Argyle%20Street%2C%20Glenorchy%EF%BC%88GY%20Boutique%20Hotel%EF%BC%8FThe%20Bold%20Peak%EF%BC%89",
       "priority": false,
-      "pageUrl": "food/#f58"
+      "pageUrl": "food/#f58",
+      "areaId": "glenorchy",
+      "summary": "白天咖啡、派與烘焙，鄰接餐廳也可選較完整的熱食。",
+      "foodModes": [
+        "meal",
+        "cafe"
+      ],
+      "budgetCap": 95,
+      "budgetTier": "mid",
+      "servingLabel": "餐型見價格說明"
     },
     {
       "id": "f59",
@@ -1121,7 +1618,15 @@
       "sourceUrl": "https://www.bigfig.co.nz/big-fig-menu",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Big%20Fig%20W%C4%81naka%20105%20Ardmore%20Street%2C%20W%C4%81naka",
       "priority": true,
-      "pageUrl": "food/#f59"
+      "pageUrl": "food/#f59",
+      "areaId": "wanaka",
+      "summary": "可組合熱食與冷沙拉，想吃蔬菜又不想等很久時非常適合。",
+      "foodModes": [
+        "meal"
+      ],
+      "budgetCap": 70,
+      "budgetTier": "mid",
+      "servingLabel": "餐型見價格說明"
     },
     {
       "id": "f60",
@@ -1140,7 +1645,16 @@
       "sourceUrl": "https://www.federaldiner.co.nz/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Federal%20Diner%2047%20Helwick%20Street%2C%20W%C4%81naka",
       "priority": false,
-      "pageUrl": "food/#f60"
+      "pageUrl": "food/#f60",
+      "areaId": "wanaka",
+      "summary": "巷內咖啡館，適合坐下吃一份完整早午餐。",
+      "foodModes": [
+        "meal",
+        "cafe"
+      ],
+      "budgetCap": 85,
+      "budgetTier": "mid",
+      "servingLabel": "餐型見價格說明"
     },
     {
       "id": "f61",
@@ -1159,7 +1673,16 @@
       "sourceUrl": "https://www.burritocraft.co.nz/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Burrito%20Craft%2042%20Brownston%20Street%2C%20W%C4%81naka%20%E9%A4%90%E8%BB%8A%E5%8D%80",
       "priority": true,
-      "pageUrl": "food/#f61"
+      "pageUrl": "food/#f61",
+      "areaId": "wanaka",
+      "summary": "現做捲餅、塔可與配菜，適合不想久坐的一餐。",
+      "foodModes": [
+        "meal",
+        "takeaway"
+      ],
+      "budgetCap": 60,
+      "budgetTier": "low",
+      "servingLabel": "餐型見價格說明"
     },
     {
       "id": "f62",
@@ -1178,7 +1701,16 @@
       "sourceUrl": "https://www.scrogginwanaka.co.nz/pages/menu",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Scroggin%20Coffee%20%26%20Eatery%2071%20Ardmore%20Street%2C%20W%C4%81naka",
       "priority": false,
-      "pageUrl": "food/#f62"
+      "pageUrl": "food/#f62",
+      "areaId": "wanaka",
+      "summary": "可在烘焙櫃和完整早午餐之間選擇，適合臨時看食量決定。",
+      "foodModes": [
+        "meal",
+        "cafe"
+      ],
+      "budgetCap": 80,
+      "budgetTier": "mid",
+      "servingLabel": "餐型見價格說明"
     },
     {
       "id": "f63",
@@ -1197,7 +1729,15 @@
       "sourceUrl": "https://kika.nz/wanaka-fine-dining-restaurant-menu/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Kika%202%20Dunmore%20Street%2C%20W%C4%81naka",
       "priority": false,
-      "pageUrl": "food/#f63"
+      "pageUrl": "food/#f63",
+      "areaId": "wanaka",
+      "summary": "菜色以分享方式組合，適合有預算、想把晚餐當重點的兩人。",
+      "foodModes": [
+        "meal"
+      ],
+      "budgetCap": 240,
+      "budgetTier": "high",
+      "servingLabel": "餐型見價格說明"
     },
     {
       "id": "f64",
@@ -1216,7 +1756,15 @@
       "sourceUrl": "https://www.pembrokepatisserie.co.nz/contact/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Pembroke%20P%C3%A2tisserie%2020%20Alison%20Avenue%2C%20Albert%20Town",
       "priority": false,
-      "pageUrl": "food/#f64"
+      "pageUrl": "food/#f64",
+      "areaId": "wanaka",
+      "summary": "可頌、法式糕點與鹹食，適合買些路上吃的點心。",
+      "foodModes": [
+        "cafe"
+      ],
+      "budgetCap": 50,
+      "budgetTier": "low",
+      "servingLabel": "點心／輕食"
     },
     {
       "id": "f65",
@@ -1235,7 +1783,15 @@
       "sourceUrl": "https://cardronahotel.co.nz/restaurant",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Cardrona%20Hotel%20-%20Restaurant%20%26%20Pub%202312%20Cardrona%20Valley%20Road%2C%20Cardrona",
       "priority": false,
-      "pageUrl": "food/#f65"
+      "pageUrl": "food/#f65",
+      "areaId": "wanaka",
+      "summary": "經典外觀與花園氛圍，適合 Crown Range 路上的休息。",
+      "foodModes": [
+        "meal"
+      ],
+      "budgetCap": 100,
+      "budgetTier": "mid",
+      "servingLabel": "餐型見價格說明"
     },
     {
       "id": "f66",
@@ -1254,7 +1810,15 @@
       "sourceUrl": "https://kinross.nz/pages/dine-with-us",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Kinross%20Bistro%202300%20Gibbston%20Highway%2C%20Gibbston",
       "priority": false,
-      "pageUrl": "food/#f66"
+      "pageUrl": "food/#f66",
+      "areaId": "cromwell",
+      "summary": "河谷與葡萄園方向的舒服午餐，適合想在戶外慢吃的兩人。",
+      "foodModes": [
+        "meal"
+      ],
+      "budgetCap": 120,
+      "budgetTier": "high",
+      "servingLabel": "餐型見價格說明"
     },
     {
       "id": "f67",
@@ -1273,7 +1837,15 @@
       "sourceUrl": "https://www.gibbstonvalley.com/wine-and-food/cheesery-and-deli/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Gibbston%20Valley%20Cheesery%20%26%20Deli%201820%20Gibbston%20Highway%2C%20Gibbston",
       "priority": false,
-      "pageUrl": "food/#f67"
+      "pageUrl": "food/#f67",
+      "areaId": "cromwell",
+      "summary": "起司、熟食與共享餐盤，適合當比較輕的午餐。",
+      "foodModes": [
+        "cafe"
+      ],
+      "budgetCap": 85,
+      "budgetTier": "mid",
+      "servingLabel": "點心／輕食"
     },
     {
       "id": "f68",
@@ -1292,7 +1864,15 @@
       "sourceUrl": "https://www.jackspoint.com/jacks",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Jack%E2%80%99s%20Restaurant%EF%BC%8FClubhouse%20McAdam%20Drive%2C%20Jack%E2%80%99s%20Point%EF%BC%8CQueenstown%EF%BC%9B%E4%BE%9D%20Jack%E2%80%99s%20Restaurant%20%E7%8F%BE%E8%A1%8C%E5%85%A5%E5%8F%A3%E6%8C%87%E6%A8%99",
       "priority": false,
-      "pageUrl": "food/#f68"
+      "pageUrl": "food/#f68",
+      "areaId": "kingston",
+      "summary": "Lake Tewa 與山景旁用餐，適合短走後休息。",
+      "foodModes": [
+        "meal"
+      ],
+      "budgetCap": 85,
+      "budgetTier": "mid",
+      "servingLabel": "餐型見價格說明"
     },
     {
       "id": "f69",
@@ -1311,7 +1891,16 @@
       "sourceUrl": "https://thekingstonflyer.nz/kingstonflyercafeandbar/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=The%20Kingston%20Flyer%20Caf%C3%A9%20%26%20Bar%20221%20Kent%20Street%2C%20Kingston",
       "priority": false,
-      "pageUrl": "food/#f69"
+      "pageUrl": "food/#f69",
+      "areaId": "kingston",
+      "summary": "湖邊小鎮和歷史鐵路背景，可做 Kingston 半日的午餐點。",
+      "foodModes": [
+        "meal",
+        "cafe"
+      ],
+      "budgetCap": 85,
+      "budgetTier": "mid",
+      "servingLabel": "餐型見價格說明"
     },
     {
       "id": "f70",
@@ -1330,7 +1919,15 @@
       "sourceUrl": "https://www.patagoniachocolates.co.nz/pages/our-cafes",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Patagonia%20Chocolates%20-%20Queenstown%20Airport%20Queenstown%20Airport%20%E4%B8%BB%E8%88%AA%E5%BB%88%EF%BC%8CSir%20Henry%20Wigley%20Drive%2C%20Frankton",
       "priority": false,
-      "pageUrl": "food/#f70"
+      "pageUrl": "food/#f70",
+      "areaId": "frankton",
+      "summary": "離境前想買咖啡、甜點的便利備案。",
+      "foodModes": [
+        "cafe"
+      ],
+      "budgetCap": 45,
+      "budgetTier": "low",
+      "servingLabel": "點心／輕食"
     }
   ]
 }
