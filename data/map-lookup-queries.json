@@ -1,0 +1,33 @@
+{
+  "purpose": "One-time public place/address confirmation for the fixed travel catalogue; no private addresses or visitor input.",
+  "queries": {
+    "a14": "White Horse Hill Car Park, Aoraki Mount Cook, New Zealand",
+    "a16": "Blue Lakes Car Park, Tasman Valley Road, New Zealand",
+    "a21": "Church of the Good Shepherd, Lake Tekapo, New Zealand",
+    "a25": "Lake Tekapo Regional Park, New Zealand",
+    "a27": "Tekapo Springs, Lake Tekapo, New Zealand",
+    "a28": "Dark Sky Project, Lake Tekapo, New Zealand",
+    "a29": "Frankton Beach, Queenstown, New Zealand",
+    "a32": "Tucker Beach Trail, Queenstown, New Zealand",
+    "a33": "Lake Hayes Picnic Area, New Zealand",
+    "a34": "Deer Park Heights, Queenstown, New Zealand",
+    "a35": "Queenstown Gardens, Queenstown, New Zealand",
+    "a46": "Arrowtown Chinese Settlement, Arrowtown, New Zealand",
+    "a49": "Cromwell Heritage Precinct, Cromwell, New Zealand",
+    "a50": "Bannockburn Sluicings, Bannockburn, New Zealand",
+    "a52": "Eely Point Recreation Reserve, Wanaka, New Zealand",
+    "a54": "Lake Hawea Foreshore Reserve, New Zealand",
+    "f06": "Mackenzie Drive, Twizel, New Zealand",
+    "f20": "The Better Batter, Lake Tekapo, New Zealand",
+    "f31": "Boat Shed Bakery, Queenstown, New Zealand",
+    "f32": "26 Hansen Road, Queenstown, New Zealand",
+    "f49": "88 Beach Street, Queenstown, New Zealand",
+    "f53": "4 Buckingham Street, Arrowtown, New Zealand",
+    "f55": "265 Arrowtown Lake Hayes Road, New Zealand",
+    "f60": "47 Helwick Street, Wanaka, New Zealand",
+    "f66": "2300 Gibbston Highway, New Zealand",
+    "f67": "1820 Gibbston Highway, New Zealand",
+    "f68": "Jacks Point Clubhouse, Queenstown, New Zealand",
+    "f69": "221 Kent Street, Kingston, New Zealand"
+  }
+}
