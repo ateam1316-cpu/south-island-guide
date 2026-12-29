@@ -1,0 +1,3889 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-29",
+  "note": "Timing, effort and total visits are editorial planning allowances. Coordinates indicate a place/route area, never a verified car park. Original sources retain their own dates.",
+  "items": [
+    {
+      "id": "a01",
+      "name": {
+        "zh": "魯阿塔尼瓦湖",
+        "en": "Lake Ruataniwha"
+      },
+      "description": {
+        "zh": "湖面寬闊、遠方有山稜，適合看水色與湖畔野餐；划船賽事期間會較熱鬧。",
+        "en": "A broad lake near Twizel with open water and mountain views. Choose public lakeshore access and keep clear of rowing and camping facilities."
+      },
+      "region": {
+        "zh": "特威澤爾",
+        "en": "Twizel"
+      },
+      "tags": [
+        "lake"
+      ],
+      "walkMinutes": 30,
+      "walkBasis": {
+        "zh": "往返或環線規劃上限估值；不含從住宿地開車。",
+        "en": "Editorial return/loop planning allowance, excluding travel from your base."
+      },
+      "stayMinutes": 50,
+      "effort": "easy",
+      "lat": -44.2762041,
+      "lng": 170.0594138,
+      "coordinateBasis": "legacy-map",
+      "coordinateSource": "https://www.openstreetmap.org/relation/17061724",
+      "precision": "area",
+      "access": {
+        "zh": "選公共保留地停車；避免進入划船隊、營地或住戶的專用空間。",
+        "en": "A broad lake near Twizel with open water and mountain views. Choose public lakeshore access and keep clear of rowing and camping facilities."
+      },
+      "sourceUrl": "https://www.mackenzienz.com/visit-twizel/",
+      "checkedAt": "2026-12-11",
+      "verification": "original-guide",
+      "legacyId": "a01"
+    },
+    {
+      "id": "a02",
+      "name": {
+        "zh": "普卡基湖南端觀景區",
+        "en": "Lake Pukaki Visitor Centre & Viewpoint"
+      },
+      "description": {
+        "zh": "經典牛奶藍湖水與庫克山（Aoraki/Mount Cook）遠景。能否看見山峰取決於雲量，湖色也會隨光線改變。",
+        "en": "A roadside view across turquoise Lake Pukaki towards the Southern Alps. Use the designated viewing area rather than the highway shoulder."
+      },
+      "region": {
+        "zh": "普卡基湖沿線",
+        "en": "Lake Pukaki / SH80"
+      },
+      "tags": [
+        "lake"
+      ],
+      "walkMinutes": 10,
+      "walkBasis": {
+        "zh": "往返或環線規劃上限估值；不含從住宿地開車。",
+        "en": "Editorial return/loop planning allowance, excluding travel from your base."
+      },
+      "stayMinutes": 40,
+      "effort": "easy",
+      "lat": -44.1900813,
+      "lng": 170.1398003,
+      "coordinateBasis": "legacy-map",
+      "coordinateSource": "https://www.openstreetmap.org/way/88259127",
+      "precision": "point",
+      "access": {
+        "zh": "使用觀景區車位，湖邊有碎石與落差；不要為拍照停在公路路肩。",
+        "en": "A roadside view across turquoise Lake Pukaki towards the Southern Alps. Use the designated viewing area rather than the highway shoulder."
+      },
+      "sourceUrl": "https://www.mackenzienz.com/visit-lake-pukaki/",
+      "checkedAt": "2026-12-11",
+      "verification": "original-guide",
+      "legacyId": "a02"
+    },
+    {
+      "id": "a03",
+      "name": {
+        "zh": "彼得觀景台",
+        "en": "Peter’s Lookout"
+      },
+      "description": {
+        "zh": "從較高的位置看彎曲湖岸、公路與雪山，是前往庫克山（Aoraki/Mount Cook）沿線很值得停的一站。",
+        "en": "A viewpoint on the western side of Lake Pukaki, framing the lake and distant mountains. Visibility depends on cloud and wind."
+      },
+      "region": {
+        "zh": "普卡基湖沿線",
+        "en": "Lake Pukaki / SH80"
+      },
+      "tags": [
+        "lake"
+      ],
+      "walkMinutes": 10,
+      "walkBasis": {
+        "zh": "往返或環線規劃上限估值；不含從住宿地開車。",
+        "en": "Editorial return/loop planning allowance, excluding travel from your base."
+      },
+      "stayMinutes": 40,
+      "effort": "easy",
+      "lat": -44.0890557,
+      "lng": 170.1357284,
+      "coordinateBasis": "legacy-map",
+      "coordinateSource": "https://www.openstreetmap.org/way/697948856",
+      "precision": "point",
+      "access": {
+        "zh": "停車位有限；只走正式開放路徑，避開陡坡與車道。",
+        "en": "A viewpoint on the western side of Lake Pukaki, framing the lake and distant mountains. Visibility depends on cloud and wind."
+      },
+      "sourceUrl": "https://www.mackenzienz.com/visit-lake-pukaki/",
+      "checkedAt": "2026-12-11",
+      "verification": "original-guide",
+      "legacyId": "a03"
+    },
+    {
+      "id": "a04",
+      "name": {
+        "zh": "普卡基冰蝕壺穴步道",
+        "en": "Pukaki Kettle Hole Track"
+      },
+      "description": {
+        "zh": "冰河遺留的壺穴地形、草原與湖景，視野開闊，與湖岸拍照的感受不同。",
+        "en": "A marked walk across dry high-country terrain to glacial kettle-hole landforms above Lake Pukaki. Expect exposed ground and uneven sections."
+      },
+      "region": {
+        "zh": "普卡基湖沿線",
+        "en": "Lake Pukaki / SH80"
+      },
+      "tags": [
+        "lake",
+        "mountain"
+      ],
+      "walkMinutes": 90,
+      "walkBasis": {
+        "zh": "往返或環線規劃上限估值；不含從住宿地開車。",
+        "en": "Editorial return/loop planning allowance, excluding travel from your base."
+      },
+      "stayMinutes": 110,
+      "effort": "moderate",
+      "lat": -44.1839543,
+      "lng": 170.1582652,
+      "coordinateBasis": "legacy-map",
+      "coordinateSource": "https://www.openstreetmap.org/node/10666159406",
+      "precision": "point",
+      "access": {
+        "zh": "有碎石進場路與曝曬路段；風大時縮短，沿標記行走。",
+        "en": "A marked walk across dry high-country terrain to glacial kettle-hole landforms above Lake Pukaki. Expect exposed ground and uneven sections."
+      },
+      "sourceUrl": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/canterbury/places/lake-pukaki-area/things-to-do/pukaki-kettle-hole-track/",
+      "checkedAt": "2026-12-11",
+      "verification": "original-guide",
+      "legacyId": "a04"
+    },
+    {
+      "id": "a05",
+      "name": {
+        "zh": "特威澤爾河步道近鎮段",
+        "en": "Twizel River Trail"
+      },
+      "description": {
+        "zh": "河岸、柳樹與鄉間景觀，比大景點更貼近日常自然環境。",
+        "en": "A river-side outing near Twizel. Keep to accessible marked sections and avoid river crossings or flood-prone ground after rain."
+      },
+      "region": {
+        "zh": "特威澤爾",
+        "en": "Twizel"
+      },
+      "tags": [
+        "river"
+      ],
+      "walkMinutes": 60,
+      "walkBasis": {
+        "zh": "往返或環線規劃上限估值；不含從住宿地開車。",
+        "en": "Editorial return/loop planning allowance, excluding travel from your base."
+      },
+      "stayMinutes": 80,
+      "effort": "easy",
+      "lat": -44.2943475,
+      "lng": 170.1457913,
+      "coordinateBasis": "legacy-map",
+      "coordinateSource": "https://www.openstreetmap.org/way/551986431",
+      "precision": "area",
+      "access": {
+        "zh": "Shirleys Camp 以後部分低地會淹水且涉及河道穿越；旅客不走涉水路段，雨後改在鎮內散步。",
+        "en": "A river-side outing near Twizel. Keep to accessible marked sections and avoid river crossings or flood-prone ground after rain."
+      },
+      "sourceUrl": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/canterbury/places/twizel-area/things-to-do/twizel-river-trail/",
+      "checkedAt": "2026-12-11",
+      "verification": "original-guide",
+      "legacyId": "a05"
+    },
+    {
+      "id": "a06",
+      "name": {
+        "zh": "歐豪湖公共湖岸",
+        "en": "Lake Ōhau"
+      },
+      "description": {
+        "zh": "山脈夾著長湖，湖岸較有空曠感，是很適合替換購物或趕景點的一個放鬆半日。",
+        "en": "An alpine lake below the Ben Ohau Range, suited to a flexible shore visit. Use public access and respect nearby accommodation."
+      },
+      "region": {
+        "zh": "歐豪湖與小湖",
+        "en": "Lake Ōhau / Middleton"
+      },
+      "tags": [
+        "lake"
+      ],
+      "walkMinutes": 30,
+      "walkBasis": {
+        "zh": "往返或環線規劃上限估值；不含從住宿地開車。",
+        "en": "Editorial return/loop planning allowance, excluding travel from your base."
+      },
+      "stayMinutes": 50,
+      "effort": "easy",
+      "lat": -44.231506,
+      "lng": 169.8788414,
+      "coordinateBasis": "legacy-map",
+      "coordinateSource": "https://www.openstreetmap.org/relation/2900116",
+      "precision": "area",
+      "access": {
+        "zh": "湖岸風勢可能強；不可把湖邊私人道路與住宿草坪當公共入口。",
+        "en": "An alpine lake below the Ben Ohau Range, suited to a flexible shore visit. Use public access and respect nearby accommodation."
+      },
+      "sourceUrl": "https://www.mackenzienz.com/visit-lake-ohau/",
+      "checkedAt": "2026-12-11",
+      "verification": "original-guide",
+      "legacyId": "a06"
+    },
+    {
+      "id": "a07",
+      "name": {
+        "zh": "米德爾頓湖",
+        "en": "Lake Middleton"
+      },
+      "description": {
+        "zh": "緊鄰 Ōhau 的小湖，尺度親切、適合看樹影與水面，與大湖可形成不同的景色。",
+        "en": "A small lake beside the Lake Ohau road, with a compact shoreline setting. Camping space and visitor access may have separate rules."
+      },
+      "region": {
+        "zh": "歐豪湖與小湖",
+        "en": "Lake Ōhau / Middleton"
+      },
+      "tags": [
+        "lake"
+      ],
+      "walkMinutes": 20,
+      "walkBasis": {
+        "zh": "往返或環線規劃上限估值；不含從住宿地開車。",
+        "en": "Editorial return/loop planning allowance, excluding travel from your base."
+      },
+      "stayMinutes": 40,
+      "effort": "easy",
+      "lat": -44.2743271,
+      "lng": 169.8489889,
+      "coordinateBasis": "legacy-map",
+      "coordinateSource": "https://www.openstreetmap.org/way/387487922",
+      "precision": "point",
+      "access": {
+        "zh": "停妥後留意營位與住客界線；設施季節性調整，當天以現場標示為準。",
+        "en": "A small lake beside the Lake Ohau road, with a compact shoreline setting. Camping space and visitor access may have separate rules."
+      },
+      "sourceUrl": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/canterbury/places/twizel-area/things-to-do/lake-middleton-campsite/",
+      "checkedAt": "2026-12-11",
+      "verification": "original-guide",
+      "legacyId": "a07"
+    },
+    {
+      "id": "a08",
+      "name": {
+        "zh": "奧瑪拉馬黏土峭壁",
+        "en": "Omarama Clay Cliffs"
+      },
+      "description": {
+        "zh": "尖塔與溝壑組成的乾燥地貌，風景與南島常見的湖泊、雪山明顯不同。",
+        "en": "Eroded pinnacles and narrow gullies near Omarama. Access crosses private land and includes unsealed road. Check admission and rental-car conditions."
+      },
+      "region": {
+        "zh": "奧瑪拉馬與山口",
+        "en": "Omarama / Lindis Pass"
+      },
+      "tags": [
+        "geology"
+      ],
+      "walkMinutes": 60,
+      "walkBasis": {
+        "zh": "往返或環線規劃上限估值；不含從住宿地開車。",
+        "en": "Editorial return/loop planning allowance, excluding travel from your base."
+      },
+      "stayMinutes": 80,
+      "effort": "moderate",
+      "lat": -44.4886729,
+      "lng": 169.8657165,
+      "coordinateBasis": "legacy-map",
+      "coordinateSource": "https://www.openstreetmap.org/way/403387369",
+      "precision": "area",
+      "access": {
+        "zh": "私人土地，需依現場方式付入場費；末段未鋪裝，先確認租車條款。雨後泥滑，勿攀爬脆弱岩壁。",
+        "en": "Eroded pinnacles and narrow gullies near Omarama. Access crosses private land and includes unsealed road. Check admission and rental-car conditions."
+      },
+      "sourceUrl": "https://www.newzealand.com/int/feature/omarama-clay-cliffs/",
+      "checkedAt": "2026-12-11",
+      "verification": "original-guide",
+      "legacyId": "a08"
+    },
+    {
+      "id": "a10",
+      "name": {
+        "zh": "林迪斯隘口觀景區",
+        "en": "Lindis Pass Summit Lookout"
+      },
+      "description": {
+        "zh": "金褐色叢草山丘與高地公路，是皇后鎮（Queenstown）和 Twizel 之間很有代表性的路景。",
+        "en": "A designated lookout over the tussock slopes of Lindis Pass. Weather can change quickly and parking must stay within the marked area."
+      },
+      "region": {
+        "zh": "奧瑪拉馬與山口",
+        "en": "Omarama / Lindis Pass"
+      },
+      "tags": [
+        "lake",
+        "mountain"
+      ],
+      "walkMinutes": 5,
+      "walkBasis": {
+        "zh": "往返或環線規劃上限估值；不含從住宿地開車。",
+        "en": "Editorial return/loop planning allowance, excluding travel from your base."
+      },
+      "stayMinutes": 40,
+      "effort": "easy",
+      "lat": -44.5888502,
+      "lng": 169.6430411,
+      "coordinateBasis": "legacy-map",
+      "coordinateSource": "https://www.openstreetmap.org/node/4773885821",
+      "precision": "point",
+      "access": {
+        "zh": "山口天氣與風勢變化快；停指定車位，不橫越公路追拍角度。",
+        "en": "A designated lookout over the tussock slopes of Lindis Pass. Weather can change quickly and parking must stay within the marked area."
+      },
+      "sourceUrl": "https://www.newzealand.com/int/feature/lindis-pass/",
+      "checkedAt": "2026-12-11",
+      "verification": "original-guide",
+      "legacyId": "a10"
+    },
+    {
+      "id": "a12",
+      "name": {
+        "zh": "班摩半島步道",
+        "en": "Benmore Peninsula Walk"
+      },
+      "description": {
+        "zh": "半島上的樹林、湖灣與水壩周邊景色，適合想看不同湖泊並願意多開一段的人。",
+        "en": "A peninsula walk above Lake Benmore with changing views across water and dry hills. Allow for undulating terrain and exposed sections."
+      },
+      "region": {
+        "zh": "奧瑪拉馬與山口",
+        "en": "Omarama / Lindis Pass"
+      },
+      "tags": [
+        "lake",
+        "mountain"
+      ],
+      "walkMinutes": 180,
+      "walkBasis": {
+        "zh": "往返或環線規劃上限估值；不含從住宿地開車。",
+        "en": "Editorial return/loop planning allowance, excluding travel from your base."
+      },
+      "stayMinutes": 200,
+      "effort": "moderate",
+      "lat": -44.5576366,
+      "lng": 170.1976993,
+      "coordinateBasis": "legacy-map",
+      "coordinateSource": "https://www.openstreetmap.org/relation/22449587",
+      "precision": "area",
+      "access": {
+        "zh": "屬中等步道，有起伏；停在指定登山口，長車程是主要取捨。",
+        "en": "A peninsula walk above Lake Benmore with changing views across water and dry hills. Allow for undulating terrain and exposed sections."
+      },
+      "sourceUrl": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/canterbury/places/lake-benmore-and-lake-aviemore-area/things-to-do/benmore-peninsula-walk/",
+      "checkedAt": "2026-12-11",
+      "verification": "original-guide",
+      "legacyId": "a12"
+    },
+    {
+      "id": "a14",
+      "name": {
+        "zh": "胡克谷步道",
+        "en": "Hooker Valley Track"
+      },
+      "description": {
+        "zh": "吊橋、冰河谷、山峰與冰河湖構成經典庫克山（Aoraki/Mount Cook）風景；視野很值得留給好天氣。",
+        "en": "A valley walk among alpine rivers and glacial landforms. The full-route estimate applies only when the complete route is open. Check DOC bridge notices."
+      },
+      "region": {
+        "zh": "奧拉基／庫克山",
+        "en": "Aoraki / Mount Cook"
+      },
+      "tags": [
+        "lake",
+        "mountain"
+      ],
+      "walkMinutes": 270,
+      "walkBasis": {
+        "zh": "往返或環線規劃上限估值；不含從住宿地開車。",
+        "en": "Editorial return/loop planning allowance, excluding travel from your base."
+      },
+      "stayMinutes": 290,
+      "effort": "demanding",
+      "lat": -43.7196912,
+      "lng": 170.0928866,
+      "coordinateBasis": "legacy-map",
+      "coordinateSource": "https://www.openstreetmap.org/way/1018710655",
+      "precision": "point",
+      "access": {
+        "zh": "橋梁、停車收費與天候封閉均以 DOC 當日公告為準；不要把短版和全程所需時間混在一起。",
+        "en": "A valley walk among alpine rivers and glacial landforms. The full-route estimate applies only when the complete route is open. Check DOC bridge notices."
+      },
+      "sourceUrl": "https://www.doc.govt.nz/hooker-valley-track",
+      "checkedAt": "2026-12-11",
+      "verification": "original-guide",
+      "legacyId": "a14"
+    },
+    {
+      "id": "a15",
+      "name": {
+        "zh": "凱亞角觀景步道",
+        "en": "Kea Point Track"
+      },
+      "description": {
+        "zh": "可看 Mueller Glacier 冰磧與山壁，和 Hooker Valley 的吊橋湖景不同，適合旅客的中短程散步。",
+        "en": "A gravel track towards a viewpoint of the Mueller glacier landscape and Aoraki area. It has gentle climbs and an exposed final section."
+      },
+      "region": {
+        "zh": "奧拉基／庫克山",
+        "en": "Aoraki / Mount Cook"
+      },
+      "tags": [
+        "lake",
+        "mountain"
+      ],
+      "walkMinutes": 90,
+      "walkBasis": {
+        "zh": "往返或環線規劃上限估值；不含從住宿地開車。",
+        "en": "Editorial return/loop planning allowance, excluding travel from your base."
+      },
+      "stayMinutes": 110,
+      "effort": "moderate",
+      "lat": -43.7196912,
+      "lng": 170.0928866,
+      "coordinateBasis": "legacy-map",
+      "coordinateSource": "https://www.openstreetmap.org/way/1018710655",
+      "precision": "point",
+      "access": {
+        "zh": "有碎石與緩坡，無需攀登；風大或低雲時風景會受影響。",
+        "en": "A gravel track towards a viewpoint of the Mueller glacier landscape and Aoraki area. It has gentle climbs and an exposed final section."
+      },
+      "sourceUrl": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/canterbury/places/aoraki-mount-cook-national-park/things-to-do/tracks/kea-point-track/",
+      "checkedAt": "2026-12-11",
+      "verification": "original-guide",
+      "legacyId": "a15"
+    },
+    {
+      "id": "a16",
+      "name": {
+        "zh": "塔斯曼冰河湖觀景區",
+        "en": "Tasman Glacier View / Lake Walks"
+      },
+      "description": {
+        "zh": "可從高處看冰河湖與遠方冰河末端；湖中是否有浮冰並不固定。",
+        "en": "Viewpoints above Tasman Lake and the glacier valley offer different perspectives. The upper viewpoint includes many steps. Floating ice varies."
+      },
+      "region": {
+        "zh": "奧拉基／庫克山",
+        "en": "Aoraki / Mount Cook"
+      },
+      "tags": [
+        "lake",
+        "mountain",
+        "glacier"
+      ],
+      "walkMinutes": 90,
+      "walkBasis": {
+        "zh": "往返或環線規劃上限估值；不含從住宿地開車。",
+        "en": "Editorial return/loop planning allowance, excluding travel from your base."
+      },
+      "stayMinutes": 110,
+      "effort": "moderate",
+      "lat": -43.6977972,
+      "lng": 170.1629368,
+      "coordinateBasis": "legacy-map",
+      "coordinateSource": "https://www.openstreetmap.org/way/697993014",
+      "precision": "point",
+      "access": {
+        "zh": "約 300 級階梯的上方觀景路線不算平坦散步；停車規則依 DOC 與現場標示。",
+        "en": "Viewpoints above Tasman Lake and the glacier valley offer different perspectives. The upper viewpoint includes many steps. Floating ice varies."
+      },
+      "sourceUrl": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/canterbury/places/aoraki-mount-cook-national-park/things-to-do/tracks/tasman-glacier-view-track/",
+      "checkedAt": "2026-12-11",
+      "verification": "original-guide",
+      "legacyId": "a16"
+    },
+    {
+      "id": "a17",
+      "name": {
+        "zh": "格倫科森林短步道",
+        "en": "Glencoe Walk"
+      },
+      "description": {
+        "zh": "從林間走到小展望點，看村落與山景，適合在咖啡、午餐前後補一段自然活動。",
+        "en": "A short forest walk above Mount Cook village, with openings towards the valley. Follow the public entrance beside the hotel area."
+      },
+      "region": {
+        "zh": "奧拉基／庫克山",
+        "en": "Aoraki / Mount Cook"
+      },
+      "tags": [
+        "forest"
+      ],
+      "walkMinutes": 45,
+      "walkBasis": {
+        "zh": "往返或環線規劃上限估值；不含從住宿地開車。",
+        "en": "Editorial return/loop planning allowance, excluding travel from your base."
+      },
+      "stayMinutes": 65,
+      "effort": "easy",
+      "lat": -43.7339009,
+      "lng": 170.0915688,
+      "coordinateBasis": "legacy-map",
+      "coordinateSource": "https://www.openstreetmap.org/way/403386429",
+      "precision": "area",
+      "access": {
+        "zh": "沿正式入口，不穿越飯店作業區；雲厚時仍可享受林間環境。",
+        "en": "A short forest walk above Mount Cook village, with openings towards the valley. Follow the public entrance beside the hotel area."
+      },
+      "sourceUrl": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/canterbury/places/aoraki-mount-cook-national-park/things-to-do/tracks/glencoe-walk/",
+      "checkedAt": "2026-12-11",
+      "verification": "original-guide",
+      "legacyId": "a17"
+    },
+    {
+      "id": "a18",
+      "name": {
+        "zh": "總督森林環線",
+        "en": "Governors Bush Walk"
+      },
+      "description": {
+        "zh": "原生林、鳥聲與局部山景，比空曠冰河谷更有遮蔽，適合想看森林的一天。",
+        "en": "A sheltered-feeling bush loop with beech trees near Mount Cook village. Uneven surfaces and modest climbs still require suitable footwear."
+      },
+      "region": {
+        "zh": "奧拉基／庫克山",
+        "en": "Aoraki / Mount Cook"
+      },
+      "tags": [
+        "forest"
+      ],
+      "walkMinutes": 60,
+      "walkBasis": {
+        "zh": "往返或環線規劃上限估值；不含從住宿地開車。",
+        "en": "Editorial return/loop planning allowance, excluding travel from your base."
+      },
+      "stayMinutes": 80,
+      "effort": "easy",
+      "lat": -43.7390922,
+      "lng": 170.0967993,
+      "coordinateBasis": "legacy-map",
+      "coordinateSource": "https://www.openstreetmap.org/relation/6630107",
+      "precision": "area",
+      "access": {
+        "zh": "有緩升與不平路面；小雨可斟酌，強風豪雨或封閉時仍不進入。",
+        "en": "A sheltered-feeling bush loop with beech trees near Mount Cook village. Uneven surfaces and modest climbs still require suitable footwear."
+      },
+      "sourceUrl": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/canterbury/places/aoraki-mount-cook-national-park/things-to-do/tracks/governors-bush-walk/",
+      "checkedAt": "2026-12-11",
+      "verification": "original-guide",
+      "legacyId": "a18"
+    },
+    {
+      "id": "a20",
+      "name": {
+        "zh": "紅池步道",
+        "en": "Red Tarns Track"
+      },
+      "description": {
+        "zh": "高處小池、紅色水生植物與整個谷地的展望，適合想比 Kea Point 再多一點爬升的人。",
+        "en": "A sustained stair climb to small alpine tarns above Mount Cook village. Choose clear conditions and avoid ice or poor visibility."
+      },
+      "region": {
+        "zh": "奧拉基／庫克山",
+        "en": "Aoraki / Mount Cook"
+      },
+      "tags": [
+        "lake",
+        "mountain"
+      ],
+      "walkMinutes": 150,
+      "walkBasis": {
+        "zh": "往返或環線規劃上限估值；不含從住宿地開車。",
+        "en": "Editorial return/loop planning allowance, excluding travel from your base."
+      },
+      "stayMinutes": 170,
+      "effort": "demanding",
+      "lat": -43.7415507,
+      "lng": 170.0984696,
+      "coordinateBasis": "legacy-map",
+      "coordinateSource": "https://www.openstreetmap.org/way/458200971",
+      "precision": "area",
+      "access": {
+        "zh": "階梯陡且連續，不屬輕鬆湖畔散步；濕滑、結冰或能見度差時改走低處。",
+        "en": "A sustained stair climb to small alpine tarns above Mount Cook village. Choose clear conditions and avoid ice or poor visibility."
+      },
+      "sourceUrl": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/canterbury/places/aoraki-mount-cook-national-park/things-to-do/tracks/red-tarns-track/",
+      "checkedAt": "2026-12-11",
+      "verification": "original-guide",
+      "legacyId": "a20"
+    },
+    {
+      "id": "a22",
+      "name": {
+        "zh": "約翰山頂與景觀咖啡",
+        "en": "Mt John Summit & Astro Café"
+      },
+      "description": {
+        "zh": "從高處看 Tekapo、周邊小湖與盆地，是低步行量取得大景的選擇。",
+        "en": "A summit panorama over Tekapo and surrounding high-country lakes. This entry assumes driving on the managed access road, subject to opening hours and fees."
+      },
+      "region": {
+        "zh": "蒂卡波湖",
+        "en": "Lake Tekapo"
+      },
+      "tags": [
+        "lake",
+        "mountain"
+      ],
+      "walkMinutes": 10,
+      "walkBasis": {
+        "zh": "往返或環線規劃上限估值；不含從住宿地開車。",
+        "en": "Editorial return/loop planning allowance, excluding travel from your base."
+      },
+      "stayMinutes": 40,
+      "effort": "easy",
+      "lat": -43.9856321,
+      "lng": 170.4649774,
+      "coordinateBasis": "legacy-map",
+      "coordinateSource": "https://www.openstreetmap.org/way/541462712",
+      "precision": "point",
+      "access": {
+        "zh": "私人道路有開放時段與通行費，惡劣天氣可能關閉；觀景限開放區，勿進研究設施。",
+        "en": "A summit panorama over Tekapo and surrounding high-country lakes. This entry assumes driving on the managed access road, subject to opening hours and fees."
+      },
+      "sourceUrl": "https://www.darkskyproject.com/dine/astro-cafe/",
+      "checkedAt": "2026-12-11",
+      "verification": "original-guide",
+      "legacyId": "a22"
+    },
+    {
+      "id": "a23",
+      "name": {
+        "zh": "蒂卡波半島步道",
+        "en": "Lake Tekapo Peninsula Walkway"
+      },
+      "description": {
+        "zh": "開闊半島與較少建築的湖景，適合想遠離教堂人潮、看廣闊景色的人。",
+        "en": "An exposed peninsula walk with open lake and mountain views. Seasonal farm restrictions can affect access. Follow current signs."
+      },
+      "region": {
+        "zh": "蒂卡波湖",
+        "en": "Lake Tekapo"
+      },
+      "tags": [
+        "lake",
+        "mountain"
+      ],
+      "walkMinutes": 120,
+      "walkBasis": {
+        "zh": "往返或環線規劃上限估值；不含從住宿地開車。",
+        "en": "Editorial return/loop planning allowance, excluding travel from your base."
+      },
+      "stayMinutes": 140,
+      "effort": "moderate",
+      "lat": -43.9611041,
+      "lng": 170.4804334,
+      "coordinateBasis": "legacy-map",
+      "coordinateSource": "https://www.openstreetmap.org/way/1588474249",
+      "precision": "point",
+      "access": {
+        "zh": "非常曝露，防風防曬；有季節性牧羊封閉，四月通常不在例行羔羊季封閉期，仍需看當日公告。",
+        "en": "An exposed peninsula walk with open lake and mountain views. Seasonal farm restrictions can affect access. Follow current signs."
+      },
+      "sourceUrl": "https://www.laketekaponz.co.nz/walks-bike-rides",
+      "checkedAt": "2026-12-11",
+      "verification": "original-guide",
+      "legacyId": "a23"
+    },
+    {
+      "id": "a24",
+      "name": {
+        "zh": "科旺丘陵步道",
+        "en": "Cowans Hill Track"
+      },
+      "description": {
+        "zh": "森林、草地、小池與局部展望，和 Tekapo 西側湖岸的風景不同。",
+        "en": "A high-country walk around the low hills near Tekapo, combining open views with planted and native vegetation. Some sections share cycling routes."
+      },
+      "region": {
+        "zh": "蒂卡波湖",
+        "en": "Lake Tekapo"
+      },
+      "tags": [
+        "lake",
+        "mountain"
+      ],
+      "walkMinutes": 120,
+      "walkBasis": {
+        "zh": "往返或環線規劃上限估值；不含從住宿地開車。",
+        "en": "Editorial return/loop planning allowance, excluding travel from your base."
+      },
+      "stayMinutes": 140,
+      "effort": "moderate",
+      "lat": -44.0075034,
+      "lng": 170.4808773,
+      "coordinateBasis": "legacy-map",
+      "coordinateSource": "https://www.openstreetmap.org/way/102007584",
+      "precision": "area",
+      "access": {
+        "zh": "部分路段共用自行車道、跨欄與公路銜接；觀測圓頂是設施，勿自行進入。",
+        "en": "A high-country walk around the low hills near Tekapo, combining open views with planted and native vegetation. Some sections share cycling routes."
+      },
+      "sourceUrl": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/canterbury/places/lake-tekapo-area/things-to-do/cowans-hill-track/",
+      "checkedAt": "2026-12-11",
+      "verification": "original-guide",
+      "legacyId": "a24"
+    },
+    {
+      "id": "a25",
+      "name": {
+        "zh": "蒂卡波區域公園",
+        "en": "Lake Tekapo Regional Park"
+      },
+      "description": {
+        "zh": "東岸林地與湖畔路徑，可用較彈性的方式散步，風吹時也能挑有樹木遮蔽的區段。",
+        "en": "A lakeside recreation area with a choice of woodland and shore paths. Share trails considerately with cyclists and other visitors."
+      },
+      "region": {
+        "zh": "蒂卡波湖",
+        "en": "Lake Tekapo"
+      },
+      "tags": [
+        "forest"
+      ],
+      "walkMinutes": 60,
+      "walkBasis": {
+        "zh": "往返或環線規劃上限估值；不含從住宿地開車。",
+        "en": "Editorial return/loop planning allowance, excluding travel from your base."
+      },
+      "stayMinutes": 80,
+      "effort": "easy",
+      "lat": -44.0049276,
+      "lng": 170.5079189,
+      "coordinateBasis": "legacy-map",
+      "coordinateSource": "https://www.openstreetmap.org/relation/18922454",
+      "precision": "area",
+      "access": {
+        "zh": "公園也有自行車與其他活動，並非完全無人；依分流標示行走。",
+        "en": "A lakeside recreation area with a choice of woodland and shore paths. Share trails considerately with cyclists and other visitors."
+      },
+      "sourceUrl": "https://www.laketekaponz.co.nz/walks-bike-rides",
+      "checkedAt": "2026-12-11",
+      "verification": "original-guide",
+      "legacyId": "a25"
+    },
+    {
+      "id": "a26",
+      "name": {
+        "zh": "亞歷山德麗娜湖與麥格雷戈湖",
+        "en": "Lake Alexandrina & Lake McGregor"
+      },
+      "description": {
+        "zh": "小湖、草坡與山地背景，比 Tekapo 大湖更有寧靜感，適合兩人慢慢坐著看水。",
+        "en": "Two quieter high-country lakes near Tekapo. Treat them as a flexible shore visit and respect hut owners, private land and gravel-road restrictions."
+      },
+      "region": {
+        "zh": "蒂卡波湖",
+        "en": "Lake Tekapo"
+      },
+      "tags": [
+        "lake"
+      ],
+      "walkMinutes": 30,
+      "walkBasis": {
+        "zh": "往返或環線規劃上限估值；不含從住宿地開車。",
+        "en": "Editorial return/loop planning allowance, excluding travel from your base."
+      },
+      "stayMinutes": 50,
+      "effort": "easy",
+      "lat": -43.9698595,
+      "lng": 170.4459827,
+      "coordinateBasis": "legacy-map",
+      "coordinateSource": "https://www.openstreetmap.org/way/704226842",
+      "precision": "area",
+      "access": {
+        "zh": "末段有碎石路，先查租車條款；尊重湖畔小屋、住戶與私人土地，勿隨意停草地。",
+        "en": "Two quieter high-country lakes near Tekapo. Treat them as a flexible shore visit and respect hut owners, private land and gravel-road restrictions."
+      },
+      "sourceUrl": "https://www.laketekaponz.co.nz/walks-bike-rides",
+      "checkedAt": "2026-12-11",
+      "verification": "original-guide",
+      "legacyId": "a26"
+    },
+    {
+      "id": "a29",
+      "name": {
+        "zh": "法蘭克頓湖岸與碼頭",
+        "en": "Frankton Beach, Marina & Track"
+      },
+      "description": {
+        "zh": "湖面、碼頭與對岸山景都很近，是還車後仍可享受的核心自然環境。",
+        "en": "A lakeshore section near Frankton, with beaches and views towards the Remarkables. Walking and cycling traffic share some sections."
+      },
+      "region": {
+        "zh": "法蘭克頓與半島",
+        "en": "Frankton / Kelvin Heights"
+      },
+      "tags": [
+        "lake"
+      ],
+      "walkMinutes": 90,
+      "walkBasis": {
+        "zh": "往返或環線規劃上限估值；不含從住宿地開車。",
+        "en": "Editorial return/loop planning allowance, excluding travel from your base."
+      },
+      "stayMinutes": 110,
+      "effort": "moderate",
+      "lat": -45.0179649,
+      "lng": 168.7264269,
+      "coordinateBasis": "legacy-map",
+      "coordinateSource": "https://www.openstreetmap.org/way/591942727",
+      "precision": "entrance",
+      "access": {
+        "zh": "部分路段有自行車與工程改道；湖水高漲時縮短。住宿到湖岸的實際步行距離需另查。",
+        "en": "A lakeshore section near Frankton, with beaches and views towards the Remarkables. Walking and cycling traffic share some sections."
+      },
+      "sourceUrl": "https://www.queenstowntrails.org.nz/trails/frankton-track",
+      "checkedAt": "2026-12-11",
+      "verification": "original-guide",
+      "legacyId": "a29"
+    },
+    {
+      "id": "a30",
+      "name": {
+        "zh": "凱爾文半島雕塑與湖岸",
+        "en": "Kelvin Peninsula Sculpture Trail & Jardine Park"
+      },
+      "description": {
+        "zh": "湖岸、雕塑、松林與對岸皇后鎮（Queenstown）景色，近而有變化，非常適合不趕路的慢旅行半日。",
+        "en": "Lakeshore paths around Kelvin Peninsula combine bays and views back towards Queenstown. Choose a short section rather than assuming a complete loop."
+      },
+      "region": {
+        "zh": "法蘭克頓與半島",
+        "en": "Frankton / Kelvin Heights"
+      },
+      "tags": [
+        "lake"
+      ],
+      "walkMinutes": 90,
+      "walkBasis": {
+        "zh": "往返或環線規劃上限估值；不含從住宿地開車。",
+        "en": "Editorial return/loop planning allowance, excluding travel from your base."
+      },
+      "stayMinutes": 110,
+      "effort": "moderate",
+      "lat": -45.0461954,
+      "lng": 168.6926613,
+      "coordinateBasis": "legacy-map",
+      "coordinateSource": "https://www.openstreetmap.org/way/30490708",
+      "precision": "area",
+      "access": {
+        "zh": "停公共車位，不停高爾夫專用區。注意區分雕塑步道與更長的 Kelvin Heights Trail。",
+        "en": "Lakeshore paths around Kelvin Peninsula combine bays and views back towards Queenstown. Choose a short section rather than assuming a complete loop."
+      },
+      "sourceUrl": "https://www.queenstowntrails.org.nz/trails/kelvin-peninsula-sculpture-trail",
+      "checkedAt": "2026-12-11",
+      "verification": "original-guide",
+      "legacyId": "a30"
+    },
+    {
+      "id": "a32",
+      "name": {
+        "zh": "塔克海灘河岸步道",
+        "en": "Tucker Beach Trail"
+      },
+      "description": {
+        "zh": "Shotover 河岸、開闊河谷與山景，離 Frankton 近，適合把原本的空檔換成自然散步。",
+        "en": "A river-side trail in the Shotover area, useful for an open landscape outing away from the central waterfront. Respect shared-trail traffic."
+      },
+      "region": {
+        "zh": "法蘭克頓與半島",
+        "en": "Frankton / Kelvin Heights"
+      },
+      "tags": [
+        "river"
+      ],
+      "walkMinutes": 60,
+      "walkBasis": {
+        "zh": "往返或環線規劃上限估值；不含從住宿地開車。",
+        "en": "Editorial return/loop planning allowance, excluding travel from your base."
+      },
+      "stayMinutes": 80,
+      "effort": "easy",
+      "lat": -44.9880974,
+      "lng": 168.752875,
+      "coordinateBasis": "legacy-map",
+      "coordinateSource": "https://www.openstreetmap.org/way/983566908",
+      "precision": "trail",
+      "access": {
+        "zh": "與自行車共用；留意保育鳥類與季節圍設，不下河床、沙洲或接近水邊追拍。",
+        "en": "A river-side trail in the Shotover area, useful for an open landscape outing away from the central waterfront. Respect shared-trail traffic."
+      },
+      "sourceUrl": "https://www.queenstowntrail.org.nz/maps-and-trails/all-trails/tucker-beach-trail/",
+      "checkedAt": "2026-12-11",
+      "verification": "original-guide",
+      "legacyId": "a32"
+    },
+    {
+      "id": "a33",
+      "name": {
+        "zh": "海耶斯湖北岸",
+        "en": "Lake Hayes North Shore"
+      },
+      "description": {
+        "zh": "天氣平穩時可看倒影、湖水與周圍樹色；是很省車程的慢遊選擇。",
+        "en": "Lake Hayes offers reflections and wetland margins on suitable days. Start from public access and choose a manageable part of the lake circuit."
+      },
+      "region": {
+        "zh": "箭鎮與海耶斯湖",
+        "en": "Arrowtown / Lake Hayes"
+      },
+      "tags": [
+        "lake"
+      ],
+      "walkMinutes": 60,
+      "walkBasis": {
+        "zh": "往返或環線規劃上限估值；不含從住宿地開車。",
+        "en": "Editorial return/loop planning allowance, excluding travel from your base."
+      },
+      "stayMinutes": 80,
+      "effort": "easy",
+      "lat": -44.9810494,
+      "lng": 168.8067181,
+      "coordinateBasis": "legacy-map",
+      "coordinateSource": "https://www.openstreetmap.org/way/8109260",
+      "precision": "area",
+      "access": {
+        "zh": "查核時北端橋梁仍封閉，不承諾完成整圈約 8 公里；依現場封閉與繞道指示。",
+        "en": "Lake Hayes offers reflections and wetland margins on suitable days. Start from public access and choose a manageable part of the lake circuit."
+      },
+      "sourceUrl": "https://www.queenstowntrails.org.nz/prepare/trail-conditions",
+      "checkedAt": "2026-12-11",
+      "verification": "original-guide",
+      "legacyId": "a33"
+    },
+    {
+      "id": "a37",
+      "name": {
+        "zh": "陽光灣",
+        "en": "Sunshine Bay"
+      },
+      "description": {
+        "zh": "離市區不遠的湖灣，林緣與湖面交錯，可當作短程替代方案。",
+        "en": "A small bay near Queenstown with wooded shore sections. Use public access and avoid private jetties and busy roadside walking."
+      },
+      "region": {
+        "zh": "皇后鎮市中心",
+        "en": "Queenstown"
+      },
+      "tags": [
+        "lake"
+      ],
+      "walkMinutes": 60,
+      "walkBasis": {
+        "zh": "往返或環線規劃上限估值；不含從住宿地開車。",
+        "en": "Editorial return/loop planning allowance, excluding travel from your base."
+      },
+      "stayMinutes": 80,
+      "effort": "easy",
+      "lat": -45.048506,
+      "lng": 168.623261,
+      "coordinateBasis": "legacy-map",
+      "coordinateSource": "https://www.openstreetmap.org/node/10976528619",
+      "precision": "point",
+      "access": {
+        "zh": "車位有限；不沿車流快的公路路肩散步找入口，不把私人碼頭當公共設施。",
+        "en": "A small bay near Queenstown with wooded shore sections. Use public access and avoid private jetties and busy roadside walking."
+      },
+      "sourceUrl": "https://www.queenstownnz.co.nz/stories/post/the-best-of-queenstowns-beaches/",
+      "checkedAt": "2026-12-11",
+      "verification": "original-guide",
+      "legacyId": "a37"
+    },
+    {
+      "id": "a38",
+      "name": {
+        "zh": "威爾遜灣",
+        "en": "Wilson Bay"
+      },
+      "description": {
+        "zh": "小海灘、透明湖水與山壁，距離近且很適合短停野餐，不一定要開到 Glenorchy。",
+        "en": "A compact Lake Wakatipu bay beside the Glenorchy road. Shore views can be combined with a brief rest at the public parking area."
+      },
+      "region": {
+        "zh": "格林諾奇湖景公路",
+        "en": "Glenorchy Road / Glenorchy"
+      },
+      "tags": [
+        "lake"
+      ],
+      "walkMinutes": 30,
+      "walkBasis": {
+        "zh": "往返或環線規劃上限估值；不含從住宿地開車。",
+        "en": "Editorial return/loop planning allowance, excluding travel from your base."
+      },
+      "stayMinutes": 50,
+      "effort": "easy",
+      "lat": -45.064653,
+      "lng": 168.559801,
+      "coordinateBasis": "legacy-map",
+      "coordinateSource": "https://www.openstreetmap.org/node/10976528618",
+      "precision": "point",
+      "access": {
+        "zh": "公共停車區規模有限，山地車道入口附近注意共用動線；晴天週末可能較熱鬧。",
+        "en": "A compact Lake Wakatipu bay beside the Glenorchy road. Shore views can be combined with a brief rest at the public parking area."
+      },
+      "sourceUrl": "https://www.queenstownnz.co.nz/stories/post/the-best-of-queenstowns-beaches/",
+      "checkedAt": "2026-12-11",
+      "verification": "original-guide",
+      "legacyId": "a38"
+    },
+    {
+      "id": "a39",
+      "name": {
+        "zh": "鮑勃灣",
+        "en": "Bob’s Cove"
+      },
+      "description": {
+        "zh": "林間小徑通往湖灣與碼頭，水色與近距離湖景很吸引人。",
+        "en": "A forest and lakeshore walk with an optional climb to a viewpoint. The upper section can be slippery and has more effort than the shore."
+      },
+      "region": {
+        "zh": "格林諾奇湖景公路",
+        "en": "Glenorchy Road / Glenorchy"
+      },
+      "tags": [
+        "forest",
+        "lake"
+      ],
+      "walkMinutes": 90,
+      "walkBasis": {
+        "zh": "往返或環線規劃上限估值；不含從住宿地開車。",
+        "en": "Editorial return/loop planning allowance, excluding travel from your base."
+      },
+      "stayMinutes": 110,
+      "effort": "moderate",
+      "lat": -45.0704446,
+      "lng": 168.5078879,
+      "coordinateBasis": "legacy-map",
+      "coordinateSource": "https://www.openstreetmap.org/way/255369766",
+      "precision": "area",
+      "access": {
+        "zh": "車位有限且出入口在公路旁。湖畔短走與爬上觀景點難度不同，不要因為路線短就忽略濕滑。",
+        "en": "A forest and lakeshore walk with an optional climb to a viewpoint. The upper section can be slippery and has more effort than the shore."
+      },
+      "sourceUrl": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/otago/places/queenstown-area/things-to-do/bobs-cove-track-and-nature-walk/",
+      "checkedAt": "2026-12-11",
+      "verification": "original-guide",
+      "legacyId": "a39"
+    },
+    {
+      "id": "a40",
+      "name": {
+        "zh": "十二哩三角洲湖岸",
+        "en": "Twelve Mile Delta"
+      },
+      "description": {
+        "zh": "溪口、林地與寬闊湖岸，適合野餐、看山，通常比只拍熱門碼頭更有空間。",
+        "en": "A lake and river-delta setting near the Glenorchy road. Keep day-use parking separate from camping areas and avoid crossing flooded streams."
+      },
+      "region": {
+        "zh": "格林諾奇湖景公路",
+        "en": "Glenorchy Road / Glenorchy"
+      },
+      "tags": [
+        "lake"
+      ],
+      "walkMinutes": 75,
+      "walkBasis": {
+        "zh": "往返或環線規劃上限估值；不含從住宿地開車。",
+        "en": "Editorial return/loop planning allowance, excluding travel from your base."
+      },
+      "stayMinutes": 95,
+      "effort": "moderate",
+      "lat": -45.0671088,
+      "lng": 168.5448032,
+      "coordinateBasis": "legacy-map",
+      "coordinateSource": "https://www.openstreetmap.org/way/274971974",
+      "precision": "point",
+      "access": {
+        "zh": "營位與日間停車界線以現場為準；雨後水量大，不跨溪取捷徑。",
+        "en": "A lake and river-delta setting near the Glenorchy road. Keep day-use parking separate from camping areas and avoid crossing flooded streams."
+      },
+      "sourceUrl": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/otago/places/queenstown-area/things-to-do/twelve-mile-delta-campsite/",
+      "checkedAt": "2026-12-11",
+      "verification": "original-guide",
+      "legacyId": "a40"
+    },
+    {
+      "id": "a41",
+      "name": {
+        "zh": "莫克湖",
+        "en": "Moke Lake"
+      },
+      "description": {
+        "zh": "山丘環抱的小湖，天氣穩定時容易感受到安靜開闊的高地氛圍。",
+        "en": "A lake loop surrounded by hills. Reaching the site involves unsealed road. The full circuit requires more time than a lakeshore photo stop."
+      },
+      "region": {
+        "zh": "格林諾奇湖景公路",
+        "en": "Glenorchy Road / Glenorchy"
+      },
+      "tags": [
+        "lake"
+      ],
+      "walkMinutes": 180,
+      "walkBasis": {
+        "zh": "往返或環線規劃上限估值；不含從住宿地開車。",
+        "en": "Editorial return/loop planning allowance, excluding travel from your base."
+      },
+      "stayMinutes": 200,
+      "effort": "moderate",
+      "lat": -44.9988443,
+      "lng": 168.5738251,
+      "coordinateBasis": "legacy-map",
+      "coordinateSource": "https://www.openstreetmap.org/way/442156629",
+      "precision": "point",
+      "access": {
+        "zh": "進場有狹窄彎坡及約 8 公里碎石路，先查租車條款；不走私人「秘密觀景點」捷徑。",
+        "en": "A lake loop surrounded by hills. Reaching the site involves unsealed road. The full circuit requires more time than a lakeshore photo stop."
+      },
+      "sourceUrl": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/otago/places/queenstown-area/things-to-do/moke-lake-loop-track/",
+      "checkedAt": "2026-12-11",
+      "verification": "original-guide",
+      "legacyId": "a41"
+    },
+    {
+      "id": "a42",
+      "name": {
+        "zh": "迪斯皮尤特湖步道",
+        "en": "Lake Dispute Walkway"
+      },
+      "description": {
+        "zh": "山谷內的小湖與牧地感景觀，適合想離開主公路、願意多走一點的人。",
+        "en": "A valley walk towards a small lake through working rural land. Use public tracks, close gates and plan safe access from the highway."
+      },
+      "region": {
+        "zh": "格林諾奇湖景公路",
+        "en": "Glenorchy Road / Glenorchy"
+      },
+      "tags": [
+        "lake"
+      ],
+      "walkMinutes": 120,
+      "walkBasis": {
+        "zh": "往返或環線規劃上限估值；不含從住宿地開車。",
+        "en": "Editorial return/loop planning allowance, excluding travel from your base."
+      },
+      "stayMinutes": 140,
+      "effort": "moderate",
+      "lat": -45.0555388,
+      "lng": 168.5481769,
+      "coordinateBasis": "legacy-map",
+      "coordinateSource": "https://www.openstreetmap.org/way/300994940",
+      "precision": "area",
+      "access": {
+        "zh": "停車區與入口分在公路兩側，安全過路；尊重沿線牧地，關好閘門。",
+        "en": "A valley walk towards a small lake through working rural land. Use public tracks, close gates and plan safe access from the highway."
+      },
+      "sourceUrl": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/otago/places/queenstown-area/things-to-do/lake-dispute-walkway/",
+      "checkedAt": "2026-12-11",
+      "verification": "original-guide",
+      "legacyId": "a42"
+    },
+    {
+      "id": "a43",
+      "name": {
+        "zh": "班奈特崖觀景台",
+        "en": "Bennetts Bluff Lookout"
+      },
+      "description": {
+        "zh": "從高處看 Whakatipu 湖轉折與山稜，是 Glenorchy 公路最值得留下的一個觀景停靠。",
+        "en": "A designated viewpoint over Lake Wakatipu on the Glenorchy road. Use the current car park and avoid old roadside stopping places."
+      },
+      "region": {
+        "zh": "格林諾奇湖景公路",
+        "en": "Glenorchy Road / Glenorchy"
+      },
+      "tags": [
+        "lake"
+      ],
+      "walkMinutes": 10,
+      "walkBasis": {
+        "zh": "往返或環線規劃上限估值；不含從住宿地開車。",
+        "en": "Editorial return/loop planning allowance, excluding travel from your base."
+      },
+      "stayMinutes": 40,
+      "effort": "easy",
+      "lat": -45.0279196,
+      "lng": 168.4409274,
+      "coordinateBasis": "legacy-map",
+      "coordinateSource": "https://www.openstreetmap.org/node/10156180723",
+      "precision": "point",
+      "access": {
+        "zh": "使用現行正式停車場；不在舊觀景路肩或彎道臨停，強風時縮短戶外停留。",
+        "en": "A designated viewpoint over Lake Wakatipu on the Glenorchy road. Use the current car park and avoid old roadside stopping places."
+      },
+      "sourceUrl": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/otago/places/glenorchy-area/things-to-do/bennetts-bluff-view-point-walk/",
+      "checkedAt": "2026-12-11",
+      "verification": "original-guide",
+      "legacyId": "a43"
+    },
+    {
+      "id": "a44",
+      "name": {
+        "zh": "格林諾奇碼頭與潟湖",
+        "en": "Glenorchy Wharf & Lagoon Walkway"
+      },
+      "description": {
+        "zh": "碼頭、紅色小屋、濕地倒影與雪山背景，一次看見湖岸和谷地，是很適合慢遊的半日核心。",
+        "en": "Wetland boardwalks and lakeshore views at the head of Lake Wakatipu. Choose the open lagoon sections and check flood-related closures."
+      },
+      "region": {
+        "zh": "格林諾奇湖景公路",
+        "en": "Glenorchy Road / Glenorchy"
+      },
+      "tags": [
+        "wetland",
+        "lake"
+      ],
+      "walkMinutes": 120,
+      "walkBasis": {
+        "zh": "往返或環線規劃上限估值；不含從住宿地開車。",
+        "en": "Editorial return/loop planning allowance, excluding travel from your base."
+      },
+      "stayMinutes": 140,
+      "effort": "moderate",
+      "lat": -44.8515567,
+      "lng": 168.3814254,
+      "coordinateBasis": "legacy-map",
+      "coordinateSource": "https://www.openstreetmap.org/way/1289096084",
+      "precision": "area",
+      "access": {
+        "zh": "碼頭通常較熱鬧，潟湖較容易分散人潮；大雨後棧道可能積水或封閉。",
+        "en": "Wetland boardwalks and lakeshore views at the head of Lake Wakatipu. Choose the open lagoon sections and check flood-related closures."
+      },
+      "sourceUrl": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/otago/places/glenorchy-area/things-to-do/glenorchy-walkway/",
+      "checkedAt": "2026-12-11",
+      "verification": "original-guide",
+      "legacyId": "a44"
+    },
+    {
+      "id": "a45",
+      "name": {
+        "zh": "路特本森林自然環線",
+        "en": "Routeburn Nature Walk"
+      },
+      "description": {
+        "zh": "紅山毛櫸森林、溪流與谷底環境，短環線即可體驗 Routeburn 的森林，無需走多日大健行。",
+        "en": "A forest loop near the start of the Routeburn, offering a shorter alternative to a mountain day. Access roads still need time and care."
+      },
+      "region": {
+        "zh": "格林諾奇湖景公路",
+        "en": "Glenorchy Road / Glenorchy"
+      },
+      "tags": [
+        "forest"
+      ],
+      "walkMinutes": 75,
+      "walkBasis": {
+        "zh": "往返或環線規劃上限估值；不含從住宿地開車。",
+        "en": "Editorial return/loop planning allowance, excluding travel from your base."
+      },
+      "stayMinutes": 95,
+      "effort": "moderate",
+      "lat": -44.7188348,
+      "lng": 168.2786793,
+      "coordinateBasis": "legacy-map",
+      "coordinateSource": "https://www.openstreetmap.org/way/244432430",
+      "precision": "point",
+      "access": {
+        "zh": "Glenorchy 後還有約 35 分鐘路程，末段窄且碎石；租車允許才去，不再排 Moke Lake 等另一段支路。",
+        "en": "A forest loop near the start of the Routeburn, offering a shorter alternative to a mountain day. Access roads still need time and care."
+      },
+      "sourceUrl": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/otago/places/mount-aspiring-national-park/things-to-do/tracks/routeburn-nature-walk/",
+      "checkedAt": "2026-12-11",
+      "verification": "original-guide",
+      "legacyId": "a45"
+    },
+    {
+      "id": "a46",
+      "name": {
+        "zh": "箭鎮老街、華人聚落與河岸",
+        "en": "Arrowtown & Arrow River"
+      },
+      "description": {
+        "zh": "歷史小鎮、礦業故事與河畔樹色，適合文化散步和自然景觀一起看。四月樹色依當年天氣而異。",
+        "en": "The Arrow River provides a riverside nature outing beside Arrowtown. The nature entry focuses on open river paths rather than town attractions."
+      },
+      "region": {
+        "zh": "箭鎮與海耶斯湖",
+        "en": "Arrowtown / Lake Hayes"
+      },
+      "tags": [
+        "river"
+      ],
+      "walkMinutes": 60,
+      "walkBasis": {
+        "zh": "往返或環線規劃上限估值；不含從住宿地開車。",
+        "en": "Editorial return/loop planning allowance, excluding travel from your base."
+      },
+      "stayMinutes": 80,
+      "effort": "easy",
+      "lat": -44.9381863,
+      "lng": 168.8256885,
+      "coordinateBasis": "legacy-map",
+      "coordinateSource": "https://www.openstreetmap.org/relation/18526680",
+      "precision": "area",
+      "access": {
+        "zh": "秋季尖峰車位較緊；河岸橋梁可能有工程或封閉，沿現場開放路線往返。",
+        "en": "The Arrow River provides a riverside nature outing beside Arrowtown. The nature entry focuses on open river paths rather than town attractions."
+      },
+      "sourceUrl": "https://www.arrowtown.com/",
+      "checkedAt": "2026-12-11",
+      "verification": "original-guide",
+      "legacyId": "a46"
+    },
+    {
+      "id": "a47",
+      "name": {
+        "zh": "吉布斯頓河谷步道",
+        "en": "Gibbston River Trail"
+      },
+      "description": {
+        "zh": "Kawarau 峽谷、葡萄園與河水，適合想看不同於湖泊的自然環境。",
+        "en": "A shared trail above the Kawarau River in Gibbston. Some sections are near steep edges. Use public access, outside private vineyards."
+      },
+      "region": {
+        "zh": "克倫威爾與河谷",
+        "en": "Cromwell / Gibbston"
+      },
+      "tags": [
+        "river"
+      ],
+      "walkMinutes": 90,
+      "walkBasis": {
+        "zh": "往返或環線規劃上限估值；不含從住宿地開車。",
+        "en": "Editorial return/loop planning allowance, excluding travel from your base."
+      },
+      "stayMinutes": 110,
+      "effort": "moderate",
+      "lat": -45.0091,
+      "lng": 168.9003502,
+      "coordinateBasis": "legacy-map",
+      "coordinateSource": "https://www.openstreetmap.org/node/3475246410",
+      "precision": "area",
+      "access": {
+        "zh": "步道與自行車共用，部分靠近崖邊；進酒莊必須使用公開入口，勿穿越葡萄園。",
+        "en": "A shared trail above the Kawarau River in Gibbston. Some sections are near steep edges. Use public access, outside private vineyards."
+      },
+      "sourceUrl": "https://www.queenstowntrails.org.nz/trails/gibbston-river-trail",
+      "checkedAt": "2026-12-11",
+      "verification": "original-guide",
+      "legacyId": "a47"
+    },
+    {
+      "id": "a51",
+      "name": {
+        "zh": "瓦納卡湖畔、水中樹與瀑布溪方向",
+        "en": "Wānaka Lakeshore, That Wānaka Tree & Waterfall Creek"
+      },
+      "description": {
+        "zh": "湖灣、山景與水中樹是經典畫面；離開拍照點沿湖走，感受會更放鬆。",
+        "en": "A flexible shoreline outing beside Lake Wanaka with mountain views. Keep off the famous tree and its roots and use designated parking."
+      },
+      "region": {
+        "zh": "瓦納卡與周邊湖泊",
+        "en": "Wānaka / Cardrona"
+      },
+      "tags": [
+        "lake"
+      ],
+      "walkMinutes": 120,
+      "walkBasis": {
+        "zh": "往返或環線規劃上限估值；不含從住宿地開車。",
+        "en": "Editorial return/loop planning allowance, excluding travel from your base."
+      },
+      "stayMinutes": 140,
+      "effort": "moderate",
+      "lat": -44.6983546,
+      "lng": 169.1175644,
+      "coordinateBasis": "legacy-map",
+      "coordinateSource": "https://www.openstreetmap.org/node/4396809376",
+      "precision": "point",
+      "access": {
+        "zh": "Crown Range 彎坡多，遇惡劣天氣可改走 Cromwell，車程更長；停車後步行，不走上樹根。",
+        "en": "A flexible shoreline outing beside Lake Wanaka with mountain views. Keep off the famous tree and its roots and use designated parking."
+      },
+      "sourceUrl": "https://www.wanaka.co.nz/wanaka-stories/the-5-best-short-walks-in-wanaka/",
+      "checkedAt": "2026-12-11",
+      "verification": "original-guide",
+      "legacyId": "a51"
+    },
+    {
+      "id": "a52",
+      "name": {
+        "zh": "伊利角與布雷姆納灣",
+        "en": "Eely Point & Bremner Bay"
+      },
+      "description": {
+        "zh": "小海灣、林蔭與湖岸步道，比水中樹周圍更適合找地方坐下野餐。",
+        "en": "Two adjoining lakeshore areas near Wanaka, with short paths, picnic spaces and water views. Expect recreation activity at popular times."
+      },
+      "region": {
+        "zh": "瓦納卡與周邊湖泊",
+        "en": "Wānaka / Cardrona"
+      },
+      "tags": [
+        "lake"
+      ],
+      "walkMinutes": 60,
+      "walkBasis": {
+        "zh": "往返或環線規劃上限估值；不含從住宿地開車。",
+        "en": "Editorial return/loop planning allowance, excluding travel from your base."
+      },
+      "stayMinutes": 80,
+      "effort": "easy",
+      "lat": -44.6803592,
+      "lng": 169.1194562,
+      "coordinateBasis": "legacy-map",
+      "coordinateSource": "https://www.openstreetmap.org/node/5651979366",
+      "precision": "area",
+      "access": {
+        "zh": "水上活動與假日野餐也會帶來人潮；只用公共停車和開放湖岸。",
+        "en": "Two adjoining lakeshore areas near Wanaka, with short paths, picnic spaces and water views. Expect recreation activity at popular times."
+      },
+      "sourceUrl": "https://www.wanaka.co.nz/explore/eely-point-track/",
+      "checkedAt": "2026-12-11",
+      "verification": "original-guide",
+      "legacyId": "a52"
+    },
+    {
+      "id": "a53",
+      "name": {
+        "zh": "格倫杜灣",
+        "en": "Glendhu Bay"
+      },
+      "description": {
+        "zh": "寬闊湖灣與山稜讓景觀更有延伸感，很適合野餐、拍全景，少走路也能享受。",
+        "en": "A broad bay west of Wanaka with lake and mountain scenery. Respect campground boundaries and choose public lakeshore access."
+      },
+      "region": {
+        "zh": "瓦納卡與周邊湖泊",
+        "en": "Wānaka / Cardrona"
+      },
+      "tags": [
+        "lake"
+      ],
+      "walkMinutes": 60,
+      "walkBasis": {
+        "zh": "往返或環線規劃上限估值；不含從住宿地開車。",
+        "en": "Editorial return/loop planning allowance, excluding travel from your base."
+      },
+      "stayMinutes": 80,
+      "effort": "easy",
+      "lat": -44.6707432,
+      "lng": 169.0099657,
+      "coordinateBasis": "legacy-map",
+      "coordinateSource": "https://www.openstreetmap.org/relation/10865944",
+      "precision": "area",
+      "access": {
+        "zh": "營地或私人場地可能另有使用規範；從鎮上沿湖一路步行過來距離很長，不是短程散步。",
+        "en": "A broad bay west of Wanaka with lake and mountain scenery. Respect campground boundaries and choose public lakeshore access."
+      },
+      "sourceUrl": "https://www.wanaka.co.nz/wanaka-stories/the-5-best-short-walks-in-wanaka/",
+      "checkedAt": "2026-12-11",
+      "verification": "original-guide",
+      "legacyId": "a53"
+    },
+    {
+      "id": "a54",
+      "name": {
+        "zh": "哈威亞湖城鎮湖岸",
+        "en": "Lake Hāwea Township Foreshore"
+      },
+      "description": {
+        "zh": "大湖、山稜與較少城鎮建築的視線，適合喜歡空曠湖景的兩人。",
+        "en": "An exposed lakefront near Hawea township, suitable for a chosen short section. Strong winds can make the shore feel much colder."
+      },
+      "region": {
+        "zh": "瓦納卡與周邊湖泊",
+        "en": "Wānaka / Cardrona"
+      },
+      "tags": [
+        "lake"
+      ],
+      "walkMinutes": 60,
+      "walkBasis": {
+        "zh": "往返或環線規劃上限估值；不含從住宿地開車。",
+        "en": "Editorial return/loop planning allowance, excluding travel from your base."
+      },
+      "stayMinutes": 80,
+      "effort": "easy",
+      "lat": -44.6105646,
+      "lng": 169.2602191,
+      "coordinateBasis": "legacy-map",
+      "coordinateSource": "https://www.openstreetmap.org/way/217327376",
+      "precision": "approach",
+      "access": {
+        "zh": "湖邊風可能很強；不要把營地內部當公共捷徑，依湖岸公共入口行動。",
+        "en": "An exposed lakefront near Hawea township, suitable for a chosen short section. Strong winds can make the shore feel much colder."
+      },
+      "sourceUrl": "https://www.wanaka.co.nz/about-wanaka/explore-the-region/lake-hawea/",
+      "checkedAt": "2026-12-11",
+      "verification": "original-guide",
+      "legacyId": "a54"
+    },
+    {
+      "id": "a55",
+      "name": {
+        "zh": "鑽石湖環線",
+        "en": "Diamond Lake Loop Track"
+      },
+      "description": {
+        "zh": "小湖、森林與冰河塑造的地形，適合想在 Wānaka 周邊加一段短健行的人。",
+        "en": "A compact lake loop near Wanaka. Higher viewpoints extend the outing and require extra effort. Surfaces may be slippery or icy."
+      },
+      "region": {
+        "zh": "瓦納卡與周邊湖泊",
+        "en": "Wānaka / Cardrona"
+      },
+      "tags": [
+        "lake",
+        "mountain"
+      ],
+      "walkMinutes": 60,
+      "walkBasis": {
+        "zh": "往返或環線規劃上限估值；不含從住宿地開車。",
+        "en": "Editorial return/loop planning allowance, excluding travel from your base."
+      },
+      "stayMinutes": 80,
+      "effort": "moderate",
+      "lat": -44.6465413,
+      "lng": 168.964965,
+      "coordinateBasis": "legacy-map",
+      "coordinateSource": "https://www.openstreetmap.org/node/2830853527",
+      "precision": "area",
+      "access": {
+        "zh": "通往停車場的主路已鋪面；步道遇濕滑、霜冰要保守。遠距離往返，建議只加一個 Wānaka 湖岸點。",
+        "en": "A compact lake loop near Wanaka. Higher viewpoints extend the outing and require extra effort. Surfaces may be slippery or icy."
+      },
+      "sourceUrl": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/otago/places/diamond-lake-and-hospital-flat/things-to-do/diamond-lake-loop-track/",
+      "checkedAt": "2026-12-11",
+      "verification": "original-guide",
+      "legacyId": "a55"
+    },
+    {
+      "id": "a56",
+      "name": {
+        "zh": "艾恩山環線",
+        "en": "Mount Iron Track"
+      },
+      "description": {
+        "zh": "低山頂能看 Wānaka、盆地與遠方山脈，所需時間比 Roys Peak 少，仍能得到較高處展望。",
+        "en": "A hill loop near Wanaka with open views and a clear climb. It is more demanding than an easy lakefront walk."
+      },
+      "region": {
+        "zh": "瓦納卡與周邊湖泊",
+        "en": "Wānaka / Cardrona"
+      },
+      "tags": [
+        "lake",
+        "mountain"
+      ],
+      "walkMinutes": 120,
+      "walkBasis": {
+        "zh": "往返或環線規劃上限估值；不含從住宿地開車。",
+        "en": "Editorial return/loop planning allowance, excluding travel from your base."
+      },
+      "stayMinutes": 140,
+      "effort": "demanding",
+      "lat": -44.6936216,
+      "lng": 169.1554203,
+      "coordinateBasis": "legacy-map",
+      "coordinateSource": "https://www.openstreetmap.org/way/1124829079",
+      "precision": "point",
+      "access": {
+        "zh": "不是平坦散步，部分路面碎石且曝曬；依正式公共入口與現場停車公告。",
+        "en": "A hill loop near Wanaka with open views and a clear climb. It is more demanding than an easy lakefront walk."
+      },
+      "sourceUrl": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/otago/places/wanaka-area/things-to-do/mount-iron-track/",
+      "checkedAt": "2026-12-11",
+      "verification": "original-guide",
+      "legacyId": "a56"
+    },
+    {
+      "id": "a57",
+      "name": {
+        "zh": "魔鬼階梯公路觀景台",
+        "en": "Devil’s Staircase Lookout"
+      },
+      "description": {
+        "zh": "沿山腰公路俯看深色湖水與陡峭山壁，是和 Glenorchy 公路不同方向的經典湖景。",
+        "en": "A designated roadside view over Lake Wakatipu. Stop only when a safe marked space is available and never on bends or shoulders."
+      },
+      "region": {
+        "zh": "傑克角與金斯頓方向",
+        "en": "Jack’s Point / Kingston"
+      },
+      "tags": [
+        "lake"
+      ],
+      "walkMinutes": 5,
+      "walkBasis": {
+        "zh": "往返或環線規劃上限估值；不含從住宿地開車。",
+        "en": "Editorial return/loop planning allowance, excluding travel from your base."
+      },
+      "stayMinutes": 40,
+      "effort": "easy",
+      "lat": -45.2457136,
+      "lng": 168.742857,
+      "coordinateBasis": "legacy-map",
+      "coordinateSource": "https://www.openstreetmap.org/node/269872458",
+      "precision": "point",
+      "access": {
+        "zh": "只有在正式觀景停靠區且有空位時停車；不在彎道、路肩或視線差處拍照。",
+        "en": "A designated roadside view over Lake Wakatipu. Stop only when a safe marked space is available and never on bends or shoulders."
+      },
+      "sourceUrl": "https://www.queenstownnz.co.nz/stories/post/top-ten-most-photogenic-spots-in-queenstown/",
+      "checkedAt": "2026-12-11",
+      "verification": "original-guide",
+      "legacyId": "a57"
+    },
+    {
+      "id": "a58",
+      "name": {
+        "zh": "金斯頓湖岸小鎮",
+        "en": "Kingston Lakefront"
+      },
+      "description": {
+        "zh": "Whakatipu 湖最南端的小鎮與山景，步調安靜，適合不想去大觀光點的一個半日。",
+        "en": "A lakefront visit at the southern end of Lake Wakatipu. Enjoy the public shore without depending on train operating days."
+      },
+      "region": {
+        "zh": "傑克角與金斯頓方向",
+        "en": "Jack’s Point / Kingston"
+      },
+      "tags": [
+        "lake"
+      ],
+      "walkMinutes": 60,
+      "walkBasis": {
+        "zh": "往返或環線規劃上限估值；不含從住宿地開車。",
+        "en": "Editorial return/loop planning allowance, excluding travel from your base."
+      },
+      "stayMinutes": 80,
+      "effort": "easy",
+      "lat": -45.3302568,
+      "lng": 168.7124894,
+      "coordinateBasis": "legacy-map",
+      "coordinateSource": "https://www.openstreetmap.org/node/12532818974",
+      "precision": "point",
+      "access": {
+        "zh": "蒸汽火車是另行售票且看班次的活動，不將搭車視為每天都有；不用搭火車也可看湖。",
+        "en": "A lakefront visit at the southern end of Lake Wakatipu. Enjoy the public shore without depending on train operating days."
+      },
+      "sourceUrl": "https://www.queenstownnz.co.nz/plan/surrounding-region/kingston/",
+      "checkedAt": "2026-12-11",
+      "verification": "original-guide",
+      "legacyId": "a58"
+    },
+    {
+      "id": "a59",
+      "name": {
+        "zh": "西利池步道",
+        "en": "Sealy Tarns Track"
+      },
+      "description": {
+        "zh": "高處池塘與 Hooker 谷展望非常經典，但景色是靠大量爬升換來的。",
+        "en": "A long stair climb to alpine tarns with mountain views. It is a strenuous outing, with weather and ice affecting access."
+      },
+      "region": {
+        "zh": "奧拉基／庫克山",
+        "en": "Aoraki / Mount Cook"
+      },
+      "tags": [
+        "lake",
+        "mountain"
+      ],
+      "walkMinutes": 300,
+      "walkBasis": {
+        "zh": "往返或環線規劃上限估值；不含從住宿地開車。",
+        "en": "Editorial return/loop planning allowance, excluding travel from your base."
+      },
+      "stayMinutes": 320,
+      "effort": "demanding",
+      "lat": -43.7196912,
+      "lng": 170.0928866,
+      "coordinateBasis": "legacy-map",
+      "coordinateSource": "https://www.openstreetmap.org/way/1018710655",
+      "precision": "point",
+      "access": {
+        "zh": "對旅客的輕鬆慢旅行屬加碼選項；遇結冰、積雪、強風或疲勞就改低處步道。",
+        "en": "A long stair climb to alpine tarns with mountain views. It is a strenuous outing, with weather and ice affecting access."
+      },
+      "sourceUrl": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/canterbury/places/aoraki-mount-cook-national-park/things-to-do/tracks/sealy-tarns-track/",
+      "checkedAt": "2026-12-11",
+      "verification": "original-guide",
+      "legacyId": "a59"
+    },
+    {
+      "id": "a60",
+      "name": {
+        "zh": "皇后鎮山時間步道",
+        "en": "Queenstown Hill Time Walk"
+      },
+      "description": {
+        "zh": "森林上坡後看市區、湖灣與「夢之籃」雕塑，適合想在皇后鎮（Queenstown）做一次中等健行的人。",
+        "en": "A climbing track above Queenstown through forest to open hillside views. Limited trailhead parking and sustained ascent deserve planning."
+      },
+      "region": {
+        "zh": "皇后鎮市中心",
+        "en": "Queenstown"
+      },
+      "tags": [
+        "lake",
+        "mountain"
+      ],
+      "walkMinutes": 180,
+      "walkBasis": {
+        "zh": "往返或環線規劃上限估值；不含從住宿地開車。",
+        "en": "Editorial return/loop planning allowance, excluding travel from your base."
+      },
+      "stayMinutes": 200,
+      "effort": "demanding",
+      "lat": -45.0242282,
+      "lng": 168.6751792,
+      "coordinateBasis": "legacy-map",
+      "coordinateSource": "https://www.openstreetmap.org/way/355234009",
+      "precision": "area",
+      "access": {
+        "zh": "約 500 公尺高的山丘仍有明顯爬升，並非花園等級散步；入口車位有限。",
+        "en": "A climbing track above Queenstown through forest to open hillside views. Limited trailhead parking and sustained ascent deserve planning."
+      },
+      "sourceUrl": "https://www.queenstownnz.co.nz/listing/queenstown-hill-time-walk/2039/",
+      "checkedAt": "2026-12-11",
+      "verification": "original-guide",
+      "legacyId": "a60"
+    },
+    {
+      "id": "a61",
+      "name": {
+        "zh": "班洛蒙德山頂步道",
+        "en": "Ben Lomond Track"
+      },
+      "description": {
+        "zh": "高處可見廣闊湖區與山系，是著名登山路線，但遠超過一般湖邊散步的負荷。",
+        "en": "A full mountain outing above Queenstown. The summit route is demanding and can have snow and strong winds. A gondola does not remove alpine hazards."
+      },
+      "region": {
+        "zh": "皇后鎮市中心",
+        "en": "Queenstown"
+      },
+      "tags": [
+        "lake",
+        "mountain"
+      ],
+      "walkMinutes": 480,
+      "walkBasis": {
+        "zh": "往返或環線規劃上限估值；不含從住宿地開車。",
+        "en": "Editorial return/loop planning allowance, excluding travel from your base."
+      },
+      "stayMinutes": 500,
+      "effort": "demanding",
+      "lat": -45.0283189,
+      "lng": 168.6561289,
+      "coordinateBasis": "legacy-map",
+      "coordinateSource": "https://www.openstreetmap.org/way/30471675",
+      "precision": "point",
+      "access": {
+        "zh": "搭纜車不代表山頂步道變容易；高處天氣、積雪與日照時間都要評估，不與其他景點併排。",
+        "en": "A full mountain outing above Queenstown. The summit route is demanding and can have snow and strong winds. A gondola does not remove alpine hazards."
+      },
+      "sourceUrl": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/otago/places/queenstown-area/things-to-do/ben-lomond-track/",
+      "checkedAt": "2026-12-11",
+      "verification": "original-guide",
+      "legacyId": "a61"
+    },
+    {
+      "id": "a62",
+      "name": {
+        "zh": "羅伊峰步道",
+        "en": "Roys Peak Track"
+      },
+      "description": {
+        "zh": "山稜、Wānaka 湖與群峰的著名全景，但熱門拍照點可能排隊，不屬清幽路線。",
+        "en": "A sustained, exposed climb above Lake Wanaka. Treat it as a dedicated hiking day with seasonal access restrictions and changing weather."
+      },
+      "region": {
+        "zh": "瓦納卡與周邊湖泊",
+        "en": "Wānaka / Cardrona"
+      },
+      "tags": [
+        "lake",
+        "mountain"
+      ],
+      "walkMinutes": 420,
+      "walkBasis": {
+        "zh": "往返或環線規劃上限估值；不含從住宿地開車。",
+        "en": "Editorial return/loop planning allowance, excluding travel from your base."
+      },
+      "stayMinutes": 440,
+      "effort": "demanding",
+      "lat": -44.6727913,
+      "lng": 169.0716525,
+      "coordinateBasis": "legacy-map",
+      "coordinateSource": "https://www.openstreetmap.org/way/201008084",
+      "precision": "area",
+      "access": {
+        "zh": "曝曬且爬升大；若選此行程就整天專心健行，不再加 Wānaka 多湖巡禮。",
+        "en": "A sustained, exposed climb above Lake Wanaka. Treat it as a dedicated hiking day with seasonal access restrictions and changing weather."
+      },
+      "sourceUrl": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/otago/places/wanaka-area/things-to-do/roys-peak-track/",
+      "checkedAt": "2026-12-11",
+      "verification": "original-guide",
+      "legacyId": "a62"
+    },
+    {
+      "id": "n001",
+      "name": {
+        "zh": "雷溪瀑布",
+        "en": "Thunder Creek Falls"
+      },
+      "description": {
+        "zh": "穿過林間短徑即可到瀑布觀景平台，適合 Haast 公路途中短停。",
+        "en": "A short forest path leads to a platform facing Thunder Creek Falls, a compact stop along the Haast Highway."
+      },
+      "region": {
+        "zh": "哈斯特公路",
+        "en": "Haast"
+      },
+      "tags": [
+        "waterfall",
+        "forest"
+      ],
+      "walkMinutes": 5,
+      "walkBasis": {
+        "zh": "來源標示 5 min return；本表以所選往返路線預留時間。",
+        "en": "Source states 5 min return. Allowance refers to the selected return route."
+      },
+      "stayMinutes": 30,
+      "effort": "easy",
+      "lat": -44.037320471233485,
+      "lng": 169.36615147712746,
+      "coordinateBasis": "official-map-extent",
+      "coordinateSource": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/otago/places/mount-aspiring-national-park/things-to-do/tracks/thunder-creek-falls/",
+      "precision": "area",
+      "access": {
+        "zh": "穿過林間短徑即可到瀑布觀景平台，適合 Haast 公路途中短停。 請使用合法公共入口，並重查官方公告。",
+        "en": "A short forest path leads to a platform facing Thunder Creek Falls, a compact stop along the Haast Highway. Use lawful public access and check official notices."
+      },
+      "sourceUrl": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/otago/places/mount-aspiring-national-park/things-to-do/tracks/thunder-creek-falls/",
+      "checkedAt": "2026-12-29",
+      "verification": "official-source",
+      "legacyId": null
+    },
+    {
+      "id": "n002",
+      "name": {
+        "zh": "扇尾瀑布",
+        "en": "Fantail Falls"
+      },
+      "description": {
+        "zh": "短徑通向河畔，隔著 Haast 河欣賞扇形瀑布，不涉水靠近瀑布。",
+        "en": "A short bush walk reaches a view across the Haast River towards a fan-shaped waterfall. Stay on the viewing side."
+      },
+      "region": {
+        "zh": "哈斯特公路",
+        "en": "Haast"
+      },
+      "tags": [
+        "waterfall",
+        "river"
+      ],
+      "walkMinutes": 5,
+      "walkBasis": {
+        "zh": "來源標示 5 min return；本表以所選往返路線預留時間。",
+        "en": "Source states 5 min return. Allowance refers to the selected return route."
+      },
+      "stayMinutes": 30,
+      "effort": "easy",
+      "lat": -44.077312031642286,
+      "lng": 169.3860256332852,
+      "coordinateBasis": "official-map-extent",
+      "coordinateSource": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/otago/places/mount-aspiring-national-park/things-to-do/tracks/fantail-falls-walk/",
+      "precision": "area",
+      "access": {
+        "zh": "短徑通向河畔，隔著 Haast 河欣賞扇形瀑布，不涉水靠近瀑布。 請使用合法公共入口，並重查官方公告。",
+        "en": "A short bush walk reaches a view across the Haast River towards a fan-shaped waterfall. Stay on the viewing side. Use lawful public access and check official notices."
+      },
+      "sourceUrl": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/otago/places/mount-aspiring-national-park/things-to-do/tracks/fantail-falls-walk/",
+      "checkedAt": "2026-12-29",
+      "verification": "official-source",
+      "legacyId": null
+    },
+    {
+      "id": "n003",
+      "name": {
+        "zh": "咆哮比利瀑布",
+        "en": "Roaring Billy Falls"
+      },
+      "description": {
+        "zh": "沿森林步道走到河岸，隔河欣賞落在巨石間的瀑布。",
+        "en": "A forest track reaches the Haast River bed with views of Roaring Billy Falls across the river."
+      },
+      "region": {
+        "zh": "哈斯特公路",
+        "en": "Haast"
+      },
+      "tags": [
+        "waterfall",
+        "forest"
+      ],
+      "walkMinutes": 25,
+      "walkBasis": {
+        "zh": "來源標示 25 min return；本表以所選往返路線預留時間。",
+        "en": "Source states 25 min return. Allowance refers to the selected return route."
+      },
+      "stayMinutes": 45,
+      "effort": "easy",
+      "lat": -43.93803303880075,
+      "lng": 169.28657728045695,
+      "coordinateBasis": "official-map-extent",
+      "coordinateSource": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/otago/places/mount-aspiring-national-park/things-to-do/tracks/roaring-billy-falls-walk/",
+      "precision": "area",
+      "access": {
+        "zh": "沿森林步道走到河岸，隔河欣賞落在巨石間的瀑布。 請使用合法公共入口，並重查官方公告。",
+        "en": "A forest track reaches the Haast River bed with views of Roaring Billy Falls across the river. Use lawful public access and check official notices."
+      },
+      "sourceUrl": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/otago/places/mount-aspiring-national-park/things-to-do/tracks/roaring-billy-falls-walk/",
+      "checkedAt": "2026-12-29",
+      "verification": "official-source",
+      "legacyId": null
+    },
+    {
+      "id": "n004",
+      "name": {
+        "zh": "Haast 山口觀景步道",
+        "en": "Haast Pass Lookout"
+      },
+      "description": {
+        "zh": "從山口林間上坡，走到林線附近欣賞周圍山景。",
+        "en": "Climb through beech forest to a viewpoint above the trees, overlooking the mountain landscape near Haast Pass."
+      },
+      "region": {
+        "zh": "哈斯特公路",
+        "en": "Haast"
+      },
+      "tags": [
+        "mountain",
+        "forest"
+      ],
+      "walkMinutes": 60,
+      "walkBasis": {
+        "zh": "來源標示 1 hr return；本表以所選往返路線預留時間。",
+        "en": "Source states 1 hr return. Allowance refers to the selected return route."
+      },
+      "stayMinutes": 80,
+      "effort": "easy",
+      "lat": -44.10716190040649,
+      "lng": 169.35383576235597,
+      "coordinateBasis": "official-map-extent",
+      "coordinateSource": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/otago/places/mount-aspiring-national-park/things-to-do/tracks/haast-pass-lookout-track/",
+      "precision": "area",
+      "access": {
+        "zh": "從山口林間上坡，走到林線附近欣賞周圍山景。 請使用合法公共入口，並重查官方公告。",
+        "en": "Climb through beech forest to a viewpoint above the trees, overlooking the mountain landscape near Haast Pass. Use lawful public access and check official notices."
+      },
+      "sourceUrl": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/otago/places/mount-aspiring-national-park/things-to-do/tracks/haast-pass-lookout-track/",
+      "checkedAt": "2026-12-29",
+      "verification": "official-source",
+      "legacyId": null
+    },
+    {
+      "id": "n005",
+      "name": {
+        "zh": "藍池步道",
+        "en": "Blue Pools Track"
+      },
+      "description": {
+        "zh": "穿過山毛櫸林抵達清澈水池；橋梁施工或公告會影響可走路段。",
+        "en": "A forest route reaches clear pools on the Makarora River system. Current bridge notices determine which sections are accessible."
+      },
+      "region": {
+        "zh": "哈斯特公路",
+        "en": "Haast"
+      },
+      "tags": [
+        "river",
+        "forest"
+      ],
+      "walkMinutes": 90,
+      "walkBasis": {
+        "zh": "來源標示 1 hr 30 min return；本表以所選往返路線預留時間。",
+        "en": "Source states 1 hr 30 min return. Allowance refers to the selected return route."
+      },
+      "stayMinutes": 110,
+      "effort": "moderate",
+      "lat": -44.16064081488392,
+      "lng": 169.27840071416864,
+      "coordinateBasis": "official-map-extent",
+      "coordinateSource": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/otago/places/mount-aspiring-national-park/things-to-do/tracks/blue-pools-track",
+      "precision": "area",
+      "access": {
+        "zh": "穿過山毛櫸林抵達清澈水池；橋梁施工或公告會影響可走路段。 請使用合法公共入口，並重查官方公告。",
+        "en": "A forest route reaches clear pools on the Makarora River system. Current bridge notices determine which sections are accessible. Use lawful public access and check official notices."
+      },
+      "sourceUrl": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/otago/places/mount-aspiring-national-park/things-to-do/tracks/blue-pools-track",
+      "checkedAt": "2026-12-29",
+      "verification": "official-source",
+      "legacyId": null
+    },
+    {
+      "id": "n006",
+      "name": {
+        "zh": "馬瑟森湖環線",
+        "en": "Lake Matheson Walk"
+      },
+      "description": {
+        "zh": "雨林包圍的小湖，以平靜天氣下的南阿爾卑斯山倒影聞名。",
+        "en": "A rainforest loop around a dark lake, known for mountain reflections when wind and cloud allow."
+      },
+      "region": {
+        "zh": "西海岸",
+        "en": "West Coast"
+      },
+      "tags": [
+        "lake",
+        "forest",
+        "mountain"
+      ],
+      "walkMinutes": 90,
+      "walkBasis": {
+        "zh": "來源標示 1 hr 30 min；本表以所選往返路線預留時間。",
+        "en": "Source states 1 hr 30 min. Allowance refers to the selected return route."
+      },
+      "stayMinutes": 110,
+      "effort": "moderate",
+      "lat": -43.44021610886965,
+      "lng": 169.96510742119318,
+      "coordinateBasis": "official-map-extent",
+      "coordinateSource": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/west-coast/places/westland-tai-poutini-national-park/things-to-do/tracks/lake-matheson-te-ara-kairaumati-walk",
+      "precision": "area",
+      "access": {
+        "zh": "雨林包圍的小湖，以平靜天氣下的南阿爾卑斯山倒影聞名。 請使用合法公共入口，並重查官方公告。",
+        "en": "A rainforest loop around a dark lake, known for mountain reflections when wind and cloud allow. Use lawful public access and check official notices."
+      },
+      "sourceUrl": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/west-coast/places/westland-tai-poutini-national-park/things-to-do/tracks/lake-matheson-te-ara-kairaumati-walk",
+      "checkedAt": "2026-12-29",
+      "verification": "official-source",
+      "legacyId": null
+    },
+    {
+      "id": "n007",
+      "name": {
+        "zh": "高爾特湖步道",
+        "en": "Lake Gault Track"
+      },
+      "description": {
+        "zh": "從馬瑟森湖一帶上行，穿過古老森林到山間湖泊，適合另留半天。",
+        "en": "A climb from the Matheson area through old forest to Lake Gault, with mountain reflections on suitable days."
+      },
+      "region": {
+        "zh": "西海岸",
+        "en": "West Coast"
+      },
+      "tags": [
+        "lake",
+        "forest",
+        "mountain"
+      ],
+      "walkMinutes": 180,
+      "walkBasis": {
+        "zh": "來源標示 3 hr return；本表以所選往返路線預留時間。",
+        "en": "Source states 3 hr return. Allowance refers to the selected return route."
+      },
+      "stayMinutes": 200,
+      "effort": "moderate",
+      "lat": -43.434737214195984,
+      "lng": 169.9752468034716,
+      "coordinateBasis": "official-map-extent",
+      "coordinateSource": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/west-coast/places/westland-tai-poutini-national-park/things-to-do/tracks/lake-gault-track/",
+      "precision": "area",
+      "access": {
+        "zh": "從馬瑟森湖一帶上行，穿過古老森林到山間湖泊，適合另留半天。 請使用合法公共入口，並重查官方公告。",
+        "en": "A climb from the Matheson area through old forest to Lake Gault, with mountain reflections on suitable days. Use lawful public access and check official notices."
+      },
+      "sourceUrl": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/west-coast/places/westland-tai-poutini-national-park/things-to-do/tracks/lake-gault-track/",
+      "checkedAt": "2026-12-29",
+      "verification": "official-source",
+      "legacyId": null
+    },
+    {
+      "id": "n008",
+      "name": {
+        "zh": "法蘭茲約瑟夫冰河谷",
+        "en": "Franz Josef Glacier Walk"
+      },
+      "description": {
+        "zh": "短程雨林步道通往冰河谷展望，不能從此自行踏上冰河。",
+        "en": "A short rainforest walk gives a view into the glacier valley. It does not lead onto the glacier ice."
+      },
+      "region": {
+        "zh": "西海岸",
+        "en": "West Coast"
+      },
+      "tags": [
+        "glacier",
+        "mountain",
+        "forest"
+      ],
+      "walkMinutes": 30,
+      "walkBasis": {
+        "zh": "來源標示 30 min；本表以所選往返路線預留時間。",
+        "en": "Source states 30 min. Allowance refers to the selected return route."
+      },
+      "stayMinutes": 50,
+      "effort": "easy",
+      "lat": -43.4210249117358,
+      "lng": 170.17056422119603,
+      "coordinateBasis": "osm-build-lookup",
+      "coordinateSource": "https://www.doc.govt.nz/peters-pool-walk",
+      "precision": "area",
+      "access": {
+        "zh": "短程雨林步道通往冰河谷展望，不能從此自行踏上冰河。 請使用合法公共入口，並重查官方公告。",
+        "en": "A short rainforest walk gives a view into the glacier valley. It does not lead onto the glacier ice. Use lawful public access and check official notices."
+      },
+      "sourceUrl": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/west-coast/places/westland-tai-poutini-national-park/things-to-do/tracks/franz-josef-glacierka--roimata-o-hine-hukatere-walk/",
+      "checkedAt": "2026-12-29",
+      "verification": "official-source",
+      "legacyId": null
+    },
+    {
+      "id": "n009",
+      "name": {
+        "zh": "彼得池步道",
+        "en": "Peters Pool Walk"
+      },
+      "description": {
+        "zh": "雨林中的冰川壺穴小湖，天候適合時可看到山谷與山峰倒影。",
+        "en": "A small glacial kettle lake in rainforest provides a reflective foreground to the glacier valley and mountains."
+      },
+      "region": {
+        "zh": "西海岸",
+        "en": "West Coast"
+      },
+      "tags": [
+        "lake",
+        "forest",
+        "mountain"
+      ],
+      "walkMinutes": 25,
+      "walkBasis": {
+        "zh": "來源標示 25 min return；本表以所選往返路線預留時間。",
+        "en": "Source states 25 min return. Allowance refers to the selected return route."
+      },
+      "stayMinutes": 45,
+      "effort": "easy",
+      "lat": -43.4210249117358,
+      "lng": 170.17056422119603,
+      "coordinateBasis": "official-map-extent",
+      "coordinateSource": "https://www.doc.govt.nz/peters-pool-walk",
+      "precision": "area",
+      "access": {
+        "zh": "雨林中的冰川壺穴小湖，天候適合時可看到山谷與山峰倒影。 請使用合法公共入口，並重查官方公告。",
+        "en": "A small glacial kettle lake in rainforest provides a reflective foreground to the glacier valley and mountains. Use lawful public access and check official notices."
+      },
+      "sourceUrl": "https://www.doc.govt.nz/peters-pool-walk",
+      "checkedAt": "2026-12-29",
+      "verification": "official-source",
+      "legacyId": null
+    },
+    {
+      "id": "n010",
+      "name": {
+        "zh": "哨兵岩步道",
+        "en": "Sentinel Rock Walk"
+      },
+      "description": {
+        "zh": "短程上坡到岩丘展望點，觀察法蘭茲約瑟夫谷地的冰河地貌。",
+        "en": "A short climb reaches a rock lookout over the Franz Josef valley and its changing glacial landscape."
+      },
+      "region": {
+        "zh": "西海岸",
+        "en": "West Coast"
+      },
+      "tags": [
+        "glacier",
+        "mountain"
+      ],
+      "walkMinutes": 20,
+      "walkBasis": {
+        "zh": "來源標示 20 min；本表以所選往返路線預留時間。",
+        "en": "Source states 20 min. Allowance refers to the selected return route."
+      },
+      "stayMinutes": 40,
+      "effort": "easy",
+      "lat": -43.42411834242683,
+      "lng": 170.16783325683465,
+      "coordinateBasis": "official-map-extent",
+      "coordinateSource": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/west-coast/places/westland-tai-poutini-national-park/things-to-do/tracks/sentinel-rock-walk/",
+      "precision": "area",
+      "access": {
+        "zh": "短程上坡到岩丘展望點，觀察法蘭茲約瑟夫谷地的冰河地貌。 請使用合法公共入口，並重查官方公告。",
+        "en": "A short climb reaches a rock lookout over the Franz Josef valley and its changing glacial landscape. Use lawful public access and check official notices."
+      },
+      "sourceUrl": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/west-coast/places/westland-tai-poutini-national-park/things-to-do/tracks/sentinel-rock-walk/",
+      "checkedAt": "2026-12-29",
+      "verification": "official-source",
+      "legacyId": null
+    },
+    {
+      "id": "n011",
+      "name": {
+        "zh": "袋熊湖步道",
+        "en": "Lake Wombat Track"
+      },
+      "description": {
+        "zh": "法蘭茲約瑟夫附近的森林湖泊步道，以林相與小湖為主。",
+        "en": "A forest track climbs to a small lake near Franz Josef, offering a bush-focused alternative to glacier viewpoints."
+      },
+      "region": {
+        "zh": "西海岸",
+        "en": "West Coast"
+      },
+      "tags": [
+        "lake",
+        "forest"
+      ],
+      "walkMinutes": 90,
+      "walkBasis": {
+        "zh": "來源標示 1 hr 30 min；本表以所選往返路線預留時間。",
+        "en": "Source states 1 hr 30 min. Allowance refers to the selected return route."
+      },
+      "stayMinutes": 110,
+      "effort": "moderate",
+      "lat": -43.40802140341535,
+      "lng": 170.17302066879654,
+      "coordinateBasis": "official-map-extent",
+      "coordinateSource": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/west-coast/places/westland-tai-poutini-national-park/things-to-do/tracks/lake-wombat-walk/",
+      "precision": "area",
+      "access": {
+        "zh": "法蘭茲約瑟夫附近的森林湖泊步道，以林相與小湖為主。 請使用合法公共入口，並重查官方公告。",
+        "en": "A forest track climbs to a small lake near Franz Josef, offering a bush-focused alternative to glacier viewpoints. Use lawful public access and check official notices."
+      },
+      "sourceUrl": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/west-coast/places/westland-tai-poutini-national-park/things-to-do/tracks/lake-wombat-walk/",
+      "checkedAt": "2026-12-29",
+      "verification": "official-source",
+      "legacyId": null
+    },
+    {
+      "id": "n012",
+      "name": {
+        "zh": "馬普里卡湖",
+        "en": "Lake Mapourika"
+      },
+      "description": {
+        "zh": "法蘭茲約瑟夫北側的冰川湖，可從公共湖岸欣賞森林及南阿爾卑斯山。",
+        "en": "A large glacial lake north of Franz Josef, with shore views towards forest and the Southern Alps."
+      },
+      "region": {
+        "zh": "西海岸",
+        "en": "West Coast"
+      },
+      "tags": [
+        "lake",
+        "mountain"
+      ],
+      "walkMinutes": 20,
+      "walkBasis": {
+        "zh": "編輯估值，依公共短段／所選往返路線規劃，請查來源。",
+        "en": "Editorial allowance for the public short section / chosen return route. Check source."
+      },
+      "stayMinutes": 40,
+      "effort": "easy",
+      "lat": -43.3127135,
+      "lng": 170.1965448,
+      "coordinateBasis": "osm-build-lookup",
+      "coordinateSource": "https://www.openstreetmap.org/way/381213440",
+      "precision": "area",
+      "access": {
+        "zh": "法蘭茲約瑟夫北側的冰川湖，可從公共湖岸欣賞森林及南阿爾卑斯山。 請使用合法公共入口，並重查官方公告。",
+        "en": "A large glacial lake north of Franz Josef, with shore views towards forest and the Southern Alps. Use lawful public access and check official notices."
+      },
+      "sourceUrl": "https://westcoast.co.nz/visit/itineraries/freshwater-fishing-west-coast/",
+      "checkedAt": "2026-12-29",
+      "verification": "official-source",
+      "legacyId": null
+    },
+    {
+      "id": "n013",
+      "name": {
+        "zh": "霍基蒂卡峽谷",
+        "en": "Hokitika Gorge Walk"
+      },
+      "description": {
+        "zh": "林間步道與橋梁串起峽谷展望，河水顏色會隨雨量、泥沙與光線變化。",
+        "en": "Forest paths and bridges frame the Hokitika River gorge. Water colour varies with rain, sediment and light."
+      },
+      "region": {
+        "zh": "西海岸",
+        "en": "West Coast"
+      },
+      "tags": [
+        "river",
+        "forest"
+      ],
+      "walkMinutes": 90,
+      "walkBasis": {
+        "zh": "來源標示 1 hr 30 min loop；本表以所選往返路線預留時間。",
+        "en": "Source states 1 hr 30 min loop. Allowance refers to the selected return route."
+      },
+      "stayMinutes": 110,
+      "effort": "moderate",
+      "lat": -42.95665850968649,
+      "lng": 171.01685852559362,
+      "coordinateBasis": "official-map-extent",
+      "coordinateSource": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/west-coast/places/hokitika-gorge-scenic-reserve/things-to-do/tracks/hokitika-gorge-walk/",
+      "precision": "area",
+      "access": {
+        "zh": "林間步道與橋梁串起峽谷展望，河水顏色會隨雨量、泥沙與光線變化。 請使用合法公共入口，並重查官方公告。",
+        "en": "Forest paths and bridges frame the Hokitika River gorge. Water colour varies with rain, sediment and light. Use lawful public access and check official notices."
+      },
+      "sourceUrl": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/west-coast/places/hokitika-gorge-scenic-reserve/things-to-do/tracks/hokitika-gorge-walk/",
+      "checkedAt": "2026-12-29",
+      "verification": "official-source",
+      "legacyId": null
+    },
+    {
+      "id": "n014",
+      "name": {
+        "zh": "桃樂絲瀑布",
+        "en": "Dorothy Falls"
+      },
+      "description": {
+        "zh": "卡尼里湖附近的短程瀑布步道，靠近道路，濕滑時小心行走。",
+        "en": "A brief forest approach near Lake Kaniere leads to a waterfall close to the road. Watch for wet surfaces."
+      },
+      "region": {
+        "zh": "西海岸",
+        "en": "West Coast"
+      },
+      "tags": [
+        "waterfall",
+        "forest"
+      ],
+      "walkMinutes": 10,
+      "walkBasis": {
+        "zh": "來源標示 2 min - 15 min；本表以所選往返路線預留時間。",
+        "en": "Source states 2 min - 15 min. Allowance refers to the selected return route."
+      },
+      "stayMinutes": 30,
+      "effort": "easy",
+      "lat": -42.799724068465785,
+      "lng": 171.14802873349856,
+      "coordinateBasis": "official-map-extent",
+      "coordinateSource": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/west-coast/places/lake-kaniere-scenic-reserve/things-to-do/tracks/lake-kaniere-short-walks/",
+      "precision": "area",
+      "access": {
+        "zh": "卡尼里湖附近的短程瀑布步道，靠近道路，濕滑時小心行走。 請使用合法公共入口，並重查官方公告。",
+        "en": "A brief forest approach near Lake Kaniere leads to a waterfall close to the road. Watch for wet surfaces. Use lawful public access and check official notices."
+      },
+      "sourceUrl": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/west-coast/places/lake-kaniere-scenic-reserve/things-to-do/tracks/lake-kaniere-short-walks/",
+      "checkedAt": "2026-12-29",
+      "verification": "official-source",
+      "legacyId": null
+    },
+    {
+      "id": "n015",
+      "name": {
+        "zh": "獨木舟灣步道",
+        "en": "Canoe Cove Walk"
+      },
+      "description": {
+        "zh": "從卡尼里湖旁道路走入森林，抵達小湖灣，適合短程湖畔散步。",
+        "en": "A forest walk from the Lake Kaniere road reaches a small sheltered inlet and lakeside setting."
+      },
+      "region": {
+        "zh": "西海岸",
+        "en": "West Coast"
+      },
+      "tags": [
+        "lake",
+        "forest"
+      ],
+      "walkMinutes": 30,
+      "walkBasis": {
+        "zh": "來源標示 2 min - 15 min；本表以所選往返路線預留時間。",
+        "en": "Source states 2 min - 15 min. Allowance refers to the selected return route."
+      },
+      "stayMinutes": 50,
+      "effort": "easy",
+      "lat": -42.799724068465785,
+      "lng": 171.14802873349856,
+      "coordinateBasis": "official-map-extent",
+      "coordinateSource": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/west-coast/places/lake-kaniere-scenic-reserve/things-to-do/tracks/lake-kaniere-short-walks/",
+      "precision": "area",
+      "access": {
+        "zh": "從卡尼里湖旁道路走入森林，抵達小湖灣，適合短程湖畔散步。 請使用合法公共入口，並重查官方公告。",
+        "en": "A forest walk from the Lake Kaniere road reaches a small sheltered inlet and lakeside setting. Use lawful public access and check official notices."
+      },
+      "sourceUrl": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/west-coast/places/lake-kaniere-scenic-reserve/things-to-do/tracks/lake-kaniere-short-walks/",
+      "checkedAt": "2026-12-29",
+      "verification": "official-source",
+      "legacyId": null
+    },
+    {
+      "id": "n016",
+      "name": {
+        "zh": "千層岩與噴水孔",
+        "en": "Pancake Rocks and Blowholes Walk"
+      },
+      "description": {
+        "zh": "在 Dolomite Point 環線觀察層狀石灰岩與海蝕噴水孔，浪況影響景象。",
+        "en": "A loop at Dolomite Point reveals layered limestone and coastal blowholes. Sea conditions control the display."
+      },
+      "region": {
+        "zh": "西海岸",
+        "en": "West Coast"
+      },
+      "tags": [
+        "coast",
+        "geology"
+      ],
+      "walkMinutes": 30,
+      "walkBasis": {
+        "zh": "來源標示 30 min loop；本表以所選往返路線預留時間。",
+        "en": "Source states 30 min loop. Allowance refers to the selected return route."
+      },
+      "stayMinutes": 50,
+      "effort": "easy",
+      "lat": -42.11402029738005,
+      "lng": 171.3263149594817,
+      "coordinateBasis": "official-map-extent",
+      "coordinateSource": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/west-coast/places/paparoa-national-park/things-to-do/tracks/pancake-rocks-and-blowholes-walk/",
+      "precision": "area",
+      "access": {
+        "zh": "在 Dolomite Point 環線觀察層狀石灰岩與海蝕噴水孔，浪況影響景象。 請使用合法公共入口，並重查官方公告。",
+        "en": "A loop at Dolomite Point reveals layered limestone and coastal blowholes. Sea conditions control the display. Use lawful public access and check official notices."
+      },
+      "sourceUrl": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/west-coast/places/paparoa-national-park/things-to-do/tracks/pancake-rocks-and-blowholes-walk/",
+      "checkedAt": "2026-12-29",
+      "verification": "official-source",
+      "legacyId": null
+    },
+    {
+      "id": "n017",
+      "name": {
+        "zh": "Truman 海岸步道",
+        "en": "Truman Track"
+      },
+      "description": {
+        "zh": "穿過林地抵達海岸與岩壁；是否下到海灘須看潮汐及海況。",
+        "en": "A forest path leads to a dramatic coast with rock formations. Beach access depends on tides and sea conditions."
+      },
+      "region": {
+        "zh": "西海岸",
+        "en": "West Coast"
+      },
+      "tags": [
+        "coast",
+        "forest"
+      ],
+      "walkMinutes": 30,
+      "walkBasis": {
+        "zh": "來源標示 30 min return；本表以所選往返路線預留時間。",
+        "en": "Source states 30 min return. Allowance refers to the selected return route."
+      },
+      "stayMinutes": 50,
+      "effort": "easy",
+      "lat": -42.09293585328492,
+      "lng": 171.34081743806692,
+      "coordinateBasis": "official-map-extent",
+      "coordinateSource": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/west-coast/places/paparoa-national-park/things-to-do/tracks/truman-track/",
+      "precision": "area",
+      "access": {
+        "zh": "穿過林地抵達海岸與岩壁；是否下到海灘須看潮汐及海況。 請使用合法公共入口，並重查官方公告。",
+        "en": "A forest path leads to a dramatic coast with rock formations. Beach access depends on tides and sea conditions. Use lawful public access and check official notices."
+      },
+      "sourceUrl": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/west-coast/places/paparoa-national-park/things-to-do/tracks/truman-track/",
+      "checkedAt": "2026-12-29",
+      "verification": "official-source",
+      "legacyId": null
+    },
+    {
+      "id": "n018",
+      "name": {
+        "zh": "Pororari 河步道",
+        "en": "Pororari River Track"
+      },
+      "description": {
+        "zh": "沿河走進石灰岩峽谷，欣賞原生林和兩側高聳岩壁。",
+        "en": "Follow a river through a limestone gorge with native forest and high bluffs near Punakaiki."
+      },
+      "region": {
+        "zh": "西海岸",
+        "en": "West Coast"
+      },
+      "tags": [
+        "river",
+        "forest",
+        "geology"
+      ],
+      "walkMinutes": 90,
+      "walkBasis": {
+        "zh": "來源標示 1 hr 30 min；本表以所選往返路線預留時間。",
+        "en": "Source states 1 hr 30 min. Allowance refers to the selected return route."
+      },
+      "stayMinutes": 110,
+      "effort": "moderate",
+      "lat": -42.11439326322037,
+      "lng": 171.37055851359392,
+      "coordinateBasis": "official-map-extent",
+      "coordinateSource": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/west-coast/places/paparoa-national-park/things-to-do/tracks/pororari-river-track/",
+      "precision": "area",
+      "access": {
+        "zh": "沿河走進石灰岩峽谷，欣賞原生林和兩側高聳岩壁。 請使用合法公共入口，並重查官方公告。",
+        "en": "Follow a river through a limestone gorge with native forest and high bluffs near Punakaiki. Use lawful public access and check official notices."
+      },
+      "sourceUrl": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/west-coast/places/paparoa-national-park/things-to-do/tracks/pororari-river-track/",
+      "checkedAt": "2026-12-29",
+      "verification": "official-source",
+      "legacyId": null
+    },
+    {
+      "id": "n019",
+      "name": {
+        "zh": "Foulwind 海角步道",
+        "en": "Cape Foulwind Walkway"
+      },
+      "description": {
+        "zh": "海岸步道串聯岬角與海豹展望區，完整往返比單看海豹需要更多時間。",
+        "en": "A coastal walkway links headlands and seal-viewing areas. The full return walk takes longer than a colony viewpoint stop."
+      },
+      "region": {
+        "zh": "西海岸",
+        "en": "West Coast"
+      },
+      "tags": [
+        "coast",
+        "wildlife"
+      ],
+      "walkMinutes": 150,
+      "walkBasis": {
+        "zh": "來源標示 1 hr 15 min one way；本表以所選往返路線預留時間。",
+        "en": "Source states 1 hr 15 min one way. Allowance refers to the selected return route."
+      },
+      "stayMinutes": 170,
+      "effort": "moderate",
+      "lat": -41.76144699809908,
+      "lng": 171.46006773910406,
+      "coordinateBasis": "official-map-extent",
+      "coordinateSource": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/west-coast/places/westport/things-to-do/tracks/cape-foulwind-walkway",
+      "precision": "area",
+      "access": {
+        "zh": "海岸步道串聯岬角與海豹展望區，完整往返比單看海豹需要更多時間。 請使用合法公共入口，並重查官方公告。",
+        "en": "A coastal walkway links headlands and seal-viewing areas. The full return walk takes longer than a colony viewpoint stop. Use lawful public access and check official notices."
+      },
+      "sourceUrl": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/west-coast/places/westport/things-to-do/tracks/cape-foulwind-walkway",
+      "checkedAt": "2026-12-29",
+      "verification": "official-source",
+      "legacyId": null
+    },
+    {
+      "id": "n020",
+      "name": {
+        "zh": "惡魔潘趣碗瀑布",
+        "en": "Devils Punchbowl Walking Track"
+      },
+      "description": {
+        "zh": "從亞瑟隘口村附近沿階梯上行，走到瀑布下方的觀景平台。",
+        "en": "A stepped forest walk reaches a viewing platform below a waterfall near Arthurs Pass village."
+      },
+      "region": {
+        "zh": "坎特伯里",
+        "en": "Canterbury"
+      },
+      "tags": [
+        "waterfall",
+        "forest"
+      ],
+      "walkMinutes": 60,
+      "walkBasis": {
+        "zh": "來源標示 1 hr return；本表以所選往返路線預留時間。",
+        "en": "Source states 1 hr return. Allowance refers to the selected return route."
+      },
+      "stayMinutes": 80,
+      "effort": "moderate",
+      "lat": -42.933641581033235,
+      "lng": 171.56318603670096,
+      "coordinateBasis": "official-map-extent",
+      "coordinateSource": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/canterbury/places/arthurs-pass-national-park/things-to-do/tracks/devils-punchbowl-walking-track/",
+      "precision": "area",
+      "access": {
+        "zh": "從亞瑟隘口村附近沿階梯上行，走到瀑布下方的觀景平台。 請使用合法公共入口，並重查官方公告。",
+        "en": "A stepped forest walk reaches a viewing platform below a waterfall near Arthurs Pass village. Use lawful public access and check official notices."
+      },
+      "sourceUrl": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/canterbury/places/arthurs-pass-national-park/things-to-do/tracks/devils-punchbowl-walking-track/",
+      "checkedAt": "2026-12-29",
+      "verification": "official-source",
+      "legacyId": null
+    },
+    {
+      "id": "n021",
+      "name": {
+        "zh": "Bealey 谷地步道",
+        "en": "Bealey Valley Track"
+      },
+      "description": {
+        "zh": "從山毛櫸林走向 Bealey 谷地，依官方路線折返並留意水況。",
+        "en": "A beech-forest route reaches the Bealey Valley landscape. Use the official turnaround and watch river conditions."
+      },
+      "region": {
+        "zh": "坎特伯里",
+        "en": "Canterbury"
+      },
+      "tags": [
+        "river",
+        "forest",
+        "mountain"
+      ],
+      "walkMinutes": 50,
+      "walkBasis": {
+        "zh": "來源標示 25 min；本表以所選往返路線預留時間。",
+        "en": "Source states 25 min. Allowance refers to the selected return route."
+      },
+      "stayMinutes": 70,
+      "effort": "easy",
+      "lat": -42.915009440681864,
+      "lng": 171.5513006372013,
+      "coordinateBasis": "official-map-extent",
+      "coordinateSource": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/canterbury/places/arthurs-pass-national-park/things-to-do/tracks/bealey-valley-track/",
+      "precision": "area",
+      "access": {
+        "zh": "從山毛櫸林走向 Bealey 谷地，依官方路線折返並留意水況。 請使用合法公共入口，並重查官方公告。",
+        "en": "A beech-forest route reaches the Bealey Valley landscape. Use the official turnaround and watch river conditions. Use lawful public access and check official notices."
+      },
+      "sourceUrl": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/canterbury/places/arthurs-pass-national-park/things-to-do/tracks/bealey-valley-track/",
+      "checkedAt": "2026-12-29",
+      "verification": "official-source",
+      "legacyId": null
+    },
+    {
+      "id": "n022",
+      "name": {
+        "zh": "Otira 谷地步道",
+        "en": "Otira Valley Track"
+      },
+      "description": {
+        "zh": "開闊的高山谷地路線，須先確認天氣、積雪與雪崩公告。",
+        "en": "An alpine valley route with open mountain scenery. Weather, snow and avalanche notices affect suitability."
+      },
+      "region": {
+        "zh": "坎特伯里",
+        "en": "Canterbury"
+      },
+      "tags": [
+        "mountain",
+        "river"
+      ],
+      "walkMinutes": 120,
+      "walkBasis": {
+        "zh": "來源標示 1 hr one way；本表以所選往返路線預留時間。",
+        "en": "Source states 1 hr one way. Allowance refers to the selected return route."
+      },
+      "stayMinutes": 140,
+      "effort": "demanding",
+      "lat": -42.8985251,
+      "lng": 171.5587149,
+      "coordinateBasis": "osm-build-lookup",
+      "coordinateSource": "https://www.openstreetmap.org/way/497612838",
+      "precision": "area",
+      "access": {
+        "zh": "開闊的高山谷地路線，須先確認天氣、積雪與雪崩公告。 請使用合法公共入口，並重查官方公告。",
+        "en": "An alpine valley route with open mountain scenery. Weather, snow and avalanche notices affect suitability. Use lawful public access and check official notices."
+      },
+      "sourceUrl": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/canterbury/places/arthurs-pass-national-park/things-to-do/tracks/otira-valley-track/",
+      "checkedAt": "2026-12-29",
+      "verification": "official-source",
+      "legacyId": null
+    },
+    {
+      "id": "n023",
+      "name": {
+        "zh": "城堡山石灰岩群",
+        "en": "Kura Tawhiti Access Track"
+      },
+      "description": {
+        "zh": "步道穿梭石灰岩巨石間，此地對 Ngāi Tahu 具有文化意義。",
+        "en": "A track winds among limestone outcrops at Kura Tawhiti, a place of cultural significance to Ngai Tahu."
+      },
+      "region": {
+        "zh": "坎特伯里",
+        "en": "Canterbury"
+      },
+      "tags": [
+        "geology",
+        "mountain"
+      ],
+      "walkMinutes": 40,
+      "walkBasis": {
+        "zh": "來源標示 40 min；本表以所選往返路線預留時間。",
+        "en": "Source states 40 min. Allowance refers to the selected return route."
+      },
+      "stayMinutes": 60,
+      "effort": "easy",
+      "lat": -43.23147223449641,
+      "lng": 171.7183973112517,
+      "coordinateBasis": "official-map-extent",
+      "coordinateSource": "https://dxcprod.doc.govt.nz/parks-and-recreation/places-to-go/canterbury/places/kura-tawhiti-castle-hill/kura-tawhiti-access-track/",
+      "precision": "area",
+      "access": {
+        "zh": "步道穿梭石灰岩巨石間，此地對 Ngāi Tahu 具有文化意義。 請使用合法公共入口，並重查官方公告。",
+        "en": "A track winds among limestone outcrops at Kura Tawhiti, a place of cultural significance to Ngai Tahu. Use lawful public access and check official notices."
+      },
+      "sourceUrl": "https://dxcprod.doc.govt.nz/parks-and-recreation/places-to-go/canterbury/places/kura-tawhiti-castle-hill/kura-tawhiti-access-track/",
+      "checkedAt": "2026-12-29",
+      "verification": "official-source",
+      "legacyId": null
+    },
+    {
+      "id": "n024",
+      "name": {
+        "zh": "皮爾森湖",
+        "en": "Lake Pearson"
+      },
+      "description": {
+        "zh": "亞瑟隘口公路旁的高地湖泊，可觀察水鳥與開闊盆地山景。",
+        "en": "A high-country lake beside the Arthurs Pass highway, with wetland birds and wide mountain-basin views."
+      },
+      "region": {
+        "zh": "坎特伯里",
+        "en": "Canterbury"
+      },
+      "tags": [
+        "lake",
+        "wildlife"
+      ],
+      "walkMinutes": 20,
+      "walkBasis": {
+        "zh": "編輯估值，依公共短段／所選往返路線規劃，請查來源。",
+        "en": "Editorial allowance for the public short section / chosen return route. Check source."
+      },
+      "stayMinutes": 40,
+      "effort": "easy",
+      "lat": -43.1045595,
+      "lng": 171.7796083,
+      "coordinateBasis": "osm-build-lookup",
+      "coordinateSource": "https://www.openstreetmap.org/way/8109044",
+      "precision": "area",
+      "access": {
+        "zh": "亞瑟隘口公路旁的高地湖泊，可觀察水鳥與開闊盆地山景。 請使用合法公共入口，並重查官方公告。",
+        "en": "A high-country lake beside the Arthurs Pass highway, with wetland birds and wide mountain-basin views. Use lawful public access and check official notices."
+      },
+      "sourceUrl": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/canterbury/places/craigieburn-forest-park/things-to-do/campsites/lake-pearson-moana-rua-campsite/",
+      "checkedAt": "2026-12-29",
+      "verification": "official-source",
+      "legacyId": null
+    },
+    {
+      "id": "n025",
+      "name": {
+        "zh": "柯勒律治湖",
+        "en": "Lake Coleridge"
+      },
+      "description": {
+        "zh": "Rakaia 一帶的高地大湖，風勢可能很強，請選公共湖岸入口。",
+        "en": "An exposed high-country lake in the Rakaia area. Choose lawful public shore access and plan for wind."
+      },
+      "region": {
+        "zh": "坎特伯里",
+        "en": "Canterbury"
+      },
+      "tags": [
+        "lake",
+        "mountain"
+      ],
+      "walkMinutes": 30,
+      "walkBasis": {
+        "zh": "編輯估值，依公共短段／所選往返路線規劃，請查來源。",
+        "en": "Editorial allowance for the public short section / chosen return route. Check source."
+      },
+      "stayMinutes": 50,
+      "effort": "easy",
+      "lat": -43.365964,
+      "lng": 171.532599,
+      "coordinateBasis": "osm-town-approach",
+      "coordinateSource": "https://www.openstreetmap.org/node/10852540371",
+      "precision": "approach",
+      "access": {
+        "zh": "Rakaia 一帶的高地大湖，風勢可能很強，請選公共湖岸入口。 請使用合法公共入口，並重查官方公告。",
+        "en": "An exposed high-country lake in the Rakaia area. Choose lawful public shore access and plan for wind. Use lawful public access and check official notices."
+      },
+      "sourceUrl": "https://www.christchurchnz.com/visit/things-to-do/get-inspired/lake-coleridge",
+      "checkedAt": "2026-12-29",
+      "verification": "official-source",
+      "legacyId": null
+    },
+    {
+      "id": "n026",
+      "name": {
+        "zh": "凱庫拉半島步道",
+        "en": "Kaikoura Peninsula Walkway"
+      },
+      "description": {
+        "zh": "半島步道連結海蝕平台、崖岸與遠山景觀，保持野生動物距離並檢查潮汐路段。",
+        "en": "A peninsula route with coastal platforms, cliffs and mountain views. Watch wildlife from a distance and check tide-dependent sections."
+      },
+      "region": {
+        "zh": "凱庫拉",
+        "en": "Kaikoura"
+      },
+      "tags": [
+        "coast",
+        "wildlife",
+        "mountain"
+      ],
+      "walkMinutes": 180,
+      "walkBasis": {
+        "zh": "來源標示 Various: 5 min - 3 hr；本表以所選往返路線預留時間。",
+        "en": "Source states Various: 5 min - 3 hr. Allowance refers to the selected return route."
+      },
+      "stayMinutes": 200,
+      "effort": "moderate",
+      "lat": -42.42180491854209,
+      "lng": 173.69907746515005,
+      "coordinateBasis": "official-map-extent",
+      "coordinateSource": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/marlborough/places/kaikoura-area/things-to-do/tracks/kaikoura-peninsula-walkway/",
+      "precision": "area",
+      "access": {
+        "zh": "半島步道連結海蝕平台、崖岸與遠山景觀，保持野生動物距離並檢查潮汐路段。 請使用合法公共入口，並重查官方公告。",
+        "en": "A peninsula route with coastal platforms, cliffs and mountain views. Watch wildlife from a distance and check tide-dependent sections. Use lawful public access and check official notices."
+      },
+      "sourceUrl": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/marlborough/places/kaikoura-area/things-to-do/tracks/kaikoura-peninsula-walkway/",
+      "checkedAt": "2026-12-29",
+      "verification": "official-source",
+      "legacyId": null
+    },
+    {
+      "id": "n027",
+      "name": {
+        "zh": "Ōhau Point 海豹展望台",
+        "en": "Ohau Point Lookout"
+      },
+      "description": {
+        "zh": "凱庫拉北方的正式路旁平台，可從上方觀察海豹群，不進入休息區。",
+        "en": "A designated roadside platform north of Kaikoura overlooks a fur-seal colony without entering its resting area."
+      },
+      "region": {
+        "zh": "凱庫拉",
+        "en": "Kaikoura"
+      },
+      "tags": [
+        "coast",
+        "wildlife"
+      ],
+      "walkMinutes": 10,
+      "walkBasis": {
+        "zh": "編輯估值，依公共短段／所選往返路線規劃，請查來源。",
+        "en": "Editorial allowance for the public short section / chosen return route. Check source."
+      },
+      "stayMinutes": 30,
+      "effort": "easy",
+      "lat": -42.244439,
+      "lng": 173.8338214,
+      "coordinateBasis": "osm-build-lookup",
+      "coordinateSource": "https://www.openstreetmap.org/node/3331670389",
+      "precision": "area",
+      "access": {
+        "zh": "凱庫拉北方的正式路旁平台，可從上方觀察海豹群，不進入休息區。 請使用合法公共入口，並重查官方公告。",
+        "en": "A designated roadside platform north of Kaikoura overlooks a fur-seal colony without entering its resting area. Use lawful public access and check official notices."
+      },
+      "sourceUrl": "https://www.kaikoura.co.nz/assets/TOTS-Post-TRENZ-Famil-2025.pdf",
+      "checkedAt": "2026-12-29",
+      "verification": "official-source",
+      "legacyId": null
+    },
+    {
+      "id": "n028",
+      "name": {
+        "zh": "羅托伊蒂湖 Bellbird 短徑",
+        "en": "Bellbird Walk Lake Rotoiti"
+      },
+      "description": {
+        "zh": "Kerr Bay 附近的小環線，以湖畔山毛櫸林為主，較長路線另計時間。",
+        "en": "A short nature loop near Kerr Bay introduces beech forest beside Lake Rotoiti. Longer tracks are separate choices."
+      },
+      "region": {
+        "zh": "尼爾森湖群",
+        "en": "Nelson Lakes"
+      },
+      "tags": [
+        "lake",
+        "forest",
+        "wildlife"
+      ],
+      "walkMinutes": 15,
+      "walkBasis": {
+        "zh": "只選 Bellbird 短環線；不包含 Kerr Bay 其他長路線。",
+        "en": "Bellbird short loop only; excludes longer Kerr Bay tracks."
+      },
+      "stayMinutes": 35,
+      "effort": "easy",
+      "lat": -41.809838295689076,
+      "lng": 172.8474327952491,
+      "coordinateBasis": "official-map-extent",
+      "coordinateSource": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/nelson-tasman/places/nelson-lakes-national-park/things-to-do/tracks/lake-rotoiti-kerr-bay-walks",
+      "precision": "area",
+      "access": {
+        "zh": "Kerr Bay 附近的小環線，以湖畔山毛櫸林為主，較長路線另計時間。 請使用合法公共入口，並重查官方公告。",
+        "en": "A short nature loop near Kerr Bay introduces beech forest beside Lake Rotoiti. Longer tracks are separate choices. Use lawful public access and check official notices."
+      },
+      "sourceUrl": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/nelson-tasman/places/nelson-lakes-national-park/things-to-do/tracks/lake-rotoiti-kerr-bay-walks",
+      "checkedAt": "2026-12-29",
+      "verification": "official-source",
+      "legacyId": null
+    },
+    {
+      "id": "n029",
+      "name": {
+        "zh": "羅托羅瓦湖自然步道",
+        "en": "Lake Rotoroa Nature Walk"
+      },
+      "description": {
+        "zh": "羅托羅瓦湖野餐區附近的小環線，適合短程觀察森林環境。",
+        "en": "A compact loop beside Lake Rotoroa provides a forest-focused stop near the picnic area."
+      },
+      "region": {
+        "zh": "尼爾森湖群",
+        "en": "Nelson Lakes"
+      },
+      "tags": [
+        "lake",
+        "forest"
+      ],
+      "walkMinutes": 25,
+      "walkBasis": {
+        "zh": "來源標示 25 min loop；本表以所選往返路線預留時間。",
+        "en": "Source states 25 min loop. Allowance refers to the selected return route."
+      },
+      "stayMinutes": 45,
+      "effort": "easy",
+      "lat": -41.79491067353077,
+      "lng": 172.60038717839433,
+      "coordinateBasis": "official-map-extent",
+      "coordinateSource": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/nelson-tasman/places/nelson-lakes-national-park/things-to-do/tracks/lake-rotoroa-nature-walk/",
+      "precision": "area",
+      "access": {
+        "zh": "羅托羅瓦湖野餐區附近的小環線，適合短程觀察森林環境。 請使用合法公共入口，並重查官方公告。",
+        "en": "A compact loop beside Lake Rotoroa provides a forest-focused stop near the picnic area. Use lawful public access and check official notices."
+      },
+      "sourceUrl": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/nelson-tasman/places/nelson-lakes-national-park/things-to-do/tracks/lake-rotoroa-nature-walk/",
+      "checkedAt": "2026-12-29",
+      "verification": "official-source",
+      "legacyId": null
+    },
+    {
+      "id": "n030",
+      "name": {
+        "zh": "威士忌瀑布步道",
+        "en": "Whisky Falls Track"
+      },
+      "description": {
+        "zh": "羅托伊蒂湖畔較長的森林路線，通向瀑布，需預留完整往返時間。",
+        "en": "A longer lakeside forest walk near Lake Rotoiti leads towards Whisky Falls. Allow time for the return route."
+      },
+      "region": {
+        "zh": "尼爾森湖群",
+        "en": "Nelson Lakes"
+      },
+      "tags": [
+        "waterfall",
+        "lake",
+        "forest"
+      ],
+      "walkMinutes": 180,
+      "walkBasis": {
+        "zh": "來源標示 3 hrs return；本表以所選往返路線預留時間。",
+        "en": "Source states 3 hrs return. Allowance refers to the selected return route."
+      },
+      "stayMinutes": 200,
+      "effort": "moderate",
+      "lat": -41.838428053924254,
+      "lng": 172.82747315702457,
+      "coordinateBasis": "official-map-extent",
+      "coordinateSource": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/nelson-tasman/places/nelson-lakes-national-park/things-to-do/tracks/whisky-falls/",
+      "precision": "area",
+      "access": {
+        "zh": "羅托伊蒂湖畔較長的森林路線，通向瀑布，需預留完整往返時間。 請使用合法公共入口，並重查官方公告。",
+        "en": "A longer lakeside forest walk near Lake Rotoiti leads towards Whisky Falls. Allow time for the return route. Use lawful public access and check official notices."
+      },
+      "sourceUrl": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/nelson-tasman/places/nelson-lakes-national-park/things-to-do/tracks/whisky-falls/",
+      "checkedAt": "2026-12-29",
+      "verification": "official-source",
+      "legacyId": null
+    },
+    {
+      "id": "n031",
+      "name": {
+        "zh": "Wainui 瀑布",
+        "en": "Wainui Falls Track"
+      },
+      "description": {
+        "zh": "從 Wainui 一帶沿標記步道穿過原生林，前往瀑布展望區。",
+        "en": "A native-forest walk in the Wainui area leads to a waterfall reached by a signed track."
+      },
+      "region": {
+        "zh": "亞伯塔斯曼與金灣",
+        "en": "Abel Tasman"
+      },
+      "tags": [
+        "waterfall",
+        "forest"
+      ],
+      "walkMinutes": 60,
+      "walkBasis": {
+        "zh": "來源標示 1 hr return；本表以所選往返路線預留時間。",
+        "en": "Source states 1 hr return. Allowance refers to the selected return route."
+      },
+      "stayMinutes": 80,
+      "effort": "easy",
+      "lat": -40.84395719353111,
+      "lng": 172.93506621139363,
+      "coordinateBasis": "official-map-extent",
+      "coordinateSource": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/nelson-tasman/places/abel-tasman-national-park/things-to-do/tracks/wainui-falls-track/",
+      "precision": "area",
+      "access": {
+        "zh": "從 Wainui 一帶沿標記步道穿過原生林，前往瀑布展望區。 請使用合法公共入口，並重查官方公告。",
+        "en": "A native-forest walk in the Wainui area leads to a waterfall reached by a signed track. Use lawful public access and check official notices."
+      },
+      "sourceUrl": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/nelson-tasman/places/abel-tasman-national-park/things-to-do/tracks/wainui-falls-track/",
+      "checkedAt": "2026-12-29",
+      "verification": "official-source",
+      "legacyId": null
+    },
+    {
+      "id": "n032",
+      "name": {
+        "zh": "Tōtaranui 海灘",
+        "en": "Totaranui"
+      },
+      "description": {
+        "zh": "亞伯塔斯曼北側的寬闊海灘，背靠森林；日遊與營地住宿規範不同。",
+        "en": "A broad beach backed by forest in Abel Tasman. Day visits and campground bookings have different requirements."
+      },
+      "region": {
+        "zh": "亞伯塔斯曼與金灣",
+        "en": "Abel Tasman"
+      },
+      "tags": [
+        "coast",
+        "forest"
+      ],
+      "walkMinutes": 30,
+      "walkBasis": {
+        "zh": "編輯估值，依公共短段／所選往返路線規劃，請查來源。",
+        "en": "Editorial allowance for the public short section / chosen return route. Check source."
+      },
+      "stayMinutes": 50,
+      "effort": "easy",
+      "lat": -40.8224855,
+      "lng": 173.005058,
+      "coordinateBasis": "osm-build-lookup",
+      "coordinateSource": "https://www.openstreetmap.org/way/351560571",
+      "precision": "area",
+      "access": {
+        "zh": "亞伯塔斯曼北側的寬闊海灘，背靠森林；日遊與營地住宿規範不同。 請使用合法公共入口，並重查官方公告。",
+        "en": "A broad beach backed by forest in Abel Tasman. Day visits and campground bookings have different requirements. Use lawful public access and check official notices."
+      },
+      "sourceUrl": "https://www.doc.govt.nz/totaranui",
+      "checkedAt": "2026-12-29",
+      "verification": "official-source",
+      "legacyId": null
+    },
+    {
+      "id": "n033",
+      "name": {
+        "zh": "Harwoods Hole 天坑步道",
+        "en": "Harwoods Hole Track"
+      },
+      "description": {
+        "zh": "穿過 Canaan Downs 林地走近深天坑，邊緣無護欄，須格外謹慎。",
+        "en": "A forest approach to a deep sinkhole in Canaan Downs. The edge is unprotected and requires exceptional care."
+      },
+      "region": {
+        "zh": "亞伯塔斯曼與金灣",
+        "en": "Abel Tasman"
+      },
+      "tags": [
+        "geology",
+        "forest"
+      ],
+      "walkMinutes": 90,
+      "walkBasis": {
+        "zh": "往返／環線規劃值，停留另計。",
+        "en": "Return/loop planning allowance. Stops add time."
+      },
+      "stayMinutes": 110,
+      "effort": "demanding",
+      "lat": -40.9505357,
+      "lng": 172.8692909,
+      "coordinateBasis": "osm-build-lookup",
+      "coordinateSource": "https://www.openstreetmap.org/node/1663798018",
+      "precision": "area",
+      "access": {
+        "zh": "穿過 Canaan Downs 林地走近深天坑，邊緣無護欄，須格外謹慎。 請使用合法公共入口，並重查官方公告。",
+        "en": "A forest approach to a deep sinkhole in Canaan Downs. The edge is unprotected and requires exceptional care. Use lawful public access and check official notices."
+      },
+      "sourceUrl": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/nelson-tasman/places/canaan-downs-scenic-reserve/things-to-do/tracks/harwoods-hole-track",
+      "checkedAt": "2026-12-29",
+      "verification": "official-source",
+      "legacyId": null
+    },
+    {
+      "id": "n034",
+      "name": {
+        "zh": "Te Waikoropupū 泉水步道",
+        "en": "Te Waikoropupu Springs"
+      },
+      "description": {
+        "zh": "環線通往清澈泉水展望區，此地具神聖意義，不入水也不觸碰泉水。",
+        "en": "A loop reaches viewing areas around clear spring water. Respect the sacred site and do not enter or touch the water."
+      },
+      "region": {
+        "zh": "亞伯塔斯曼與金灣",
+        "en": "Abel Tasman"
+      },
+      "tags": [
+        "river",
+        "forest"
+      ],
+      "walkMinutes": 45,
+      "walkBasis": {
+        "zh": "來源標示 45 min loop；本表以所選往返路線預留時間。",
+        "en": "Source states 45 min loop. Allowance refers to the selected return route."
+      },
+      "stayMinutes": 65,
+      "effort": "easy",
+      "lat": -40.848298854471594,
+      "lng": 172.76913051865833,
+      "coordinateBasis": "official-map-extent",
+      "coordinateSource": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/nelson-tasman/places/takaka-area/things-to-do/tracks/te-waikoropupu-springs-walk/",
+      "precision": "area",
+      "access": {
+        "zh": "環線通往清澈泉水展望區，此地具神聖意義，不入水也不觸碰泉水。 請使用合法公共入口，並重查官方公告。",
+        "en": "A loop reaches viewing areas around clear spring water. Respect the sacred site and do not enter or touch the water. Use lawful public access and check official notices."
+      },
+      "sourceUrl": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/nelson-tasman/places/takaka-area/things-to-do/tracks/te-waikoropupu-springs-walk/",
+      "checkedAt": "2026-12-29",
+      "verification": "official-source",
+      "legacyId": null
+    },
+    {
+      "id": "n035",
+      "name": {
+        "zh": "蒂阿瑙湖岸",
+        "en": "Te Anau lakeshore"
+      },
+      "description": {
+        "zh": "選取蒂阿瑙公共湖岸短段，欣賞大湖與峽灣地區山景。",
+        "en": "Choose a short section of the public lakefront near Te Anau, with broad lake and Fiordland mountain views."
+      },
+      "region": {
+        "zh": "峽灣地區",
+        "en": "Fiordland"
+      },
+      "tags": [
+        "lake",
+        "mountain"
+      ],
+      "walkMinutes": 30,
+      "walkBasis": {
+        "zh": "編輯估值，依公共短段／所選往返路線規劃，請查來源。",
+        "en": "Editorial allowance for the public short section / chosen return route. Check source."
+      },
+      "stayMinutes": 50,
+      "effort": "easy",
+      "lat": -45.41449,
+      "lng": 167.717489,
+      "coordinateBasis": "osm-build-lookup",
+      "coordinateSource": "https://www.openstreetmap.org/node/354120405",
+      "precision": "area",
+      "access": {
+        "zh": "選取蒂阿瑙公共湖岸短段，欣賞大湖與峽灣地區山景。 請使用合法公共入口，並重查官方公告。",
+        "en": "Choose a short section of the public lakefront near Te Anau, with broad lake and Fiordland mountain views. Use lawful public access and check official notices."
+      },
+      "sourceUrl": "https://www.fiordland.org.nz/things-to-do/walking-and-hiking/day-walks/day-walks-te-anau/",
+      "checkedAt": "2026-12-29",
+      "verification": "official-source",
+      "legacyId": null
+    },
+    {
+      "id": "n036",
+      "name": {
+        "zh": "Ivon Wilson 公園與亨利湖",
+        "en": "Ivon Wilson Park"
+      },
+      "description": {
+        "zh": "蒂阿瑙近郊公園，結合林地、亨利湖與遠山，留意共用活動路徑。",
+        "en": "A park near Te Anau with trees, Lake Henry and views towards the Fiordland mountains. Share the recreation paths."
+      },
+      "region": {
+        "zh": "峽灣地區",
+        "en": "Fiordland"
+      },
+      "tags": [
+        "lake",
+        "forest"
+      ],
+      "walkMinutes": 45,
+      "walkBasis": {
+        "zh": "編輯估值，依公共短段／所選往返路線規劃，請查來源。",
+        "en": "Editorial allowance for the public short section / chosen return route. Check source."
+      },
+      "stayMinutes": 65,
+      "effort": "easy",
+      "lat": -45.4311771,
+      "lng": 167.7180661,
+      "coordinateBasis": "osm-build-lookup",
+      "coordinateSource": "https://www.openstreetmap.org/way/360961593",
+      "precision": "area",
+      "access": {
+        "zh": "蒂阿瑙近郊公園，結合林地、亨利湖與遠山，留意共用活動路徑。 請使用合法公共入口，並重查官方公告。",
+        "en": "A park near Te Anau with trees, Lake Henry and views towards the Fiordland mountains. Share the recreation paths. Use lawful public access and check official notices."
+      },
+      "sourceUrl": "https://www.fiordland.org.nz/things-to-do/walking-and-hiking/day-walks/day-walks-te-anau/",
+      "checkedAt": "2026-12-29",
+      "verification": "official-source",
+      "legacyId": null
+    },
+    {
+      "id": "n037",
+      "name": {
+        "zh": "Kepler 湖岸至 Brod Bay",
+        "en": "Kepler Track Control Gates Brod Bay"
+      },
+      "description": {
+        "zh": "從 Kepler 控水閘走到 Brod Bay 的湖岸林間段，不包含登上高山路段。",
+        "en": "The lakeshore section from the Kepler control gates to Brod Bay offers beech forest without climbing to the alpine tops."
+      },
+      "region": {
+        "zh": "峽灣地區",
+        "en": "Fiordland"
+      },
+      "tags": [
+        "lake",
+        "forest"
+      ],
+      "walkMinutes": 180,
+      "walkBasis": {
+        "zh": "編輯估值，依公共短段／所選往返路線規劃，請查來源。",
+        "en": "Editorial allowance for the public short section / chosen return route. Check source."
+      },
+      "stayMinutes": 200,
+      "effort": "moderate",
+      "lat": -45.4426647,
+      "lng": 167.6901384,
+      "coordinateBasis": "osm-build-lookup",
+      "coordinateSource": "https://www.openstreetmap.org/way/155022226",
+      "precision": "area",
+      "access": {
+        "zh": "從 Kepler 控水閘走到 Brod Bay 的湖岸林間段，不包含登上高山路段。 請使用合法公共入口，並重查官方公告。",
+        "en": "The lakeshore section from the Kepler control gates to Brod Bay offers beech forest without climbing to the alpine tops. Use lawful public access and check official notices."
+      },
+      "sourceUrl": "https://dxcprod.doc.govt.nz/globalassets/documents/parks-and-recreation/tracks-and-walks/fiordland/fiordland-day-walks.pdf",
+      "checkedAt": "2026-12-29",
+      "verification": "official-source",
+      "legacyId": null
+    },
+    {
+      "id": "n038",
+      "name": {
+        "zh": "馬納普里 Frasers 湖灘",
+        "en": "Frasers Beach Manapouri"
+      },
+      "description": {
+        "zh": "馬納普里公共湖畔步道與湖灘，可短停或延長往返散步。",
+        "en": "A public lakeshore walk at Manapouri with beach and mountain views. Choose a short stop or a longer return walk."
+      },
+      "region": {
+        "zh": "峽灣地區",
+        "en": "Fiordland"
+      },
+      "tags": [
+        "lake",
+        "mountain"
+      ],
+      "walkMinutes": 60,
+      "walkBasis": {
+        "zh": "來源標示 30 min；本表以所選往返路線預留時間。",
+        "en": "Source states 30 min. Allowance refers to the selected return route."
+      },
+      "stayMinutes": 80,
+      "effort": "easy",
+      "lat": -45.5599848,
+      "lng": 167.6167054,
+      "coordinateBasis": "osm-build-lookup",
+      "coordinateSource": "https://www.openstreetmap.org/way/84734574",
+      "precision": "area",
+      "access": {
+        "zh": "馬納普里公共湖畔步道與湖灘，可短停或延長往返散步。 請使用合法公共入口，並重查官方公告。",
+        "en": "A public lakeshore walk at Manapouri with beach and mountain views. Choose a short stop or a longer return walk. Use lawful public access and check official notices."
+      },
+      "sourceUrl": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/fiordland/places/fiordland-national-park/things-to-do/tracks/frasers-beach-track/",
+      "checkedAt": "2026-12-29",
+      "verification": "official-source",
+      "legacyId": null
+    },
+    {
+      "id": "n039",
+      "name": {
+        "zh": "莫諾威湖半島展望步道",
+        "en": "Lake Monowai Peninsula Lookout Track"
+      },
+      "description": {
+        "zh": "穿過山毛櫸林走向湖泊下游展望區，出發前先查偏遠道路狀況。",
+        "en": "A short beech-forest walk reaches a lookout over lower Lake Monowai. Check the remote access road before departure."
+      },
+      "region": {
+        "zh": "峽灣地區",
+        "en": "Fiordland"
+      },
+      "tags": [
+        "lake",
+        "forest"
+      ],
+      "walkMinutes": 30,
+      "walkBasis": {
+        "zh": "來源標示 30 min return；本表以所選往返路線預留時間。",
+        "en": "Source states 30 min return. Allowance refers to the selected return route."
+      },
+      "stayMinutes": 50,
+      "effort": "easy",
+      "lat": -45.81606115029103,
+      "lng": 167.5177680157191,
+      "coordinateBasis": "official-map-extent",
+      "coordinateSource": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/fiordland/places/fiordland-national-park/things-to-do/tracks/lake-monowai-peninsula-lookout-track/",
+      "precision": "area",
+      "access": {
+        "zh": "穿過山毛櫸林走向湖泊下游展望區，出發前先查偏遠道路狀況。 請使用合法公共入口，並重查官方公告。",
+        "en": "A short beech-forest walk reaches a lookout over lower Lake Monowai. Check the remote access road before departure. Use lawful public access and check official notices."
+      },
+      "sourceUrl": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/fiordland/places/fiordland-national-park/things-to-do/tracks/lake-monowai-peninsula-lookout-track/",
+      "checkedAt": "2026-12-29",
+      "verification": "official-source",
+      "legacyId": null
+    },
+    {
+      "id": "n040",
+      "name": {
+        "zh": "豪羅科湖展望步道",
+        "en": "Lake Hauroko Lookout Track"
+      },
+      "description": {
+        "zh": "從豪羅科湖岸陡上展望點，可看湖面與周邊山群，屬登山活動。",
+        "en": "A steep tramping route climbs above Lake Hauroko for views of the lake and surrounding ranges."
+      },
+      "region": {
+        "zh": "峽灣地區",
+        "en": "Fiordland"
+      },
+      "tags": [
+        "lake",
+        "mountain",
+        "forest"
+      ],
+      "walkMinutes": 180,
+      "walkBasis": {
+        "zh": "來源標示 3 hr return；本表以所選往返路線預留時間。",
+        "en": "Source states 3 hr return. Allowance refers to the selected return route."
+      },
+      "stayMinutes": 200,
+      "effort": "demanding",
+      "lat": -45.98559381466447,
+      "lng": 167.3689387415902,
+      "coordinateBasis": "official-map-extent",
+      "coordinateSource": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/fiordland/places/fiordland-national-park/things-to-do/tracks/lake-hauroko-lookout-track/",
+      "precision": "area",
+      "access": {
+        "zh": "從豪羅科湖岸陡上展望點，可看湖面與周邊山群，屬登山活動。 請使用合法公共入口，並重查官方公告。",
+        "en": "A steep tramping route climbs above Lake Hauroko for views of the lake and surrounding ranges. Use lawful public access and check official notices."
+      },
+      "sourceUrl": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/fiordland/places/fiordland-national-park/things-to-do/tracks/lake-hauroko-lookout-track/",
+      "checkedAt": "2026-12-29",
+      "verification": "official-source",
+      "legacyId": null
+    },
+    {
+      "id": "n041",
+      "name": {
+        "zh": "Nugget Point 岬角",
+        "en": "Nugget Point Tokata Walk"
+      },
+      "description": {
+        "zh": "沿短徑走向 Tokata 燈塔方向，欣賞離岸岩柱與曲折海岸。",
+        "en": "A short path towards Tokata lighthouse gives views of rocky offshore stacks and a rugged coastline."
+      },
+      "region": {
+        "zh": "卡特林斯",
+        "en": "Catlins"
+      },
+      "tags": [
+        "coast",
+        "wildlife",
+        "geology"
+      ],
+      "walkMinutes": 20,
+      "walkBasis": {
+        "zh": "來源標示 10 - 20 min return；本表以所選往返路線預留時間。",
+        "en": "Source states 10 - 20 min return. Allowance refers to the selected return route."
+      },
+      "stayMinutes": 40,
+      "effort": "easy",
+      "lat": -46.447394274444335,
+      "lng": 169.81658935407927,
+      "coordinateBasis": "official-map-extent",
+      "coordinateSource": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/otago/places/catlins-coastal-area/things-to-do/nugget-point-tokata-walks/",
+      "precision": "area",
+      "access": {
+        "zh": "沿短徑走向 Tokata 燈塔方向，欣賞離岸岩柱與曲折海岸。 請使用合法公共入口，並重查官方公告。",
+        "en": "A short path towards Tokata lighthouse gives views of rocky offshore stacks and a rugged coastline. Use lawful public access and check official notices."
+      },
+      "sourceUrl": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/otago/places/catlins-coastal-area/things-to-do/nugget-point-tokata-walks/",
+      "checkedAt": "2026-12-29",
+      "verification": "official-source",
+      "legacyId": null
+    },
+    {
+      "id": "n042",
+      "name": {
+        "zh": "普拉考努伊瀑布",
+        "en": "Purakaunui Falls Walk"
+      },
+      "description": {
+        "zh": "卡特林斯林間短徑通向層疊瀑布，適合途中安排短停。",
+        "en": "A short forest walk reaches a tiered waterfall, a compact stop in the Catlins."
+      },
+      "region": {
+        "zh": "卡特林斯",
+        "en": "Catlins"
+      },
+      "tags": [
+        "waterfall",
+        "forest"
+      ],
+      "walkMinutes": 20,
+      "walkBasis": {
+        "zh": "來源標示 20 min；本表以所選往返路線預留時間。",
+        "en": "Source states 20 min. Allowance refers to the selected return route."
+      },
+      "stayMinutes": 40,
+      "effort": "easy",
+      "lat": -46.51796023320746,
+      "lng": 169.56130378455782,
+      "coordinateBasis": "official-map-extent",
+      "coordinateSource": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/otago/places/catlins-coastal-area/things-to-do/purakaunui-falls-walk/",
+      "precision": "area",
+      "access": {
+        "zh": "卡特林斯林間短徑通向層疊瀑布，適合途中安排短停。 請使用合法公共入口，並重查官方公告。",
+        "en": "A short forest walk reaches a tiered waterfall, a compact stop in the Catlins. Use lawful public access and check official notices."
+      },
+      "sourceUrl": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/otago/places/catlins-coastal-area/things-to-do/purakaunui-falls-walk/",
+      "checkedAt": "2026-12-29",
+      "verification": "official-source",
+      "legacyId": null
+    },
+    {
+      "id": "n043",
+      "name": {
+        "zh": "麥克林瀑布",
+        "en": "McLean Falls Walk"
+      },
+      "description": {
+        "zh": "穿過森林與灌叢前往瀑布，階梯與濕滑路段請留意腳步。",
+        "en": "A forest and shrub-lined track reaches McLean Falls. Wet sections and steps need careful footing."
+      },
+      "region": {
+        "zh": "卡特林斯",
+        "en": "Catlins"
+      },
+      "tags": [
+        "waterfall",
+        "forest"
+      ],
+      "walkMinutes": 40,
+      "walkBasis": {
+        "zh": "來源標示 40 min return；本表以所選往返路線預留時間。",
+        "en": "Source states 40 min return. Allowance refers to the selected return route."
+      },
+      "stayMinutes": 60,
+      "effort": "easy",
+      "lat": -46.57178849246416,
+      "lng": 169.3497141218195,
+      "coordinateBasis": "official-map-extent",
+      "coordinateSource": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/otago/places/catlins-coastal-area/things-to-do/mclean-falls-walk/",
+      "precision": "area",
+      "access": {
+        "zh": "穿過森林與灌叢前往瀑布，階梯與濕滑路段請留意腳步。 請使用合法公共入口，並重查官方公告。",
+        "en": "A forest and shrub-lined track reaches McLean Falls. Wet sections and steps need careful footing. Use lawful public access and check official notices."
+      },
+      "sourceUrl": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/otago/places/catlins-coastal-area/things-to-do/mclean-falls-walk/",
+      "checkedAt": "2026-12-29",
+      "verification": "official-source",
+      "legacyId": null
+    },
+    {
+      "id": "n044",
+      "name": {
+        "zh": "Curio Bay 化石森林海岸",
+        "en": "Curio Bay"
+      },
+      "description": {
+        "zh": "從展望區觀察 Curio Bay 化石森林海岸，依潮汐及野生動物保護規範行動。",
+        "en": "A viewing area overlooks the petrified forest coast at Curio Bay. Tides and wildlife protection affect access."
+      },
+      "region": {
+        "zh": "卡特林斯",
+        "en": "Catlins"
+      },
+      "tags": [
+        "coast",
+        "geology",
+        "wildlife"
+      ],
+      "walkMinutes": 10,
+      "walkBasis": {
+        "zh": "來源標示 10 min return；本表以所選往返路線預留時間。",
+        "en": "Source states 10 min return. Allowance refers to the selected return route."
+      },
+      "stayMinutes": 30,
+      "effort": "easy",
+      "lat": -46.66196790503389,
+      "lng": 169.0973257740056,
+      "coordinateBasis": "official-map-extent",
+      "coordinateSource": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/southland/places/curio-bay-porpoise-bay/things-to-do/petrified-forest-walk/",
+      "precision": "area",
+      "access": {
+        "zh": "從展望區觀察 Curio Bay 化石森林海岸，依潮汐及野生動物保護規範行動。 請使用合法公共入口，並重查官方公告。",
+        "en": "A viewing area overlooks the petrified forest coast at Curio Bay. Tides and wildlife protection affect access. Use lawful public access and check official notices."
+      },
+      "sourceUrl": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/southland/places/curio-bay-porpoise-bay/things-to-do/petrified-forest-walk/",
+      "checkedAt": "2026-12-29",
+      "verification": "official-source",
+      "legacyId": null
+    },
+    {
+      "id": "n045",
+      "name": {
+        "zh": "Waipapa 岬角",
+        "en": "Waipapa Point"
+      },
+      "description": {
+        "zh": "燈塔附近的海岸展望點，可看南大洋景象，避開正在休息的海洋哺乳類。",
+        "en": "A coastal viewpoint near a lighthouse offers open Southern Ocean scenery. Keep clear of resting marine mammals."
+      },
+      "region": {
+        "zh": "卡特林斯",
+        "en": "Catlins"
+      },
+      "tags": [
+        "coast",
+        "wildlife"
+      ],
+      "walkMinutes": 30,
+      "walkBasis": {
+        "zh": "編輯預留 30 分鐘；來源時間欄位標示不明，出發前確認。",
+        "en": "Editorial 30-minute allowance. Source time field is ambiguous; verify before departure."
+      },
+      "stayMinutes": 50,
+      "effort": "easy",
+      "lat": -46.65853602640893,
+      "lng": 168.84605287738145,
+      "coordinateBasis": "official-map-extent",
+      "coordinateSource": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/otago/places/catlins-coastal-area/things-to-do/waipapa-point-coastal-walk/",
+      "precision": "area",
+      "access": {
+        "zh": "燈塔附近的海岸展望點，可看南大洋景象，避開正在休息的海洋哺乳類。 請使用合法公共入口，並重查官方公告。",
+        "en": "A coastal viewpoint near a lighthouse offers open Southern Ocean scenery. Keep clear of resting marine mammals. Use lawful public access and check official notices."
+      },
+      "sourceUrl": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/otago/places/catlins-coastal-area/things-to-do/waipapa-point-coastal-walk/",
+      "checkedAt": "2026-12-29",
+      "verification": "official-source",
+      "legacyId": null
+    },
+    {
+      "id": "n046",
+      "name": {
+        "zh": "隧道海灘步道",
+        "en": "Tunnel Beach Track"
+      },
+      "description": {
+        "zh": "沿明顯下坡走向海蝕崖與歷史隧道，回程需要爬坡，海灘受潮汐影響。",
+        "en": "A steep return walk descends to coastal cliffs and a historic tunnel leading towards a small beach."
+      },
+      "region": {
+        "zh": "但尼丁",
+        "en": "Dunedin"
+      },
+      "tags": [
+        "coast",
+        "geology"
+      ],
+      "walkMinutes": 60,
+      "walkBasis": {
+        "zh": "來源標示 1 hr return；本表以所選往返路線預留時間。",
+        "en": "Source states 1 hr return. Allowance refers to the selected return route."
+      },
+      "stayMinutes": 80,
+      "effort": "moderate",
+      "lat": -45.92107044487396,
+      "lng": 170.45374490496357,
+      "coordinateBasis": "official-map-extent",
+      "coordinateSource": "https://www.doc.govt.nz/tunnelbeach",
+      "precision": "area",
+      "access": {
+        "zh": "沿明顯下坡走向海蝕崖與歷史隧道，回程需要爬坡，海灘受潮汐影響。 請使用合法公共入口，並重查官方公告。",
+        "en": "A steep return walk descends to coastal cliffs and a historic tunnel leading towards a small beach. Use lawful public access and check official notices."
+      },
+      "sourceUrl": "https://www.doc.govt.nz/tunnelbeach",
+      "checkedAt": "2026-12-29",
+      "verification": "official-source",
+      "legacyId": null
+    },
+    {
+      "id": "n047",
+      "name": {
+        "zh": "Sandfly 灣步道",
+        "en": "Sandfly Bay Track"
+      },
+      "description": {
+        "zh": "越過沙丘前往奧塔哥半島海灣，回程軟沙爬坡比下行費力。",
+        "en": "A route over dunes reaches a wild bay on the Otago Peninsula. Soft sand makes the uphill return harder."
+      },
+      "region": {
+        "zh": "但尼丁",
+        "en": "Dunedin"
+      },
+      "tags": [
+        "coast",
+        "wildlife"
+      ],
+      "walkMinutes": 60,
+      "walkBasis": {
+        "zh": "來源標示 15 min (one way)；本表以所選往返路線預留時間。",
+        "en": "Source states 15 min (one way). Allowance refers to the selected return route."
+      },
+      "stayMinutes": 80,
+      "effort": "moderate",
+      "lat": -45.893934285184685,
+      "lng": 170.63932582739565,
+      "coordinateBasis": "official-map-extent",
+      "coordinateSource": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/otago/places/otago-peninsula-area/things-to-do/sandfly-bay-track",
+      "precision": "area",
+      "access": {
+        "zh": "越過沙丘前往奧塔哥半島海灣，回程軟沙爬坡比下行費力。 請使用合法公共入口，並重查官方公告。",
+        "en": "A route over dunes reaches a wild bay on the Otago Peninsula. Soft sand makes the uphill return harder. Use lawful public access and check official notices."
+      },
+      "sourceUrl": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/otago/places/otago-peninsula-area/things-to-do/sandfly-bay-track",
+      "checkedAt": "2026-12-29",
+      "verification": "official-source",
+      "legacyId": null
+    },
+    {
+      "id": "n048",
+      "name": {
+        "zh": "Sandymount 海岸步道",
+        "en": "Sandymount Track"
+      },
+      "description": {
+        "zh": "奧塔哥半島的短程海景步道，依現行標記避開封閉崖岸路段。",
+        "en": "A short walk on the Otago Peninsula gives broad coastal views. Follow current routes around closed cliff sections."
+      },
+      "region": {
+        "zh": "但尼丁",
+        "en": "Dunedin"
+      },
+      "tags": [
+        "coast",
+        "mountain"
+      ],
+      "walkMinutes": 30,
+      "walkBasis": {
+        "zh": "來源標示 30 min return；本表以所選往返路線預留時間。",
+        "en": "Source states 30 min return. Allowance refers to the selected return route."
+      },
+      "stayMinutes": 50,
+      "effort": "easy",
+      "lat": -45.890671462333735,
+      "lng": 170.67807705715862,
+      "coordinateBasis": "official-map-extent",
+      "coordinateSource": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/otago/places/otago-peninsula-area/things-to-do/sandymount-track/",
+      "precision": "area",
+      "access": {
+        "zh": "奧塔哥半島的短程海景步道，依現行標記避開封閉崖岸路段。 請使用合法公共入口，並重查官方公告。",
+        "en": "A short walk on the Otago Peninsula gives broad coastal views. Follow current routes around closed cliff sections. Use lawful public access and check official notices."
+      },
+      "sourceUrl": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/otago/places/otago-peninsula-area/things-to-do/sandymount-track/",
+      "checkedAt": "2026-12-29",
+      "verification": "official-source",
+      "legacyId": null
+    },
+    {
+      "id": "n049",
+      "name": {
+        "zh": "威爾基湖步道",
+        "en": "Lake Wilkie Track"
+      },
+      "description": {
+        "zh": "Tautuku 附近的雨林短徑通向小湖展望點。",
+        "en": "A short rainforest track reaches viewpoints over a small lake near Tautuku."
+      },
+      "region": {
+        "zh": "卡特林斯",
+        "en": "Catlins"
+      },
+      "tags": [
+        "lake",
+        "forest"
+      ],
+      "walkMinutes": 30,
+      "walkBasis": {
+        "zh": "編輯估值，依公共短段／所選往返路線規劃，請查來源。",
+        "en": "Editorial allowance for the public short section / chosen return route. Check source."
+      },
+      "stayMinutes": 50,
+      "effort": "easy",
+      "lat": -46.5802108,
+      "lng": 169.4391533,
+      "coordinateBasis": "osm-build-lookup",
+      "coordinateSource": "https://www.openstreetmap.org/way/90673437",
+      "precision": "area",
+      "access": {
+        "zh": "Tautuku 附近的雨林短徑通向小湖展望點。 請使用合法公共入口，並重查官方公告。",
+        "en": "A short rainforest track reaches viewpoints over a small lake near Tautuku. Use lawful public access and check official notices."
+      },
+      "sourceUrl": "https://www.catlins.org.nz/plan/captivating-activities/scenic-highlights/other-places/lake-wilkie/",
+      "checkedAt": "2026-12-29",
+      "verification": "official-source",
+      "legacyId": null
+    },
+    {
+      "id": "n050",
+      "name": {
+        "zh": "Matai 瀑布步道",
+        "en": "Matai Falls Walk"
+      },
+      "description": {
+        "zh": "沿卡特林斯林間路線走向 Matai 瀑布，附近另有 Horseshoe 瀑布支線。",
+        "en": "A forest route in the Catlins reaches Matai Falls, with a nearby branch towards Horseshoe Falls."
+      },
+      "region": {
+        "zh": "卡特林斯",
+        "en": "Catlins"
+      },
+      "tags": [
+        "waterfall",
+        "forest"
+      ],
+      "walkMinutes": 40,
+      "walkBasis": {
+        "zh": "來源標示 40 min；本表以所選往返路線預留時間。",
+        "en": "Source states 40 min. Allowance refers to the selected return route."
+      },
+      "stayMinutes": 60,
+      "effort": "easy",
+      "lat": -46.50480880157374,
+      "lng": 169.48708335582404,
+      "coordinateBasis": "official-map-extent",
+      "coordinateSource": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/otago/places/catlins-coastal-area/things-to-do/matai-falls-walk/",
+      "precision": "area",
+      "access": {
+        "zh": "沿卡特林斯林間路線走向 Matai 瀑布，附近另有 Horseshoe 瀑布支線。 請使用合法公共入口，並重查官方公告。",
+        "en": "A forest route in the Catlins reaches Matai Falls, with a nearby branch towards Horseshoe Falls. Use lawful public access and check official notices."
+      },
+      "sourceUrl": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/otago/places/catlins-coastal-area/things-to-do/matai-falls-walk/",
+      "checkedAt": "2026-12-29",
+      "verification": "official-source",
+      "legacyId": null
+    },
+    {
+      "id": "n051",
+      "name": {
+        "zh": "大教堂海蝕洞",
+        "en": "Cathedral Caves"
+      },
+      "description": {
+        "zh": "穿過林地與海灘前往大型海蝕洞；須先查官方開放日、潮汐窗口及門票規範。",
+        "en": "A forest and beach approach reaches large sea caves. Entry depends on published tides, operating days and admission rules."
+      },
+      "region": {
+        "zh": "卡特林斯",
+        "en": "Catlins"
+      },
+      "tags": [
+        "coast",
+        "geology"
+      ],
+      "walkMinutes": 60,
+      "walkBasis": {
+        "zh": "編輯估值，依公共短段／所選往返路線規劃，請查來源。",
+        "en": "Editorial allowance for the public short section / chosen return route. Check source."
+      },
+      "stayMinutes": 80,
+      "effort": "moderate",
+      "lat": -46.6081079,
+      "lng": 169.3818563,
+      "coordinateBasis": "osm-build-lookup",
+      "coordinateSource": "https://www.openstreetmap.org/node/268730372",
+      "precision": "area",
+      "access": {
+        "zh": "穿過林地與海灘前往大型海蝕洞；須先查官方開放日、潮汐窗口及門票規範。 請使用合法公共入口，並重查官方公告。",
+        "en": "A forest and beach approach reaches large sea caves. Entry depends on published tides, operating days and admission rules. Use lawful public access and check official notices."
+      },
+      "sourceUrl": "https://www.cathedralcaves.co.nz/faq",
+      "checkedAt": "2026-12-29",
+      "verification": "official-source",
+      "legacyId": null
+    },
+    {
+      "id": "n052",
+      "name": {
+        "zh": "Slope Point 岬角",
+        "en": "Slope Point"
+      },
+      "description": {
+        "zh": "穿過牧地前往南島本島最南端岬角，季節性牧場封閉可能限制進入。",
+        "en": "A farmland path reaches the southernmost point of the South Island mainland. Seasonal farm closures can restrict access."
+      },
+      "region": {
+        "zh": "卡特林斯",
+        "en": "Catlins"
+      },
+      "tags": [
+        "coast"
+      ],
+      "walkMinutes": 40,
+      "walkBasis": {
+        "zh": "編輯估值，依公共短段／所選往返路線規劃，請查來源。",
+        "en": "Editorial allowance for the public short section / chosen return route. Check source."
+      },
+      "stayMinutes": 60,
+      "effort": "easy",
+      "lat": -46.6742895,
+      "lng": 169.0016008,
+      "coordinateBasis": "osm-build-lookup",
+      "coordinateSource": "https://www.openstreetmap.org/node/268894520",
+      "precision": "area",
+      "access": {
+        "zh": "穿過牧地前往南島本島最南端岬角，季節性牧場封閉可能限制進入。 請使用合法公共入口，並重查官方公告。",
+        "en": "A farmland path reaches the southernmost point of the South Island mainland. Seasonal farm closures can restrict access. Use lawful public access and check official notices."
+      },
+      "sourceUrl": "https://www.catlins.org.nz/plan/captivating-activities/scenic-highlights/slope-point/",
+      "checkedAt": "2026-12-29",
+      "verification": "official-source",
+      "legacyId": null
+    }
+  ]
+}

@@ -314,10 +314,10 @@
   });
   async function start() {
     try {
-      const urls = ['../data/attractions.json', '../data/foods.json', '../data/itinerary-template.json', '../data/areas.json'];
-      const [attractions, foods, original, areaData] = await Promise.all(urls.map(async url => { const response = await fetch(url); if (!response.ok) throw new Error('HTTP ' + response.status); return response.json(); }));
+      const urls = ['../data/attractions.json', '../data/foods.json', '../data/itinerary-template.json', '../data/areas.json','../data/nature.json'];
+      const [attractions, foods, original, areaData, natureData] = await Promise.all(urls.map(async url => { const response = await fetch(url); if (!response.ok) throw new Error('HTTP ' + response.status); return response.json(); }));
       areaById = new Map(areaData.areas.map(area => [area.id, area]));
-      catalog = [...attractions.items, ...foods.items]; byId = new Map(catalog.map(place => [place.id, place])); template = validate(original);
+      catalog = [...attractions.items, ...foods.items, ...natureData.items.filter(p=>!attractions.items.some(a=>a.id===p.id)).map(p=>({id:p.id,type:'attraction',name:p.name.zh,englishName:p.name.en,description:p.description.zh,region:p.region.en,areaId:'',stay:p.walkMinutes+' 分鐘',access:p.access.zh,sourceUrl:p.sourceUrl,mapUrl:'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(p.name.en+' New Zealand')}))]; byId = new Map(catalog.map(place => [place.id, place])); template = validate(original);
       let saved = null;
       try { saved = localStorage.getItem(STORAGE_KEY); lastSavedValue = saved; } catch { storageAvailable = false; }
       if (saved) {

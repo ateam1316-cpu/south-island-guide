@@ -1,44 +1,46 @@
-# 南島慢旅行
+# South Island, Slowly · 南島慢旅行
 
-公開的南島景點、美食與自駕範例，使用靜態 HTML / CSS / JavaScript 及 JSON。
+[正式網站](https://ateam1316-cpu.github.io/south-island-guide/) · [English](https://ateam1316-cpu.github.io/south-island-guide/en/) · [探索地圖](https://ateam1316-cpu.github.io/south-island-guide/explore/) · [新版行程](https://ateam1316-cpu.github.io/south-island-guide/plan/)
 
-- [網站首頁](https://ateam1316-cpu.github.io/south-island-guide/)
-- [景點圖鑑](https://ateam1316-cpu.github.io/south-island-guide/attractions/)
-- [美食指南](https://ateam1316-cpu.github.io/south-island-guide/food/)
-- [景點美食互動地圖](https://ateam1316-cpu.github.io/south-island-guide/map/)
-- [16 天範例行程](https://ateam1316-cpu.github.io/south-island-guide/itinerary/)
-- [互動行程編輯器](https://ateam1316-cpu.github.io/south-island-guide/planner/)
+## 本版範圍
 
-## 資料
+100 個自然景點，中英文介紹及獨立可索引頁面。48 筆來自原指南的自然景點，新增 52 筆。原有 62 筆景點、70 筆美食、16 天範例及舊版編輯器保留。英文飲食頁提供原店名、地址、預算及官方菜單，完整原中文飲食筆記另有連結。
 
-`data/attractions.json` 收錄 62 處景點；`data/foods.json` 收錄 70 筆飲食選擇。每筆都有穩定 ID、地區、介紹、來源和地圖連結。`data/itinerary-template.json` 是可編輯的 16 天公開範例，以 `catalogId` 連結景點或美食。`data/itinerary-guide.json` 保留每日詳細建議。
+- 探索地圖依風景、步行預留上限及地區篩選。可選城鎮基地或在地圖點選住宿參考點，按直線距離篩選與排序。同圖可加入原指南美食。
+- 最多比較 3 處景點的景觀、步行、總停留、體力和距離。手機用比較卡呈現。
+- 新版編輯器支援拖曳、上下移動、跨天搬移、日期、時間、備註、自訂介紹、當天順序示意、列印與 JSON 匯入匯出。沿用 south-island-plan-v1，原資料不自動覆蓋。
+- 地圖線段只示意順序。住宿城鎮點為概略中心。景點座標是景區或路線參考，不是已確認停車入口。
+- 訪客同意後才載入免費 GA4。未啟用廣告個人化，不傳送行程、住宿自選座標、日期、搜尋文字、備註或表單內容。
 
-`data/areas.json` 將景點與美食對應到 13 個共用旅遊地區，包含地區特色、時間抓法、精選名單與可帶入行程的組合。地區分類與精選屬編輯建議，不是新的營業或價格查核。飲食預算分組依原估值上限，原價目及 M／B 依據保留。
+## 資料與查核
 
-## 更新景點與美食頁面
+`data/nature.json` 保存中英文名稱、獨立撰寫的摘要、景觀分類、時間預留、座標精度、來源網址與日期。原指南資料保留 2026-12-11 的查核日期。新增 52 筆查閱 DOC、地方旅遊組織及營運者網頁，日期為 2026-12-29。時間與體力為編輯規劃值，不表示即時開放或安全認證，沒有保證免門票、免停車費、無障礙或可涉水。
 
-修改公開 JSON 後，執行 `python scripts/build-catalog.py` 重建兩頁；不需要私人 PDF。`data/catalog-notes.json` 保存原指南補充說明。頁面預設顯示精選，搜尋及條件篩選涵蓋完整資料，網址可使用 `?area=cook` 等地區參數，搭配穩定的景點／美食錨點。
+`walkMinutes` 是所述往返／環線路線的規劃值，不是單程。`walkBasis` 保留原時間欄位的含義或待確認狀態。`stayMinutes` 另加編輯停留預算，仍不含開車。DOC 地圖範圍中心以 NZTM2000 轉 WGS84。原 OSM 資料與新增建置時結果都列明來源。Tōtaranui 已選 Abel Tasman 的海灘，不是同名的 Queen Charlotte Sound。
 
-## 共用互動地圖
+## 修改與驗證
 
-地圖將 62 處景點與 70 筆飲食選擇放在同一畫面，可按 13 個地區、類型及關鍵字篩選。相近或相同位置會合併成數字標記；點選可查看名單與完整介紹，再加入既有行程。網址支援 `map/?area=cook` 或 `map/?place=f16`。
+修改資料、`assets/nature.js`、`assets/nature.css` 或 `assets/analytics.js` 後執行 `python3 scripts/build-demo.py`。建置只需 Python 標準庫，不會呼叫付費 API 或地址查詢服務。生成頁面需一起提交。`data/page-updates.json` 依內容雜湊保留各頁實際更新日，沒有變更的重建不會刷新日期。
 
-`data/map-points.json` 是輕量的位置資料庫，以 `catalogId` 連結原介紹；`data/map-location-selections.json` 保存逐筆審閱的 OpenStreetMap 參考 ID 或公開地址結果。景區、步道路段、餐車停靠道路及僅核對地址的標記都有精度與提醒，不將範圍中心誤稱為停車入口。
+執行 `python3 tests_demo.py` 驗證資料、來源、座標、內部連結及 SEO。瀏覽器測試使用 Playwright，設定 `SOUTH_CHROMIUM` 指向現有 Chromium 後執行 `python3 tests_browser.py`。測試攔截所有外部圖磚和 GA4 請求，不污染正式統計。GitHub Pages 繼續發布 main 根目錄，不需後端資料庫或付費方案。
 
-位置資料只在建置時取得並快取，瀏覽網站不會呼叫地址查詢服務。底圖使用 OpenStreetMap 標準圖磚，依使用者當下視窗載入，保留可見歸屬與瀏覽器快取；不預抓離線圖磚。底圖暫時無法連線時，位置名單、介紹與加入行程仍可使用。沒有 API 金鑰、付費地圖方案、登入或使用者定位要求。
+## GA4
 
-Leaflet 1.9.4 已隨站台保存，授權見 `assets/vendor/leaflet/LICENSE`。OSM 衍生位置資料依 ODbL-1.0 提供，見 `data/MAP-LICENSE.md`。更新已審閱位置後執行 `python scripts/build-map-points.py`；更新導覽與靜態檔版本可執行 `python scripts/update-map-navigation.py`。
+沿用已授權的免費 GA4 資源，測量 ID G-L0PZSQJP5N。以網頁路徑 `/south-island-guide/` 篩選本網站。Cookie 前綴 `south_island` 與同源其他網站區分。訪客可從頁尾撤回，分析 Cookie 最長 180 天。以當月回訪使用者除以當月使用者總數計算回訪率，只涵蓋同意且沒有封鎖分析的瀏覽器。
 
-## 編輯與保存
+| 事件 | 用途 | 可傳送參數 |
+| --- | --- | --- |
+| place_select | 從名單、地圖或獨立景點頁查看內容 | place_id、interaction |
+| map_interaction | 拖曳、縮放、查看群集、結果範圍、選住宿點及行程順序圖 | interaction |
+| itinerary_add | 成功加入且儲存到某一天 | place_id |
+| itinerary_reorder | 拖曳或上下按鈕調整順序 | interaction |
+| compare_select | 加入或移除比較清單 | place_id |
+| filter_change | 改變固定選項篩選條件 | interaction |
 
-個人行程只存在使用者瀏覽器的 localStorage。沒有登入、伺服器資料庫、追蹤程式或自動上傳；換瀏覽器前請匯出 JSON。匯入會驗證格式和資料庫 ID。個人時間、日期、備註及介紹修改只影響本機行程副本，不改動公開資料庫。
+GA4 已登錄 South Island place ID（place_id）及 Interaction type（interaction）事件維度。可在探索報表按景點 ID 及事件名稱分析，或從網頁路徑篩選 /south-island-guide/，以當月回訪使用者及使用者總數檢查回訪。
 
-## 本機預覽
+只傳固定事件、固定操作名稱與資料庫 ID，沒有使用者輸入文字。拒絕分析不影響網站功能。地圖仍會向 OSM 要求當前視窗圖磚，網站也有代管連線紀錄。
 
-以任一靜態 HTTP 伺服器啟動此目錄，例如 `python -m http.server 3000`，開啟 `http://localhost:3000/`。互動編輯器需要 HTTP(S) 以讀取 JSON。
+## 授權與備註
 
-## 發布
-
-GitHub Pages 使用 `main` 分支根目錄。無需建置、API 金鑰或付費服務。公開資料不含姓名、私人訂位、實際旅遊日期或原始 PDF。
-
-資料取自原旅遊指南，查核時間為 2026 年 12 月。價格、路況與營業時間需出發前重查。照片沿用原文件的 Wikimedia Commons 素材；作者、原圖與授權見 `data/photos.json` 及各頁照片說明。照片經縮放與壓縮，保留原有授權。
+Leaflet 1.9.4 授權保留於 `assets/vendor/leaflet/LICENSE`。OSM 衍生位置資料依 ODbL-1.0，見 `data/MAP-LICENSE.md`。照片來源、作者、授權見 `data/photos.json`。新增 52 處沒有使用未授權照片。無自動更新景點營運資訊或即時導航服務。

@@ -1,0 +1,36 @@
+name: Nature demo checks
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'assets/nature.*'
+      - 'assets/analytics.js'
+      - 'data/nature.json'
+      - 'scripts/build-demo.py'
+      - 'tests_*.py'
+      - '.github/workflows/demo-tests.yml'
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Rebuild and check static content
+        run: |
+          python scripts/build-demo.py
+          python tests_demo.py
+          git diff --exit-code
+          node --check assets/nature.js
+          node --check assets/analytics.js
+      - name: Install test browser
+        run: |
+          pip install playwright
+          python -m playwright install --with-deps chromium
+      - name: Check mobile and desktop flows without external analytics
+        run: python tests_browser.py

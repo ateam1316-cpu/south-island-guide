@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ateam1316-cpu.github.io/south-island-guide/sitemap.xml
