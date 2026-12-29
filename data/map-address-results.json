@@ -1,0 +1,868 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap contributors / Nominatim",
+  "sourceUrl": "https://www.openstreetmap.org/copyright",
+  "license": "ODbL-1.0",
+  "results": {
+    "a14": {
+      "query": "White Horse Hill Car Park, Aoraki Mount Cook, New Zealand",
+      "checkedAt": "2026-12-29T12:16:32.124350+00:00",
+      "items": [
+        {
+          "osm_type": "way",
+          "osm_id": 1018710655,
+          "lat": "-43.7196793",
+          "lon": "170.0930687",
+          "category": "amenity",
+          "type": "parking",
+          "name": "White Horse Hill Car Park",
+          "display_name": "White Horse Hill Car Park, Hooker Valley Road, Aoraki / Mount Cook, Mackenzie District, Canterbury, 7946, New Zealand / Aotearoa",
+          "address": {
+            "amenity": "White Horse Hill Car Park",
+            "road": "Hooker Valley Road",
+            "village": "Aoraki / Mount Cook",
+            "county": "Mackenzie District",
+            "state": "Canterbury",
+            "ISO3166-2-lvl4": "NZ-CAN",
+            "postcode": "7946",
+            "country": "New Zealand / Aotearoa",
+            "country_code": "nz"
+          },
+          "boundingbox": [
+            "-43.7203578",
+            "-43.7190246",
+            "170.0917972",
+            "170.0939761"
+          ]
+        }
+      ]
+    },
+    "a16": {
+      "query": "Blue Lakes Car Park, Tasman Valley Road, New Zealand",
+      "checkedAt": "2026-12-29T12:16:33.611079+00:00",
+      "items": []
+    },
+    "a21": {
+      "query": "Church of the Good Shepherd, Lake Tekapo, New Zealand",
+      "checkedAt": "2026-12-29T12:16:35.377205+00:00",
+      "items": [
+        {
+          "osm_type": "way",
+          "osm_id": 88254064,
+          "lat": "-44.0033467",
+          "lon": "170.4824679",
+          "category": "amenity",
+          "type": "place_of_worship",
+          "name": "Church of the Good Shepherd",
+          "display_name": "Church of the Good Shepherd, Pioneer Drive, Lake Tekapo, Mackenzie District, Canterbury, New Zealand / Aotearoa",
+          "address": {
+            "amenity": "Church of the Good Shepherd",
+            "road": "Pioneer Drive",
+            "village": "Lake Tekapo",
+            "county": "Mackenzie District",
+            "state": "Canterbury",
+            "ISO3166-2-lvl4": "NZ-CAN",
+            "country": "New Zealand / Aotearoa",
+            "country_code": "nz"
+          },
+          "boundingbox": [
+            "-44.0033984",
+            "-44.0032950",
+            "170.4824120",
+            "170.4825237"
+          ]
+        }
+      ]
+    },
+    "a25": {
+      "query": "Lake Tekapo Regional Park, New Zealand",
+      "checkedAt": "2026-12-29T12:16:37.165975+00:00",
+      "items": []
+    },
+    "a27": {
+      "query": "Tekapo Springs, Lake Tekapo, New Zealand",
+      "checkedAt": "2026-12-29T12:16:38.914727+00:00",
+      "items": [
+        {
+          "osm_type": "way",
+          "osm_id": 890896582,
+          "lat": "-43.9947298",
+          "lon": "170.4611780",
+          "category": "tourism",
+          "type": "theme_park",
+          "name": "Tekapo Springs",
+          "display_name": "Tekapo Springs, Lakeside Drive, Station Bay, Lake Tekapo, Mackenzie District, Canterbury, 7945, New Zealand / Aotearoa",
+          "address": {
+            "tourism": "Tekapo Springs",
+            "road": "Lakeside Drive",
+            "neighbourhood": "Station Bay",
+            "village": "Lake Tekapo",
+            "county": "Mackenzie District",
+            "state": "Canterbury",
+            "ISO3166-2-lvl4": "NZ-CAN",
+            "postcode": "7945",
+            "country": "New Zealand / Aotearoa",
+            "country_code": "nz"
+          },
+          "boundingbox": [
+            "-43.9955080",
+            "-43.9939725",
+            "170.4599299",
+            "170.4626611"
+          ]
+        }
+      ]
+    },
+    "a28": {
+      "query": "Dark Sky Project, Lake Tekapo, New Zealand",
+      "checkedAt": "2026-12-29T12:16:40.378790+00:00",
+      "items": [
+        {
+          "osm_type": "way",
+          "osm_id": 704234049,
+          "lat": "-44.0034018",
+          "lon": "170.4774533",
+          "category": "amenity",
+          "type": "planetarium",
+          "name": "Dark Sky Project",
+          "display_name": "Dark Sky Project, 1, Motuariki Lane, Lake Tekapo, Mackenzie District, Canterbury, 7999, New Zealand / Aotearoa",
+          "address": {
+            "amenity": "Dark Sky Project",
+            "house_number": "1",
+            "road": "Motuariki Lane",
+            "village": "Lake Tekapo",
+            "county": "Mackenzie District",
+            "state": "Canterbury",
+            "ISO3166-2-lvl4": "NZ-CAN",
+            "postcode": "7999",
+            "country": "New Zealand / Aotearoa",
+            "country_code": "nz"
+          },
+          "boundingbox": [
+            "-44.0036515",
+            "-44.0031226",
+            "170.4770684",
+            "170.4777127"
+          ]
+        }
+      ]
+    },
+    "a29": {
+      "query": "Frankton Beach, Queenstown, New Zealand",
+      "checkedAt": "2026-12-29T12:16:42.261863+00:00",
+      "items": [
+        {
+          "osm_type": "way",
+          "osm_id": 591942727,
+          "lat": "-45.0179649",
+          "lon": "168.7264269",
+          "category": "highway",
+          "type": "living_street",
+          "name": "Frankton Beach Access",
+          "display_name": "Frankton Beach Access, Frankton, Queenstown-Lakes District, Otago, 9349, New Zealand / Aotearoa",
+          "address": {
+            "road": "Frankton Beach Access",
+            "suburb": "Frankton",
+            "county": "Queenstown-Lakes District",
+            "state": "Otago",
+            "ISO3166-2-lvl4": "NZ-OTA",
+            "postcode": "9349",
+            "country": "New Zealand / Aotearoa",
+            "country_code": "nz"
+          },
+          "boundingbox": [
+            "-45.0180905",
+            "-45.0177385",
+            "168.7256465",
+            "168.7271976"
+          ]
+        },
+        {
+          "osm_type": "way",
+          "osm_id": 667024947,
+          "lat": "-45.0212700",
+          "lon": "168.7300375",
+          "category": "leisure",
+          "type": "playground",
+          "name": "Frankton Beach Playground",
+          "display_name": "Frankton Beach Playground, Frankton Track, Remarkables Park, Frankton, Queenstown-Lakes District, Otago, 9349, New Zealand / Aotearoa",
+          "address": {
+            "leisure": "Frankton Beach Playground",
+            "road": "Frankton Track",
+            "quarter": "Remarkables Park",
+            "suburb": "Frankton",
+            "county": "Queenstown-Lakes District",
+            "state": "Otago",
+            "ISO3166-2-lvl4": "NZ-OTA",
+            "postcode": "9349",
+            "country": "New Zealand / Aotearoa",
+            "country_code": "nz"
+          },
+          "boundingbox": [
+            "-45.0213641",
+            "-45.0211758",
+            "168.7299265",
+            "168.7301485"
+          ]
+        },
+        {
+          "osm_type": "way",
+          "osm_id": 667024948,
+          "lat": "-45.0194392",
+          "lon": "168.7279800",
+          "category": "building",
+          "type": "yes",
+          "name": "Frankton Beach Wastewater Pump Station",
+          "display_name": "Frankton Beach Wastewater Pump Station, Frankton Track, Remarkables Park, Frankton, Queenstown-Lakes District, Otago, 9349, New Zealand / Aotearoa",
+          "address": {
+            "building": "Frankton Beach Wastewater Pump Station",
+            "road": "Frankton Track",
+            "quarter": "Remarkables Park",
+            "suburb": "Frankton",
+            "county": "Queenstown-Lakes District",
+            "state": "Otago",
+            "ISO3166-2-lvl4": "NZ-OTA",
+            "postcode": "9349",
+            "country": "New Zealand / Aotearoa",
+            "country_code": "nz"
+          },
+          "boundingbox": [
+            "-45.0194865",
+            "-45.0193920",
+            "168.7279167",
+            "168.7280433"
+          ]
+        }
+      ]
+    },
+    "a32": {
+      "query": "Tucker Beach Trail, Queenstown, New Zealand",
+      "checkedAt": "2026-12-29T12:16:43.688280+00:00",
+      "items": [
+        {
+          "osm_type": "way",
+          "osm_id": 1376046830,
+          "lat": "-44.9915549",
+          "lon": "168.7240133",
+          "category": "highway",
+          "type": "cycleway",
+          "name": "Tucker Beach Trail",
+          "display_name": "Tucker Beach Trail, Queenstown-Lakes District, Otago, 9349, New Zealand / Aotearoa",
+          "address": {
+            "road": "Tucker Beach Trail",
+            "county": "Queenstown-Lakes District",
+            "state": "Otago",
+            "ISO3166-2-lvl4": "NZ-OTA",
+            "postcode": "9349",
+            "country": "New Zealand / Aotearoa",
+            "country_code": "nz"
+          },
+          "boundingbox": [
+            "-44.9924581",
+            "-44.9910029",
+            "168.7204215",
+            "168.7274111"
+          ]
+        },
+        {
+          "osm_type": "way",
+          "osm_id": 983566908,
+          "lat": "-44.9880974",
+          "lon": "168.7528750",
+          "category": "highway",
+          "type": "cycleway",
+          "name": "Tucker Beach Trail",
+          "display_name": "Tucker Beach Trail, Quail Rise, Queenstown-Lakes District, Otago, 9349, New Zealand / Aotearoa",
+          "address": {
+            "road": "Tucker Beach Trail",
+            "quarter": "Quail Rise",
+            "county": "Queenstown-Lakes District",
+            "state": "Otago",
+            "ISO3166-2-lvl4": "NZ-OTA",
+            "postcode": "9349",
+            "country": "New Zealand / Aotearoa",
+            "country_code": "nz"
+          },
+          "boundingbox": [
+            "-44.9973417",
+            "-44.9833540",
+            "168.7407938",
+            "168.7584686"
+          ]
+        }
+      ]
+    },
+    "a33": {
+      "query": "Lake Hayes Picnic Area, New Zealand",
+      "checkedAt": "2026-12-29T12:16:45.100744+00:00",
+      "items": []
+    },
+    "a34": {
+      "query": "Deer Park Heights, Queenstown, New Zealand",
+      "checkedAt": "2026-12-29T12:16:47.295215+00:00",
+      "items": [
+        {
+          "osm_type": "way",
+          "osm_id": 863662322,
+          "lat": "-45.0414143",
+          "lon": "168.7049286",
+          "category": "highway",
+          "type": "service",
+          "name": "Deer Park Road",
+          "display_name": "Deer Park Road, Kelvin Peninsula, Queenstown, Queenstown-Lakes District, Otago, 9300, New Zealand / Aotearoa",
+          "address": {
+            "road": "Deer Park Road",
+            "quarter": "Kelvin Peninsula",
+            "town": "Queenstown",
+            "county": "Queenstown-Lakes District",
+            "state": "Otago",
+            "ISO3166-2-lvl4": "NZ-OTA",
+            "postcode": "9300",
+            "country": "New Zealand / Aotearoa",
+            "country_code": "nz"
+          },
+          "boundingbox": [
+            "-45.0431603",
+            "-45.0404687",
+            "168.6997305",
+            "168.7083114"
+          ]
+        }
+      ]
+    },
+    "a35": {
+      "query": "Queenstown Gardens, Queenstown, New Zealand",
+      "checkedAt": "2026-12-29T12:16:48.711305+00:00",
+      "items": [
+        {
+          "osm_type": "way",
+          "osm_id": 30473059,
+          "lat": "-45.0363315",
+          "lon": "168.6617071",
+          "category": "leisure",
+          "type": "garden",
+          "name": "Queenstown Gardens",
+          "display_name": "Queenstown Gardens, Boydtown, Queenstown, Queenstown-Lakes District, Otago, New Zealand / Aotearoa",
+          "address": {
+            "garden": "Queenstown Gardens",
+            "suburb": "Boydtown",
+            "town": "Queenstown",
+            "county": "Queenstown-Lakes District",
+            "state": "Otago",
+            "ISO3166-2-lvl4": "NZ-OTA",
+            "country": "New Zealand / Aotearoa",
+            "country_code": "nz"
+          },
+          "boundingbox": [
+            "-45.0400294",
+            "-45.0327336",
+            "168.6569345",
+            "168.6639380"
+          ]
+        }
+      ]
+    },
+    "a46": {
+      "query": "Arrowtown Chinese Settlement, Arrowtown, New Zealand",
+      "checkedAt": "2026-12-29T12:16:50.456920+00:00",
+      "items": [
+        {
+          "osm_type": "relation",
+          "osm_id": 18526680,
+          "lat": "-44.9381863",
+          "lon": "168.8256885",
+          "category": "boundary",
+          "type": "protected_area",
+          "name": "Arrowtown Chinese Settlement",
+          "display_name": "Arrowtown Chinese Settlement, Arrowtown, Queenstown-Lakes District, Otago, New Zealand / Aotearoa",
+          "address": {
+            "protected_area": "Arrowtown Chinese Settlement",
+            "town": "Arrowtown",
+            "county": "Queenstown-Lakes District",
+            "state": "Otago",
+            "ISO3166-2-lvl4": "NZ-OTA",
+            "country": "New Zealand / Aotearoa",
+            "country_code": "nz"
+          },
+          "boundingbox": [
+            "-44.9384752",
+            "-44.9377163",
+            "168.8247754",
+            "168.8277394"
+          ]
+        }
+      ]
+    },
+    "a49": {
+      "query": "Cromwell Heritage Precinct, Cromwell, New Zealand",
+      "checkedAt": "2026-12-29T12:16:52.214960+00:00",
+      "items": [
+        {
+          "osm_type": "relation",
+          "osm_id": 16032299,
+          "lat": "-45.0491301",
+          "lon": "169.2065971",
+          "category": "highway",
+          "type": "pedestrian",
+          "name": "Cromwell Heritage Precinct",
+          "display_name": "Cromwell Heritage Precinct, Old Cromwell, Cromwell Community, Central Otago District, Otago, 9342, New Zealand / Aotearoa",
+          "address": {
+            "road": "Cromwell Heritage Precinct",
+            "neighbourhood": "Old Cromwell",
+            "town": "Cromwell Community",
+            "county": "Central Otago District",
+            "state": "Otago",
+            "ISO3166-2-lvl4": "NZ-OTA",
+            "postcode": "9342",
+            "country": "New Zealand / Aotearoa",
+            "country_code": "nz"
+          },
+          "boundingbox": [
+            "-45.0495285",
+            "-45.0487359",
+            "169.2061301",
+            "169.2081914"
+          ]
+        }
+      ]
+    },
+    "a50": {
+      "query": "Bannockburn Sluicings, Bannockburn, New Zealand",
+      "checkedAt": "2026-12-29T12:16:53.578506+00:00",
+      "items": [
+        {
+          "osm_type": "relation",
+          "osm_id": 18179877,
+          "lat": "-45.0820522",
+          "lon": "169.1444317",
+          "category": "boundary",
+          "type": "protected_area",
+          "name": "Bannockburn Sluicings Historic Reserve",
+          "display_name": "Bannockburn Sluicings Historic Reserve, Bannockburn, Cromwell Community, Central Otago District, Otago, New Zealand / Aotearoa",
+          "address": {
+            "protected_area": "Bannockburn Sluicings Historic Reserve",
+            "village": "Bannockburn",
+            "town": "Cromwell Community",
+            "county": "Central Otago District",
+            "state": "Otago",
+            "ISO3166-2-lvl4": "NZ-OTA",
+            "country": "New Zealand / Aotearoa",
+            "country_code": "nz"
+          },
+          "boundingbox": [
+            "-45.0894643",
+            "-45.0746802",
+            "169.1315017",
+            "169.1528256"
+          ]
+        }
+      ]
+    },
+    "a52": {
+      "query": "Eely Point Recreation Reserve, Wanaka, New Zealand",
+      "checkedAt": "2026-12-29T12:16:54.986175+00:00",
+      "items": []
+    },
+    "a54": {
+      "query": "Lake Hawea Foreshore Reserve, New Zealand",
+      "checkedAt": "2026-12-29T12:16:56.454319+00:00",
+      "items": []
+    },
+    "f06": {
+      "query": "Mackenzie Drive, Twizel, New Zealand",
+      "checkedAt": "2026-12-29T12:16:58.211056+00:00",
+      "items": [
+        {
+          "osm_type": "way",
+          "osm_id": 254467940,
+          "lat": "-44.2526267",
+          "lon": "170.0894708",
+          "category": "highway",
+          "type": "residential",
+          "name": "Mackenzie Drive",
+          "display_name": "Mackenzie Drive, Twizel, Mackenzie District, Canterbury, 7901, New Zealand / Aotearoa",
+          "address": {
+            "road": "Mackenzie Drive",
+            "town": "Twizel",
+            "county": "Mackenzie District",
+            "state": "Canterbury",
+            "ISO3166-2-lvl4": "NZ-CAN",
+            "postcode": "7901",
+            "country": "New Zealand / Aotearoa",
+            "country_code": "nz"
+          },
+          "boundingbox": [
+            "-44.2596430",
+            "-44.2512151",
+            "170.0890834",
+            "170.1010749"
+          ]
+        },
+        {
+          "osm_type": "way",
+          "osm_id": 16865521,
+          "lat": "-44.2605012",
+          "lon": "170.0980029",
+          "category": "highway",
+          "type": "tertiary",
+          "name": "Mackenzie Drive",
+          "display_name": "Mackenzie Drive, Twizel, Mackenzie District, Canterbury, 7901, New Zealand / Aotearoa",
+          "address": {
+            "road": "Mackenzie Drive",
+            "town": "Twizel",
+            "county": "Mackenzie District",
+            "state": "Canterbury",
+            "ISO3166-2-lvl4": "NZ-CAN",
+            "postcode": "7901",
+            "country": "New Zealand / Aotearoa",
+            "country_code": "nz"
+          },
+          "boundingbox": [
+            "-44.2637854",
+            "-44.2576894",
+            "170.0980028",
+            "170.1000137"
+          ]
+        }
+      ]
+    },
+    "f20": {
+      "query": "The Better Batter, Lake Tekapo, New Zealand",
+      "checkedAt": "2026-12-29T12:16:59.996664+00:00",
+      "items": []
+    },
+    "f31": {
+      "query": "Boat Shed Bakery, Queenstown, New Zealand",
+      "checkedAt": "2026-12-29T12:17:01.960438+00:00",
+      "items": []
+    },
+    "f32": {
+      "query": "26 Hansen Road, Queenstown, New Zealand",
+      "checkedAt": "2026-12-29T12:17:03.392454+00:00",
+      "items": [
+        {
+          "osm_type": "node",
+          "osm_id": 13176276287,
+          "lat": "-45.0129327",
+          "lon": "168.7373260",
+          "category": "shop",
+          "type": "art",
+          "name": "The Arts Hole",
+          "display_name": "The Arts Hole, 26, Hansen Road, Frankton, Queenstown, Queenstown-Lakes District, Otago, 9300, New Zealand / Aotearoa",
+          "address": {
+            "shop": "The Arts Hole",
+            "house_number": "26",
+            "road": "Hansen Road",
+            "suburb": "Frankton",
+            "town": "Queenstown",
+            "county": "Queenstown-Lakes District",
+            "state": "Otago",
+            "ISO3166-2-lvl4": "NZ-OTA",
+            "postcode": "9300",
+            "country": "New Zealand / Aotearoa",
+            "country_code": "nz"
+          },
+          "boundingbox": [
+            "-45.0129827",
+            "-45.0128827",
+            "168.7372760",
+            "168.7373760"
+          ]
+        },
+        {
+          "osm_type": "node",
+          "osm_id": 14100493244,
+          "lat": "-45.0125318",
+          "lon": "168.7367603",
+          "category": "shop",
+          "type": "honey",
+          "name": "Buzzstop",
+          "display_name": "Buzzstop, 26, Hansen Road, Frankton, Queenstown, Queenstown-Lakes District, Otago, 9371, New Zealand / Aotearoa",
+          "address": {
+            "shop": "Buzzstop",
+            "house_number": "26",
+            "road": "Hansen Road",
+            "suburb": "Frankton",
+            "town": "Queenstown",
+            "county": "Queenstown-Lakes District",
+            "state": "Otago",
+            "ISO3166-2-lvl4": "NZ-OTA",
+            "postcode": "9371",
+            "country": "New Zealand / Aotearoa",
+            "country_code": "nz"
+          },
+          "boundingbox": [
+            "-45.0125818",
+            "-45.0124818",
+            "168.7367103",
+            "168.7368103"
+          ]
+        },
+        {
+          "osm_type": "node",
+          "osm_id": 8597453959,
+          "lat": "-45.0126459",
+          "lon": "168.7368897",
+          "category": "place",
+          "type": "house",
+          "name": "",
+          "display_name": "26, Hansen Road, Frankton, Queenstown-Lakes District, Otago, 9304, New Zealand / Aotearoa",
+          "address": {
+            "house_number": "26",
+            "road": "Hansen Road",
+            "suburb": "Frankton",
+            "county": "Queenstown-Lakes District",
+            "state": "Otago",
+            "ISO3166-2-lvl4": "NZ-OTA",
+            "postcode": "9304",
+            "country": "New Zealand / Aotearoa",
+            "country_code": "nz"
+          },
+          "boundingbox": [
+            "-45.0126959",
+            "-45.0125959",
+            "168.7368397",
+            "168.7369397"
+          ]
+        }
+      ]
+    },
+    "f49": {
+      "query": "88 Beach Street, Queenstown, New Zealand",
+      "checkedAt": "2026-12-29T12:17:05.272479+00:00",
+      "items": [
+        {
+          "osm_type": "node",
+          "osm_id": 4884649722,
+          "lat": "-45.0334862",
+          "lon": "168.6579231",
+          "category": "shop",
+          "type": "travel_agency",
+          "name": "RealNZ Visitor Centre",
+          "display_name": "RealNZ Visitor Centre, 88, Beach Street, Boydtown, Queenstown, Queenstown-Lakes District, Otago, 9300, New Zealand / Aotearoa",
+          "address": {
+            "shop": "RealNZ Visitor Centre",
+            "house_number": "88",
+            "road": "Beach Street",
+            "suburb": "Boydtown",
+            "town": "Queenstown",
+            "county": "Queenstown-Lakes District",
+            "state": "Otago",
+            "ISO3166-2-lvl4": "NZ-OTA",
+            "postcode": "9300",
+            "country": "New Zealand / Aotearoa",
+            "country_code": "nz"
+          },
+          "boundingbox": [
+            "-45.0335362",
+            "-45.0334362",
+            "168.6578731",
+            "168.6579731"
+          ]
+        }
+      ]
+    },
+    "f53": {
+      "query": "4 Buckingham Street, Arrowtown, New Zealand",
+      "checkedAt": "2026-12-29T12:17:06.591138+00:00",
+      "items": [
+        {
+          "osm_type": "node",
+          "osm_id": 5625391470,
+          "lat": "-44.9381147",
+          "lon": "168.8292406",
+          "category": "place",
+          "type": "house",
+          "name": "",
+          "display_name": "4, Buckingham Street, Arrowtown, Queenstown-Lakes District, Otago, 9302, New Zealand / Aotearoa",
+          "address": {
+            "house_number": "4",
+            "road": "Buckingham Street",
+            "town": "Arrowtown",
+            "county": "Queenstown-Lakes District",
+            "state": "Otago",
+            "ISO3166-2-lvl4": "NZ-OTA",
+            "postcode": "9302",
+            "country": "New Zealand / Aotearoa",
+            "country_code": "nz"
+          },
+          "boundingbox": [
+            "-44.9381647",
+            "-44.9380647",
+            "168.8291906",
+            "168.8292906"
+          ]
+        }
+      ]
+    },
+    "f55": {
+      "query": "265 Arrowtown Lake Hayes Road, New Zealand",
+      "checkedAt": "2026-12-29T12:17:08.374868+00:00",
+      "items": [
+        {
+          "osm_type": "node",
+          "osm_id": 5629821328,
+          "lat": "-44.9643596",
+          "lon": "168.8165851",
+          "category": "place",
+          "type": "house",
+          "name": "",
+          "display_name": "265, Arrowtown Lake Hayes Road, Lake Hayes, Arrowtown, Queenstown-Lakes District, Otago, 9302, New Zealand / Aotearoa",
+          "address": {
+            "house_number": "265",
+            "road": "Arrowtown Lake Hayes Road",
+            "hamlet": "Lake Hayes",
+            "town": "Arrowtown",
+            "county": "Queenstown-Lakes District",
+            "state": "Otago",
+            "ISO3166-2-lvl4": "NZ-OTA",
+            "postcode": "9302",
+            "country": "New Zealand / Aotearoa",
+            "country_code": "nz"
+          },
+          "boundingbox": [
+            "-44.9644096",
+            "-44.9643096",
+            "168.8165351",
+            "168.8166351"
+          ]
+        }
+      ]
+    },
+    "f60": {
+      "query": "47 Helwick Street, Wanaka, New Zealand",
+      "checkedAt": "2026-12-29T12:17:09.859322+00:00",
+      "items": [
+        {
+          "osm_type": "node",
+          "osm_id": 3370933250,
+          "lat": "-44.6964317",
+          "lon": "169.1358897",
+          "category": "amenity",
+          "type": "restaurant",
+          "name": "Fudog",
+          "display_name": "Fudog, 47, Helwick Street, Wānaka, Queenstown-Lakes District, Otago, 9305, New Zealand / Aotearoa",
+          "address": {
+            "amenity": "Fudog",
+            "house_number": "47",
+            "road": "Helwick Street",
+            "town": "Wānaka",
+            "county": "Queenstown-Lakes District",
+            "state": "Otago",
+            "ISO3166-2-lvl4": "NZ-OTA",
+            "postcode": "9305",
+            "country": "New Zealand / Aotearoa",
+            "country_code": "nz"
+          },
+          "boundingbox": [
+            "-44.6964817",
+            "-44.6963817",
+            "169.1358397",
+            "169.1359397"
+          ]
+        }
+      ]
+    },
+    "f66": {
+      "query": "2300 Gibbston Highway, New Zealand",
+      "checkedAt": "2026-12-29T12:17:11.647331+00:00",
+      "items": [
+        {
+          "osm_type": "node",
+          "osm_id": 5691853128,
+          "lat": "-45.0285101",
+          "lon": "168.9698003",
+          "category": "place",
+          "type": "house",
+          "name": "",
+          "display_name": "2300, Gibbston Highway, Gibbston, Queenstown-Lakes District, Otago, New Zealand / Aotearoa",
+          "address": {
+            "house_number": "2300",
+            "road": "Gibbston Highway",
+            "hamlet": "Gibbston",
+            "county": "Queenstown-Lakes District",
+            "state": "Otago",
+            "ISO3166-2-lvl4": "NZ-OTA",
+            "country": "New Zealand / Aotearoa",
+            "country_code": "nz"
+          },
+          "boundingbox": [
+            "-45.0285601",
+            "-45.0284601",
+            "168.9697503",
+            "168.9698503"
+          ]
+        }
+      ]
+    },
+    "f67": {
+      "query": "1820 Gibbston Highway, New Zealand",
+      "checkedAt": "2026-12-29T12:17:13.091055+00:00",
+      "items": [
+        {
+          "osm_type": "node",
+          "osm_id": 5691853026,
+          "lat": "-45.0122608",
+          "lon": "168.9148156",
+          "category": "place",
+          "type": "house",
+          "name": "",
+          "display_name": "1820, Gibbston Highway, Gibbston, Queenstown-Lakes District, Otago, New Zealand / Aotearoa",
+          "address": {
+            "house_number": "1820",
+            "road": "Gibbston Highway",
+            "hamlet": "Gibbston",
+            "county": "Queenstown-Lakes District",
+            "state": "Otago",
+            "ISO3166-2-lvl4": "NZ-OTA",
+            "country": "New Zealand / Aotearoa",
+            "country_code": "nz"
+          },
+          "boundingbox": [
+            "-45.0123108",
+            "-45.0122108",
+            "168.9147656",
+            "168.9148656"
+          ]
+        }
+      ]
+    },
+    "f68": {
+      "query": "Jacks Point Clubhouse, Queenstown, New Zealand",
+      "checkedAt": "2026-12-29T12:17:14.937686+00:00",
+      "items": []
+    },
+    "f69": {
+      "query": "221 Kent Street, Kingston, New Zealand",
+      "checkedAt": "2026-12-29T12:17:16.795589+00:00",
+      "items": [
+        {
+          "osm_type": "node",
+          "osm_id": 5648566942,
+          "lat": "-45.3303870",
+          "lon": "168.7120153",
+          "category": "place",
+          "type": "house",
+          "name": "",
+          "display_name": "221, Kent Street, Kingston, Queenstown-Lakes District, Otago, New Zealand / Aotearoa",
+          "address": {
+            "house_number": "221",
+            "road": "Kent Street",
+            "village": "Kingston",
+            "county": "Queenstown-Lakes District",
+            "state": "Otago",
+            "ISO3166-2-lvl4": "NZ-OTA",
+            "country": "New Zealand / Aotearoa",
+            "country_code": "nz"
+          },
+          "boundingbox": [
+            "-45.3304370",
+            "-45.3303370",
+            "168.7119653",
+            "168.7120653"
+          ]
+        }
+      ]
+    }
+  }
+}
