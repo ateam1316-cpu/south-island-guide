@@ -1,0 +1,457 @@
+{
+  "schemaVersion": 1,
+  "name": "南島 16 天慢旅行範例",
+  "startDate": "",
+  "days": [
+    {
+      "id": "day-1",
+      "title": "皇后鎮取車後前往 Twizel",
+      "base": "Twizel",
+      "note": "今天只完成取車、移動與採買。首次右駕請保留適應時間，不把瓦納卡或其他繞路景點塞進移動日。",
+      "items": [
+        {
+          "id": "template-1-1",
+          "catalogId": "a10",
+          "time": "",
+          "note": "",
+          "descriptionOverride": ""
+        },
+        {
+          "id": "template-1-2",
+          "catalogId": "f38",
+          "time": "",
+          "note": "",
+          "descriptionOverride": ""
+        },
+        {
+          "id": "template-1-3",
+          "catalogId": "f09",
+          "time": "",
+          "note": "",
+          "descriptionOverride": ""
+        }
+      ]
+    },
+    {
+      "id": "day-2",
+      "title": "Pukaki 湖景與 Twizel 慢遊",
+      "base": "Twizel",
+      "note": "用一整天熟悉周邊：看牛奶藍湖水、吃鮭魚、回鎮上採買。今天也可和任何一個庫克山日交換，優先把最晴朗的一天給 Hooker Valley。",
+      "items": [
+        {
+          "id": "template-2-1",
+          "catalogId": "a02",
+          "time": "",
+          "note": "",
+          "descriptionOverride": ""
+        },
+        {
+          "id": "template-2-2",
+          "catalogId": "a03",
+          "time": "",
+          "note": "",
+          "descriptionOverride": ""
+        },
+        {
+          "id": "template-2-3",
+          "catalogId": "a11",
+          "time": "",
+          "note": "",
+          "descriptionOverride": ""
+        },
+        {
+          "id": "template-2-4",
+          "catalogId": "f03",
+          "time": "",
+          "note": "",
+          "descriptionOverride": ""
+        }
+      ]
+    },
+    {
+      "id": "day-3",
+      "title": "庫克山第一天 Hooker Valley",
+      "base": "Twizel",
+      "note": "這是全程活動量最大的一天，只排一條主步道。這條 10 公里路線的活動量明顯高於一般湖畔散步，出發前先決定完整或縮短版。",
+      "items": [
+        {
+          "id": "template-3-1",
+          "catalogId": "a14",
+          "time": "",
+          "note": "",
+          "descriptionOverride": ""
+        },
+        {
+          "id": "template-3-2",
+          "catalogId": "f02",
+          "time": "",
+          "note": "",
+          "descriptionOverride": ""
+        }
+      ]
+    },
+    {
+      "id": "day-4",
+      "title": "Tekapo 教堂與 Mt John 湖景",
+      "base": "Twizel",
+      "note": "把教堂、山頂全景與熱水池放在同一天，避免從 Twizel 重複往返。以開車上 Mt John 為主，不加山腳登頂健行。",
+      "items": [
+        {
+          "id": "template-4-1",
+          "catalogId": "a21",
+          "time": "",
+          "note": "",
+          "descriptionOverride": ""
+        },
+        {
+          "id": "template-4-2",
+          "catalogId": "f16",
+          "time": "",
+          "note": "",
+          "descriptionOverride": ""
+        },
+        {
+          "id": "template-4-3",
+          "catalogId": "a22",
+          "time": "",
+          "note": "",
+          "descriptionOverride": ""
+        },
+        {
+          "id": "template-4-4",
+          "catalogId": "a27",
+          "time": "",
+          "note": "",
+          "descriptionOverride": ""
+        }
+      ]
+    },
+    {
+      "id": "day-5",
+      "title": "庫克山第二天 Tasman 冰河湖",
+      "base": "Twizel",
+      "note": "今天以冰河地貌為重點。湖水、碎石冰磧與遠處冰河，是和 Hooker Valley 不同的景色；冰山數量會隨季節與當日條件變動。",
+      "items": [
+        {
+          "id": "template-5-1",
+          "catalogId": "a16",
+          "time": "",
+          "note": "",
+          "descriptionOverride": ""
+        },
+        {
+          "id": "template-5-2",
+          "catalogId": "f12",
+          "time": "",
+          "note": "",
+          "descriptionOverride": ""
+        },
+        {
+          "id": "template-5-3",
+          "catalogId": "a19",
+          "time": "",
+          "note": "",
+          "descriptionOverride": ""
+        },
+        {
+          "id": "template-5-4",
+          "catalogId": "f01",
+          "time": "",
+          "note": "",
+          "descriptionOverride": ""
+        }
+      ]
+    },
+    {
+      "id": "day-6",
+      "title": "Twizel 湖畔休息與夜間觀星",
+      "base": "Twizel",
+      "note": "今天是刻意保留的恢復日，也是首選觀星日。遇日光節約時間切換時，手機通常自動更新，車鐘須另外檢查。",
+      "items": [
+        {
+          "id": "template-6-1",
+          "catalogId": "a01",
+          "time": "",
+          "note": "",
+          "descriptionOverride": ""
+        },
+        {
+          "id": "template-6-2",
+          "catalogId": "f03",
+          "time": "",
+          "note": "",
+          "descriptionOverride": ""
+        },
+        {
+          "id": "template-6-3",
+          "catalogId": "a13",
+          "time": "",
+          "note": "",
+          "descriptionOverride": ""
+        }
+      ]
+    },
+    {
+      "id": "day-7",
+      "title": "庫克山第三天 Kea Point 與山村",
+      "base": "Twizel",
+      "note": "最後一次進山以短步道與坐著看山為主。如果前兩個庫克山日因天氣取消，今天優先補 Hooker 或 Tasman，不必堅持三套都走完。",
+      "items": [
+        {
+          "id": "template-7-1",
+          "catalogId": "a15",
+          "time": "",
+          "note": "",
+          "descriptionOverride": ""
+        },
+        {
+          "id": "template-7-2",
+          "catalogId": "a19",
+          "time": "",
+          "note": "",
+          "descriptionOverride": ""
+        },
+        {
+          "id": "template-7-3",
+          "catalogId": "f12",
+          "time": "",
+          "note": "",
+          "descriptionOverride": ""
+        },
+        {
+          "id": "template-7-4",
+          "catalogId": "f02",
+          "time": "",
+          "note": "",
+          "descriptionOverride": ""
+        }
+      ]
+    },
+    {
+      "id": "day-8",
+      "title": "經 Lindis Pass 與 Cromwell 移動到 Frankton",
+      "base": "Frankton",
+      "note": "今天只搬一次住宿，中途停 Cromwell 吃午餐與走老街。不要把 Wānaka、Arrowtown 一起排進來，下午留給新住宿與採買。",
+      "items": [
+        {
+          "id": "template-8-1",
+          "catalogId": "a10",
+          "time": "",
+          "note": "",
+          "descriptionOverride": ""
+        },
+        {
+          "id": "template-8-2",
+          "catalogId": "f29",
+          "time": "",
+          "note": "",
+          "descriptionOverride": ""
+        },
+        {
+          "id": "template-8-3",
+          "catalogId": "a49",
+          "time": "",
+          "note": "",
+          "descriptionOverride": ""
+        },
+        {
+          "id": "template-8-4",
+          "catalogId": "f33",
+          "time": "",
+          "note": "",
+          "descriptionOverride": ""
+        }
+      ]
+    },
+    {
+      "id": "day-9",
+      "title": "Arrowtown 與 Lake Hayes",
+      "base": "Frankton",
+      "note": "這一天最適合輕鬆看初秋樹色、逛老街與找倒影。四月上旬可能開始轉色，滿山金黃通常不能保證。",
+      "items": [
+        {
+          "id": "template-9-1",
+          "catalogId": "a46",
+          "time": "",
+          "note": "",
+          "descriptionOverride": ""
+        },
+        {
+          "id": "template-9-2",
+          "catalogId": "f51",
+          "time": "",
+          "note": "",
+          "descriptionOverride": ""
+        },
+        {
+          "id": "template-9-3",
+          "catalogId": "a33",
+          "time": "",
+          "note": "",
+          "descriptionOverride": ""
+        }
+      ]
+    },
+    {
+      "id": "day-10",
+      "title": "Glenorchy 湖景公路與濕地",
+      "base": "Frankton",
+      "note": "挑皇后鎮這一週能見度最好的一天走這條路。今天主角是沿湖公路、Glenorchy 湖岸與濕地，不再往 Paradise、Kinloch 或 Routeburn 延伸。",
+      "items": [
+        {
+          "id": "template-10-1",
+          "catalogId": "a43",
+          "time": "",
+          "note": "",
+          "descriptionOverride": ""
+        },
+        {
+          "id": "template-10-2",
+          "catalogId": "a44",
+          "time": "",
+          "note": "",
+          "descriptionOverride": ""
+        },
+        {
+          "id": "template-10-3",
+          "catalogId": "f57",
+          "time": "",
+          "note": "",
+          "descriptionOverride": ""
+        },
+        {
+          "id": "template-10-4",
+          "catalogId": "a39",
+          "time": "",
+          "note": "",
+          "descriptionOverride": ""
+        }
+      ]
+    },
+    {
+      "id": "day-11",
+      "title": "Kelvin Heights 半島與湖邊野餐",
+      "base": "Frankton",
+      "note": "在兩個開車日之間保留近郊日。半島可看到皇后鎮對岸與湖灣，不需要走完整條 Kelvin Heights Trail，也不必走去 Jack’s Point。",
+      "items": [
+        {
+          "id": "template-11-1",
+          "catalogId": "a30",
+          "time": "",
+          "note": "",
+          "descriptionOverride": ""
+        }
+      ]
+    },
+    {
+      "id": "day-12",
+      "title": "Wānaka 湖畔輕鬆一日遊",
+      "base": "Frankton",
+      "note": "這是皇后鎮住宿期間另一個較遠的日遊。遇紐西蘭學校假期，盡量早一點出發；如果旅客已覺得不想再開長途，可整天改成 Frankton 休息。",
+      "items": [
+        {
+          "id": "template-12-1",
+          "catalogId": "a51",
+          "time": "",
+          "note": "",
+          "descriptionOverride": ""
+        },
+        {
+          "id": "template-12-2",
+          "catalogId": "f59",
+          "time": "",
+          "note": "",
+          "descriptionOverride": ""
+        }
+      ]
+    },
+    {
+      "id": "day-13",
+      "title": "Frankton 購物與還車",
+      "base": "Frankton",
+      "note": "把採買與還車放在同一天，讓最後兩天完全不必處理開車。今天不要排市區停車、纜車或任何遠程景點。",
+      "items": [
+        {
+          "id": "template-13-1",
+          "catalogId": "f38",
+          "time": "",
+          "note": "",
+          "descriptionOverride": ""
+        },
+        {
+          "id": "template-13-2",
+          "catalogId": "f33",
+          "time": "",
+          "note": "",
+          "descriptionOverride": ""
+        }
+      ]
+    },
+    {
+      "id": "day-14",
+      "title": "無車日 Frankton 湖岸與碼頭",
+      "base": "Frankton",
+      "note": "Frankton 是大範圍住宿區，Remarkables Park、FiveMile 與碼頭之間不是都在步行十分鐘內。先查住宿到湖岸的路線，再決定全走或搭一段車。",
+      "items": [
+        {
+          "id": "template-14-1",
+          "catalogId": "a29",
+          "time": "",
+          "note": "",
+          "descriptionOverride": ""
+        },
+        {
+          "id": "template-14-2",
+          "catalogId": "f30",
+          "time": "",
+          "note": "",
+          "descriptionOverride": ""
+        },
+        {
+          "id": "template-14-3",
+          "catalogId": "f31",
+          "time": "",
+          "note": "",
+          "descriptionOverride": ""
+        }
+      ]
+    },
+    {
+      "id": "day-15",
+      "title": "搭公車逛皇后鎮市區與花園",
+      "base": "Frankton",
+      "note": "把最後一個完整旅遊日留給湖岸、公園與一餐想吃的美食。行程以平地散步為主，下午提早回住宿打包。",
+      "items": [
+        {
+          "id": "template-15-1",
+          "catalogId": "a35",
+          "time": "",
+          "note": "",
+          "descriptionOverride": ""
+        },
+        {
+          "id": "template-15-2",
+          "catalogId": "f41",
+          "time": "",
+          "note": "",
+          "descriptionOverride": ""
+        }
+      ]
+    },
+    {
+      "id": "day-16",
+      "title": "退房與前往皇后鎮機場",
+      "base": "離境",
+      "note": "依實際班機時間倒推交通與報到時間，不在離境日臨時安排購物。",
+      "items": [
+        {
+          "id": "template-16-1",
+          "catalogId": "f70",
+          "time": "",
+          "note": "",
+          "descriptionOverride": ""
+        }
+      ]
+    }
+  ]
+}

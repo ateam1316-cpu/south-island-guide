@@ -1,0 +1,92 @@
+{
+  "items": [
+    {
+      "key": "pukaki",
+      "name": "Pukaki 湖與庫克山",
+      "source": "https://commons.wikimedia.org/wiki/File:Aoraki_over_Lake_Pukaki_(17022267508).jpg",
+      "author": "mhx",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "year": "2009",
+      "asset": "assets/pukaki.webp",
+      "note": ""
+    },
+    {
+      "key": "hooker",
+      "name": "Hooker Valley 吊橋",
+      "source": "https://commons.wikimedia.org/wiki/File:Hooker_Valley_walk,_Aoraki_(Mount_Cook),_New_Zealand.jpg",
+      "author": "Charlie Mitchell",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "year": "2018",
+      "asset": "assets/hooker.webp",
+      "note": ""
+    },
+    {
+      "key": "tasman",
+      "name": "Tasman 冰河湖",
+      "source": "https://commons.wikimedia.org/wiki/File:Tasman_Lake_03.jpg",
+      "author": "Krzysztof Golik",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "year": "2017",
+      "asset": "assets/tasman.webp",
+      "note": ""
+    },
+    {
+      "key": "kea",
+      "name": "Kea Point 觀景處",
+      "source": "https://commons.wikimedia.org/wiki/File:Kea_Point_in_Mount_Cook_National_Park.jpg",
+      "author": "Krzysztof Golik",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "year": "2017",
+      "asset": "assets/kea.webp",
+      "note": ""
+    },
+    {
+      "key": "tekapo",
+      "name": "Tekapo 教堂夜景",
+      "source": "https://commons.wikimedia.org/wiki/File:Church_of_the_Good_Shepherd_(Lake_Tekapo).jpg",
+      "author": "Ryancoke2020",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "year": "2013",
+      "asset": "assets/tekapo.webp",
+      "note": "夜景照片，當日行程安排白天參訪。"
+    },
+    {
+      "key": "glenorchy",
+      "name": "Glenorchy 碼頭與船屋",
+      "source": "https://commons.wikimedia.org/wiki/File:Glenorchy_wharf_and_red_shed_at_Lake_Wakatipu.jpg",
+      "author": "Pseudopanax",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+      "year": "2021",
+      "asset": "assets/glenorchy.webp",
+      "note": ""
+    },
+    {
+      "key": "arrowtown",
+      "name": "Arrowtown 秋色",
+      "source": "https://commons.wikimedia.org/wiki/File:Autumn_in_Arrowtown,_New_Zealand.jpg",
+      "author": "Vera & Jean-Christophe",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "year": "2008",
+      "asset": "assets/arrowtown.webp",
+      "note": "攝於五月，四月上旬不保證相同秋色。"
+    },
+    {
+      "key": "wanaka",
+      "name": "Wānaka 湖中樹",
+      "source": "https://commons.wikimedia.org/wiki/File:NZ250315_Wanaka_01.jpg",
+      "author": "Oren Rozen",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "year": "2015",
+      "asset": "assets/wanaka.webp",
+      "note": ""
+    }
+  ]
+}

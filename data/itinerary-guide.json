@@ -1,0 +1,930 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-10",
+  "days": [
+    {
+      "title": "皇后鎮取車後前往 Twizel",
+      "base": "Twizel",
+      "drive": "約 200–220 km  純開車約 3 小時",
+      "walk": "湖畔短走 20–40 分鐘",
+      "intro": "今天只完成取車、移動與採買。首次右駕請保留適應時間，不把瓦納卡或其他繞路景點塞進移動日。",
+      "schedule": [
+        [
+          "09:00–10:15",
+          "住宿周邊湖畔散步，早餐後退房。先與住宿確認行李寄放；若無法寄放，帶行李直接前往取車，不安排市區長走。"
+        ],
+        [
+          "11:00–14:00",
+          "前往租車據點，依合約取車及驗車。到 Frankton PAK’nSAVE 買午餐、乾糧與少量調味品，最晚約 14:00 出發。"
+        ],
+        [
+          "14:00–17:30",
+          "走 SH6 經 Cromwell，再接 SH8 經 Lindis Pass、Omarama 到 Twizel。Lindis Pass 只在合法觀景停車區休息 10–15 分鐘；疲勞就略過。"
+        ],
+        [
+          "17:30 之後",
+          "入住、到 Market Place 的 Four Square 補鮮食，簡單煮晚餐，早睡。"
+        ]
+      ],
+      "meals": [
+        [
+          "早餐 外購",
+          "皇后鎮市區 Fergbaker 買派或三明治；若前晚住 Frankton，改在住宿附近用餐，無須特地進市區。"
+        ],
+        [
+          "午餐 外購",
+          "PAK’nSAVE 買現成三明治、沙拉與飲品，出發前吃完；熟食供應以當天現場為準。"
+        ],
+        [
+          "晚餐 自備",
+          "番茄蛋義大利麵＋炒青菜。肉類、蛋與冷藏食物到 Twizel 再買，減少長途保冷負擔。"
+        ]
+      ],
+      "notes": "取車時確認行李可完整放入行李廂，拍攝車況、確認油種、還車地址與接駁時間。若取車延遲，刪除觀景停靠並直接前往住宿。",
+      "maps": [
+        "PAK nSAVE Queenstown",
+        "Lindis Pass Viewpoint",
+        "Four Square Twizel"
+      ],
+      "refs": [
+        "pak",
+        "fergbaker",
+        "road"
+      ],
+      "id": "day-1",
+      "number": 1,
+      "catalogIds": [
+        "a10",
+        "f38",
+        "f09"
+      ],
+      "photo": null
+    },
+    {
+      "title": "Pukaki 湖景與 Twizel 慢遊",
+      "base": "Twizel",
+      "drive": "約 80–100 km  純開車約 1.5 小時",
+      "walk": "分段短走合計 45–75 分鐘",
+      "intro": "用一整天熟悉周邊：看牛奶藍湖水、吃鮭魚、回鎮上採買。今天也可和任何一個庫克山日交換，優先把最晴朗的一天給 Hooker Valley。",
+      "schedule": [
+        [
+          "09:30–11:30",
+          "Twizel 出發到 Lake Pukaki 南端觀景區，再沿 SH80 到 Peter’s Lookout。每站停留 20–30 分鐘，拍湖水與遠方庫克山。"
+        ],
+        [
+          "12:00–13:15",
+          "回程到 Twizel 南側 High Country Salmon 的 Logans 用午餐，可看養殖池並選購少量鮭魚。"
+        ],
+        [
+          "14:00–16:00",
+          "回 Market Place 採買接下來兩天份食材，住宿休息、洗衣或在鎮上散步。"
+        ],
+        [
+          "晚餐後",
+          "若天空清楚且精神好，先在住宿附近試看星空 20–30 分鐘，熟悉拍照設定；正式導覽保留到 第6天。"
+        ]
+      ],
+      "meals": [
+        [
+          "早餐 自備",
+          "優格、燕麥、水果與水煮蛋。"
+        ],
+        [
+          "午餐 外購",
+          "Logans 選鮭魚主餐或海鮮湯，配蔬菜；不要只靠生魚片當完整一餐。"
+        ],
+        [
+          "晚餐 自備",
+          "鮭魚煎熟＋馬鈴薯或飯＋冷凍花椰菜，買好鮭魚後先送回冰箱。"
+        ]
+      ],
+      "notes": "Peter’s Lookout 以標示停車區為準；湖邊風大時改成短停拍照。陰天仍可逛鮭魚店，但藍湖與山景留到晴天補看。",
+      "maps": [
+        "Lake Pukaki Viewpoint",
+        "Peters Lookout Lake Pukaki",
+        "High Country Salmon"
+      ],
+      "refs": [
+        "pukaki",
+        "salmon",
+        "four"
+      ],
+      "id": "day-2",
+      "number": 2,
+      "catalogIds": [
+        "a02",
+        "a03",
+        "a11",
+        "f03"
+      ],
+      "photo": "pukaki"
+    },
+    {
+      "title": "庫克山第一天 Hooker Valley",
+      "base": "Twizel",
+      "drive": "約 140–155 km  純開車約 2–2.5 小時",
+      "walk": "完整往返 10 km  建議留 3.5–4.5 小時",
+      "intro": "這是全程活動量最大的一天，只排一條主步道。這條 10 公里路線的活動量明顯高於一般湖畔散步，出發前先決定完整或縮短版。",
+      "schedule": [
+        [
+          "08:00–09:15",
+          "住宿吃早餐，帶好午餐、飲水及防風雨衣，開到 White Horse Hill 停車場。"
+        ],
+        [
+          "09:15–13:30",
+          "天候穩定、雙方體力足夠才往 Hooker Lake。沿途有碎石、階梯與吊橋，拍照休息計入 3.5–4.5 小時。"
+        ],
+        [
+          "縮短版",
+          "只到 Mueller Lookout 與第一吊橋附近折返，抓 45–75 分鐘含拍照。不要為了走到終點勉強續行。"
+        ],
+        [
+          "14:00–16:30",
+          "步道後直接回 Twizel 休息；完整路線當天不再加 Kea Point 或 Tasman。"
+        ]
+      ],
+      "meals": [
+        [
+          "早餐 自備",
+          "吐司、蛋、香蕉；比平常多帶一份能量點心。"
+        ],
+        [
+          "午餐 自備",
+          "保冷袋裝蛋或起司三明治、水果、堅果；在指定休息處吃完並帶走垃圾。"
+        ],
+        [
+          "晚餐 外購",
+          "Poppies Café 吃熱食主餐，提早訂位；若休息日則改 Mint Folk & Co 或 Twizel 超市現成餐。"
+        ]
+      ],
+      "notes": "DOC 現列全線可到湖邊，新第二吊橋已於 2026 年 7 月開放，出發前仍須查警示。White Horse Hill 現行 NZ$2.50／半小時、每日上限 NZ$25，刷卡支付。強風、豪雨或步道警示就改日。",
+      "maps": [
+        "White Horse Hill Car Park",
+        "Poppies Cafe Twizel"
+      ],
+      "refs": [
+        "hook",
+        "parking",
+        "poppies"
+      ],
+      "id": "day-3",
+      "number": 3,
+      "catalogIds": [
+        "a14",
+        "f02"
+      ],
+      "photo": "hooker"
+    },
+    {
+      "title": "Tekapo 教堂與 Mt John 湖景",
+      "base": "Twizel",
+      "drive": "約 130–150 km  純開車約 2–2.5 小時",
+      "walk": "湖岸 30–45 分鐘  山頂 20–30 分鐘",
+      "intro": "把教堂、山頂全景與熱水池放在同一天，避免從 Twizel 重複往返。以開車上 Mt John 為主，不加山腳登頂健行。",
+      "schedule": [
+        [
+          "09:00–11:15",
+          "Twizel 到 Tekapo 約 50–60 分鐘。先走 Church of the Good Shepherd、牧羊犬雕像與湖岸步道，欣賞石教堂與湖景。"
+        ],
+        [
+          "11:30–12:30",
+          "到市區 Kohan 吃午餐，預約較早時段，避免下午休息時間撲空。"
+        ],
+        [
+          "13:00–14:15",
+          "經 Godley Peaks Road 開上 Mt John，Astro Café 喝咖啡，走短段觀景路。道路或山頂因天氣關閉就留在湖畔。"
+        ],
+        [
+          "14:30–17:30",
+          "Tekapo Springs 泡 60–90 分鐘後返程；不泡就提早回 Twizel。今日不另排深夜 Tekapo 觀星。"
+        ]
+      ],
+      "meals": [
+        [
+          "早餐 自備",
+          "燕麥、牛奶或優格、蛋與水果。"
+        ],
+        [
+          "午餐 外購",
+          "Kohan 選鮭魚丼或日式定食；Astro Café 只當咖啡點心，不當主要正餐。"
+        ],
+        [
+          "晚餐 自備",
+          "雞肉菇菇鍋或蛋豆腐蔬菜湯麵，回住宿加熱烹煮即可。"
+        ]
+      ],
+      "notes": "Mt John 現行道路費 NZ$14／車，開放與咖啡廳目前約 09:00–16:00，天候可臨時關閉。Tekapo Springs 是加熱水池，非天然地熱溫泉；泳衣、毛巾自行帶。四月通常無魯冰花盛開景觀。",
+      "maps": [
+        "Church of the Good Shepherd Lake Tekapo",
+        "Kohan Restaurant Lake Tekapo",
+        "Astro Cafe Lake Tekapo",
+        "Tekapo Springs"
+      ],
+      "refs": [
+        "astro",
+        "kohan",
+        "springs"
+      ],
+      "id": "day-4",
+      "number": 4,
+      "catalogIds": [
+        "a21",
+        "f16",
+        "a22",
+        "a27"
+      ],
+      "photo": "tekapo"
+    },
+    {
+      "title": "庫克山第二天 Tasman 冰河湖",
+      "base": "Twizel",
+      "drive": "約 145–160 km  純開車約 2–2.5 小時",
+      "walk": "擇一 40–60 分鐘  加山村短走",
+      "intro": "今天以冰河地貌為重點。湖水、碎石冰磧與遠處冰河，是和 Hooker Valley 不同的景色；冰山數量會隨季節與當日條件變動。",
+      "schedule": [
+        [
+          "09:00–10:15",
+          "沿 SH80 進山，再轉 Tasman Valley Road，抵達 Tasman Valley 停車場。"
+        ],
+        [
+          "10:15–11:30",
+          "首選 Tasman Glacier View，觀景台路線有 300 多階，含停留抓 40–60 分鐘；若想避開長階梯，可改走 Tasman Lake and River Track 約 2.5 km、50 分鐘往返，仍有不平路面與階梯。"
+        ],
+        [
+          "12:00–13:30",
+          "開 10–15 分鐘到庫克山村，在 Sir Edmund Hillary Café 吃午餐、看山；當天只走一種 Tasman 路線就夠。"
+        ],
+        [
+          "14:00–16:00",
+          "看山村與遊客中心，順路挑一處 SH80 正規停車區拍照，回 Twizel 休息。"
+        ]
+      ],
+      "meals": [
+        [
+          "早餐 自備",
+          "吐司、優格、蛋與水果。"
+        ],
+        [
+          "午餐 外購",
+          "Sir Edmund Hillary Café 選熱食或三明治配沙拉，午間前往，避免接近收餐才抵達。"
+        ],
+        [
+          "晚餐 外購",
+          "Mint Folk & Co 吃晚餐；先確認當週晚餐營業日，若未營業則改 Poppies。"
+        ]
+      ],
+      "notes": "停車資訊以 DOC 收費總表為準：Tasman Glacier 自 2026/12/14 起列 NZ$2.50／半小時、每日上限 NZ$20；部分步道介紹仍寫免費，不能據此假設免費。當天看入口告示。禁止下冰河湖或攀爬冰山。",
+      "maps": [
+        "Tasman Glacier Car Park",
+        "Sir Edmund Hillary Cafe Mount Cook",
+        "Mint Folk and Co Twizel"
+      ],
+      "refs": [
+        "tasman",
+        "river",
+        "parking",
+        "hermitage",
+        "mint"
+      ],
+      "id": "day-5",
+      "number": 5,
+      "catalogIds": [
+        "a16",
+        "f12",
+        "a19",
+        "f01"
+      ],
+      "photo": "tasman"
+    },
+    {
+      "title": "Twizel 湖畔休息與夜間觀星",
+      "base": "Twizel",
+      "drive": "約 20–40 km  純開車約 30–60 分鐘",
+      "walk": "湖畔 30–60 分鐘",
+      "intro": "今天是刻意保留的恢復日，也是首選觀星日。遇日光節約時間切換時，手機通常自動更新，車鐘須另外檢查。",
+      "schedule": [
+        [
+          "09:30–11:00",
+          "Mint Folk & Co 吃早餐後，到 Lake Ruataniwha 有公眾停車與湖岸入口的區段慢走。以原路折返方式散步，不繞完整湖。"
+        ],
+        [
+          "12:00–13:15",
+          "High Country Salmon 吃午餐；若不想再吃鮭魚，可在 Twizel 市中心選當日營業的咖啡館。"
+        ],
+        [
+          "14:00–18:30",
+          "回住宿洗衣、午睡、準備晚餐，讓晚上的精神保持充足。"
+        ],
+        [
+          "晚間 預約時段",
+          "參加 Twizel Stargazing。依確認信到 Distinction Mackenzie Country Hotel 集合，約提前 15 分鐘報到；接駁與實際時長以訂單為準。"
+        ]
+      ],
+      "meals": [
+        [
+          "早餐 外購",
+          "Mint Folk & Co 早午餐主餐與咖啡。"
+        ],
+        [
+          "午餐 外購",
+          "Logans 的熟鮭魚料理或湯品，依現場供應。"
+        ],
+        [
+          "晚餐 自備",
+          "雞肉或豆腐炒飯＋蔬菜，觀星前提早吃完；不把酒精安排在還需要開車的時段。"
+        ]
+      ],
+      "notes": "觀星前確認當地月相與雲量，接近新月通常較少月光干擾，仍以晴空優先。第6天 不宜才第一次預約；先訂可調整方案，保留 第7天 改期。照片中的銀河色彩不是肉眼保證可見的亮度。",
+      "maps": [
+        "Lake Ruataniwha Reserve",
+        "Distinction Mackenzie Country Hotel Twizel"
+      ],
+      "refs": [
+        "stars",
+        "moon",
+        "dst",
+        "mint"
+      ],
+      "id": "day-6",
+      "number": 6,
+      "catalogIds": [
+        "a01",
+        "f03",
+        "a13"
+      ],
+      "photo": null
+    },
+    {
+      "title": "庫克山第三天 Kea Point 與山村",
+      "base": "Twizel",
+      "drive": "約 140–155 km  純開車約 2–2.5 小時",
+      "walk": "Kea Point 約 1 小時  另加短走",
+      "intro": "最後一次進山以短步道與坐著看山為主。如果前兩個庫克山日因天氣取消，今天優先補 Hooker 或 Tasman，不必堅持三套都走完。",
+      "schedule": [
+        [
+          "09:00–10:15",
+          "沿 SH80 到 White Horse Hill，途中不重複停所有觀景點。"
+        ],
+        [
+          "10:15–11:45",
+          "從 White Horse Hill 走 Kea Point，短版往返約 1 小時，連拍照預留 1.5 小時；看 Mount Sefton、Mueller Lake 與庫克山。"
+        ],
+        [
+          "12:00–14:00",
+          "Sir Edmund Hillary Café 午餐，再去 DOC 遊客中心了解冰河與山區環境。若體力佳，可在山村多走 15–20 分鐘。"
+        ],
+        [
+          "14:00–16:30",
+          "回 Twizel，晚餐後整理行李與清理廚房；觀星若改到今晚，白天提早回。"
+        ]
+      ],
+      "meals": [
+        [
+          "早餐 自備",
+          "清掉優格、牛奶、吐司與剩餘水果。"
+        ],
+        [
+          "午餐 外購",
+          "Sir Edmund Hillary Café；想省一點可買小份熱食，搭自帶常溫點心。"
+        ],
+        [
+          "晚餐 外購",
+          "Poppies Café 作為 Twizel 最後一晚餐廳；若當週休息，改 Mint Folk & Co 的晚餐時段。"
+        ]
+      ],
+      "notes": "此處所列 1 小時是從 White Horse Hill 起走；從村裡走時間更長。White Horse Hill 仍需付停車費。若連續山區天候不佳，第三天可留在 Twizel／Pukaki，不為湊天數冒險進山。",
+      "maps": [
+        "White Horse Hill Car Park",
+        "Aoraki Mount Cook National Park Visitor Centre",
+        "Poppies Cafe Twizel"
+      ],
+      "refs": [
+        "kea",
+        "parking",
+        "hermitage"
+      ],
+      "id": "day-7",
+      "number": 7,
+      "catalogIds": [
+        "a15",
+        "a19",
+        "f12",
+        "f02"
+      ],
+      "photo": "kea"
+    },
+    {
+      "title": "經 Lindis Pass 與 Cromwell 移動到 Frankton",
+      "base": "Frankton",
+      "drive": "約 200–220 km  純開車約 3 小時",
+      "walk": "Cromwell 老街與湖岸 45–60 分鐘",
+      "intro": "今天只搬一次住宿，中途停 Cromwell 吃午餐與走老街。不要把 Wānaka、Arrowtown 一起排進來，下午留給新住宿與採買。",
+      "schedule": [
+        [
+          "09:00–10:00",
+          "早餐後退房，確認冰箱、插座與浴室沒有遺留物，約 10:00 出發。"
+        ],
+        [
+          "10:00–12:30",
+          "Twizel 經 Omarama、Lindis Pass 到 Cromwell。若前次沒看山口且天氣好，可短停 10 分鐘。"
+        ],
+        [
+          "12:30–14:00",
+          "New World Cromwell 買現成午餐，再到 Cromwell Heritage Precinct 與 Lake Dunstan 湖岸短走。車上有全數行李，停靠時保持可注意車況並縮短離車時間。"
+        ],
+        [
+          "15:00–17:00",
+          "到 Frankton 入住。PAK’nSAVE 採買接下來兩三天食材，晚餐選 Remarkables Park。"
+        ]
+      ],
+      "meals": [
+        [
+          "早餐 自備",
+          "以 Twizel 尚未吃完的食材為主。"
+        ],
+        [
+          "午餐 外購",
+          "New World Cromwell 的現成沙拉、麵包或熟食，選有蛋白質的一餐；當天沒有熟食就選冷藏即食餐。"
+        ],
+        [
+          "晚餐 外購",
+          "Saigon Kingdom 的 Remarkables Park 分店，越式河粉或米線配青菜，吃完回住宿休息。"
+        ]
+      ],
+      "notes": "沿 SH6 穿過 Kawarau Gorge，可能遇施工，導航時間外另留 30 分鐘。剩餘生鮮只在足夠保冷條件下搬運；最省事是前晚吃完，抵達 Frankton 再買。",
+      "maps": [
+        "New World Cromwell",
+        "Cromwell Heritage Precinct",
+        "PAK nSAVE Queenstown",
+        "Saigon Kingdom Remarkables Park"
+      ],
+      "refs": [
+        "newworld",
+        "pak",
+        "saigon",
+        "road"
+      ],
+      "id": "day-8",
+      "number": 8,
+      "catalogIds": [
+        "a10",
+        "f29",
+        "a49",
+        "f33"
+      ],
+      "photo": null
+    },
+    {
+      "title": "Arrowtown 與 Lake Hayes",
+      "base": "Frankton",
+      "drive": "約 45–60 km  純開車約 1 小時",
+      "walk": "兩段各 30–45 分鐘",
+      "intro": "這一天最適合輕鬆看初秋樹色、逛老街與找倒影。四月上旬可能開始轉色，滿山金黃通常不能保證。",
+      "schedule": [
+        [
+          "09:30–11:30",
+          "開車到 Arrowtown 公共停車區，走 Buckingham Street、華人聚落與 Arrow River 河畔短段；原路折返，避開封閉橋梁。"
+        ],
+        [
+          "12:00–13:15",
+          "Provisions of Arrowtown 午餐，歷史礦工小屋與花園適合慢慢坐。"
+        ],
+        [
+          "13:45–15:00",
+          "到 North Lake Hayes Picnic Area 停車，在開放的湖岸段走 30–45 分鐘，再原路返回。"
+        ],
+        [
+          "15:30 之後",
+          "回 Frankton 休息、自煮晚餐；若清晨較無風，也可先走 Lake Hayes 再去 Arrowtown。"
+        ]
+      ],
+      "meals": [
+        [
+          "早餐 自備",
+          "蛋、吐司、水果與咖啡。"
+        ],
+        [
+          "午餐 外購",
+          "Provisions 選當季早午餐主餐與烘焙點心。"
+        ],
+        [
+          "晚餐 自備",
+          "煎雞腿或豆腐＋馬鈴薯＋青菜；順便備好隔天路上點心。"
+        ]
+      ],
+      "notes": "Lake Hayes 北端橋目前仍關閉，不能預設可繞完整 8 km。西岸有較陡邊坡，今天以入口附近的平緩開放段為主。北端野餐區官方列有較多車位，仍非保證隨到隨停。",
+      "maps": [
+        "Arrowtown Chinese Settlement",
+        "Provisions of Arrowtown",
+        "North Lake Hayes Picnic Area"
+      ],
+      "refs": [
+        "hayes",
+        "alerts",
+        "provisions"
+      ],
+      "id": "day-9",
+      "number": 9,
+      "catalogIds": [
+        "a46",
+        "f51",
+        "a33"
+      ],
+      "photo": "arrowtown"
+    },
+    {
+      "title": "Glenorchy 湖景公路與濕地",
+      "base": "Frankton",
+      "drive": "約 145–165 km  純開車約 2.5–3 小時",
+      "walk": "濕地短圈 45–60 分鐘  其他短停",
+      "intro": "挑皇后鎮這一週能見度最好的一天走這條路。今天主角是沿湖公路、Glenorchy 湖岸與濕地，不再往 Paradise、Kinloch 或 Routeburn 延伸。",
+      "schedule": [
+        [
+          "09:00–11:00",
+          "Frankton 出發經皇后鎮市區往 Glenorchy。Bennetts Bluff 正規停車區停 15–20 分鐘看湖；去程只安排這一站。"
+        ],
+        [
+          "11:00–12:00",
+          "到 Glenorchy 紅色船屋、碼頭與湖畔散步，若風大縮短湖邊停留。"
+        ],
+        [
+          "12:00–14:15",
+          "Mrs Woolly’s 午餐，接著 Glenorchy Lagoon Walkway 走較短圈 45–60 分鐘，看濕地鳥類與山景。"
+        ],
+        [
+          "14:30–17:00",
+          "沿原路回程。若早早離開 Glenorchy、精神佳且尚有停車位，才加 Bob’s Cove 湖岸段 30–40 分鐘；否則直接回住宿。"
+        ]
+      ],
+      "meals": [
+        [
+          "早餐 自備",
+          "吐司、蛋、優格；帶水與水果點心。"
+        ],
+        [
+          "午餐 外購",
+          "Mrs Woolly’s 買現做簡餐、派或沙拉；想在湖邊吃可外帶，供應依當天餐櫃。"
+        ],
+        [
+          "晚餐 外購",
+          "回 Frankton 到 Saigon Kingdom 外帶熱湯麵或飯類，在住宿吃。"
+        ]
+      ],
+      "notes": "只要濕地積水或持續大雨，取消木棧道。Bob’s Cove 停車場較小，不在路肩硬停；若加這段，就縮短濕地步行。全日不要同時完成兩條完整步道。",
+      "maps": [
+        "Bennetts Bluff Lookout",
+        "Glenorchy Wharf",
+        "Mrs Woollys General Store Glenorchy",
+        "Glenorchy Lagoon Walkway"
+      ],
+      "refs": [
+        "glen",
+        "glenDOC",
+        "bobs",
+        "woolly"
+      ],
+      "id": "day-10",
+      "number": 10,
+      "catalogIds": [
+        "a43",
+        "a44",
+        "f57",
+        "a39"
+      ],
+      "photo": "glenorchy"
+    },
+    {
+      "title": "Kelvin Heights 半島與湖邊野餐",
+      "base": "Frankton",
+      "drive": "約 25–45 km  純開車約 40–70 分鐘",
+      "walk": "選一段 45–60 分鐘",
+      "intro": "在兩個開車日之間保留近郊日。半島可看到皇后鎮對岸與湖灣，不需要走完整條 Kelvin Heights Trail，也不必走去 Jack’s Point。",
+      "schedule": [
+        [
+          "09:30–11:30",
+          "開到 Kelvin Grove 湖岸公眾停車區，走湖岸或雕塑步道的其中一段，約 20–30 分鐘後原路返回。"
+        ],
+        [
+          "12:00–13:00",
+          "在開放公眾湖岸或野餐處吃自備午餐，天冷就改回住宿用餐。"
+        ],
+        [
+          "13:00–15:00",
+          "以休息為主。若有精神可移車到 Jardine Park 短坐看山；不要把半島全圈與 Jack’s Point 長步道接成一天。"
+        ],
+        [
+          "15:30 之後",
+          "回 Frankton，採買晚餐食材；今日也可調作 Glenorchy 的雨天緩衝日。"
+        ]
+      ],
+      "meals": [
+        [
+          "早餐 自備",
+          "燕麥、優格、蛋與水果。"
+        ],
+        [
+          "午餐 自備",
+          "保冷的起司雞肉三明治、番茄、水果；不把需要冷藏的食物放車上整天。"
+        ],
+        [
+          "晚餐 自備",
+          "番茄雞肉或豆類義大利麵＋大份蔬菜，今天三餐都簡單自行準備。"
+        ]
+      ],
+      "notes": "雕塑步道完整環線約 3.5 km，官方所列更長的 Kelvin Heights Trail 是另一個範圍。今天走短段即可。只使用公眾停車位，勿占高爾夫球場專用停車或走進球道。",
+      "maps": [
+        "Kelvin Grove Queenstown",
+        "Jardine Park Queenstown"
+      ],
+      "refs": [
+        "kelvin",
+        "alerts"
+      ],
+      "id": "day-11",
+      "number": 11,
+      "catalogIds": [
+        "a30"
+      ],
+      "photo": null
+    },
+    {
+      "title": "Wānaka 湖畔輕鬆一日遊",
+      "base": "Frankton",
+      "drive": "約 150–180 km  純開車約 2.5–3.5 小時",
+      "walk": "湖岸 45–75 分鐘 分段可縮短",
+      "intro": "這是皇后鎮住宿期間另一個較遠的日遊。遇紐西蘭學校假期，盡量早一點出發；如果旅客已覺得不想再開長途，可整天改成 Frankton 休息。",
+      "schedule": [
+        [
+          "08:45–10:30",
+          "路況正常時經 Crown Range、Cardrona 前往 Wānaka。只停正式觀景區；遇雪冰或不想走彎路，改經 Cromwell，並刪除中途停靠。"
+        ],
+        [
+          "10:30–12:00",
+          "到 Wānaka Station Park 附近湖岸，慢走至 That Wānaka Tree，看湖景與岸邊樹色，不踩入水中或攀爬樹木。"
+        ],
+        [
+          "12:00–14:15",
+          "Big Fig 午餐，再逛 Roys Bay 湖岸與鎮中心；想多走才沿 Waterfall Creek Track 短走 15–20 分鐘折返。"
+        ],
+        [
+          "14:30–17:00",
+          "原路返 Frankton。今天不加 Roys Peak、Mt Iron、Lake Hāwea 或遠處步道。"
+        ]
+      ],
+      "meals": [
+        [
+          "早餐 自備",
+          "蛋、麵包、水果。"
+        ],
+        [
+          "午餐 外購",
+          "Big Fig 選慢燉肉類或豆類配兩種蔬菜，營養與速度都適合當天路線。"
+        ],
+        [
+          "晚餐 外購",
+          "回 Frankton 吃 Saigon Kingdom 或就近購買超市現成主餐；累了直接外帶回住宿。"
+        ]
+      ],
+      "notes": "Crown Range 有連續彎道與高地天氣變化，不以導航最短時間當行程硬性目標。學校假期與週末可能使熱門湖岸停車較忙，找不到位置就改鎮區合法停車後短走。",
+      "maps": [
+        "Crown Range Summit",
+        "Wanaka Station Park",
+        "That Wanaka Tree",
+        "Big Fig Wanaka"
+      ],
+      "refs": [
+        "wanaka",
+        "bigfig",
+        "road",
+        "school"
+      ],
+      "id": "day-12",
+      "number": 12,
+      "catalogIds": [
+        "a51",
+        "f59"
+      ],
+      "photo": "wanaka"
+    },
+    {
+      "title": "Frankton 購物與還車",
+      "base": "Frankton",
+      "drive": "約 15–35 km  只在 Frankton 周邊移動",
+      "walk": "商場與短程散步",
+      "intro": "把採買與還車放在同一天，讓最後兩天完全不必處理開車。今天不要排市區停車、纜車或任何遠程景點。",
+      "schedule": [
+        [
+          "09:30–11:45",
+          "FiveMile／Queenstown Central 挑一區購物，先買要帶回家的的紀念品與所需用品，不必三個商圈全部逛完。"
+        ],
+        [
+          "12:00–14:00",
+          "Remarkables Park 午餐，再用車補足到 第16天 早餐為止的少量食材。冷藏品與購物袋先送回住宿。"
+        ],
+        [
+          "14:30–16:00",
+          "整理車內、依合約加油、拍攝車況與油表。提前確認是否需去機場外據點還車，以及最後接駁班次。"
+        ],
+        [
+          "合約還車時間前",
+          "提前抵達還車處，預留驗車、最後接駁及返回住宿的時間。"
+        ]
+      ],
+      "meals": [
+        [
+          "早餐 自備",
+          "用完吐司、優格與雞蛋。"
+        ],
+        [
+          "午餐 外購",
+          "Saigon Kingdom Remarkables Park；地點與商圈採買順路。"
+        ],
+        [
+          "晚餐 外購",
+          "超市現成沙拉＋熟食主餐，沒有合適熟食就外帶 Saigon Kingdom。今天不計入自煮餐。"
+        ]
+      ],
+      "notes": "還車公司與據點地址尚未指定，因此不能把某一家接駁服務當成已包含。還車前把行李、購物與冷藏品全部送回住宿，只帶隨身物品去還車。",
+      "maps": [
+        "Five Mile Shopping Centre Queenstown",
+        "Remarkables Park Town Centre",
+        "PAK nSAVE Queenstown"
+      ],
+      "refs": [
+        "fivemile",
+        "pak",
+        "saigon"
+      ],
+      "id": "day-13",
+      "number": 13,
+      "catalogIds": [
+        "f38",
+        "f33"
+      ],
+      "photo": null
+    },
+    {
+      "title": "無車日 Frankton 湖岸與碼頭",
+      "base": "Frankton",
+      "drive": "步行＋視住宿位置搭短程公車",
+      "walk": "單段 30–45 分鐘 合計約 60–90 分鐘",
+      "intro": "Frankton 是大範圍住宿區，Remarkables Park、FiveMile 與碼頭之間不是都在步行十分鐘內。先查住宿到湖岸的路線，再決定全走或搭一段車。",
+      "schedule": [
+        [
+          "09:30–11:00",
+          "到 Frankton Marina 的 The Boat Shed Café 吃早餐，訂位時可詢問湖邊座位，不用為了早餐一早趕出門。"
+        ],
+        [
+          "11:00–12:30",
+          "沿 Frankton Track 朝 Frankton Beach 方向走，挑 30–45 分鐘一段；走到舒服的地方就折返或搭短程車回。"
+        ],
+        [
+          "12:30–15:00",
+          "在碼頭買簡餐或回住宿附近外帶，下午午睡、整理照片。不要一路走到皇后鎮市中心才發現太遠。"
+        ],
+        [
+          "17:30 之後",
+          "住宿附近外購晚餐；可確認隔天公車站、方向與班次，提前備好零錢或 Bee Card。"
+        ]
+      ],
+      "meals": [
+        [
+          "早餐 外購",
+          "The Boat Shed Café 的蛋料理或吐司類主餐，配咖啡。"
+        ],
+        [
+          "午餐 外購",
+          "The Boat Shed Bakery 餐櫃簡餐，或附近超市即食沙拉與熟食；供應以當天為準。"
+        ],
+        [
+          "晚餐 外購",
+          "Saigon Kingdom；若離住宿太遠，就用住宿附近當日營業的外帶餐，不必再跨區吃飯。"
+        ]
+      ],
+      "notes": "Frankton 到 Queenstown 市中心的整段湖岸步行約數公里、常需 1.5–2 小時以上，今天只走 Frankton 段。陰雨就縮短散步，改咖啡館與住宿休息。",
+      "maps": [
+        "The Boat Shed Cafe Queenstown",
+        "Frankton Beach Queenstown",
+        "The Boat Shed Bakery Queenstown"
+      ],
+      "refs": [
+        "boatshed",
+        "bakery",
+        "bus"
+      ],
+      "id": "day-14",
+      "number": 14,
+      "catalogIds": [
+        "a29",
+        "f30",
+        "f31"
+      ],
+      "photo": null
+    },
+    {
+      "title": "搭公車逛皇后鎮市區與花園",
+      "base": "Frankton",
+      "drive": "公車單程先抓 25–45 分鐘 不含候車",
+      "walk": "分段合計 60–90 分鐘",
+      "intro": "把最後一個完整旅遊日留給湖岸、公園與一餐想吃的美食。行程以平地散步為主，下午提早回住宿打包。",
+      "schedule": [
+        [
+          "09:30–10:30",
+          "從住宿最近的站搭往 Queenstown 的公車。Frankton Hub 常用 1 號往 Sunshine Bay 或 5 號往 Queenstown；實際適用路線依最近站點與當日改道確認。"
+        ],
+        [
+          "10:30–12:30",
+          "Queenstown Gardens 與湖灣散步約 45–60 分鐘，再到 Fergburger 買午餐。人潮長就提早或晚一點吃，不把排隊當必完成事項。"
+        ],
+        [
+          "13:00–15:00",
+          "Marine Parade、Steamer Wharf 走走、逛小店與拍照；想加 Skyline Gondola 就替換逛街並另抓 2–3 小時，不兩者全排。"
+        ],
+        [
+          "15:30–18:30",
+          "搭公車回 Frankton，晚餐自行準備，確認隔天班機與叫車，完成行李打包。"
+        ]
+      ],
+      "meals": [
+        [
+          "早餐 自備",
+          "簡單吐司、蛋與水果。"
+        ],
+        [
+          "午餐 外購",
+          "Fergburger 漢堡，兩人可共用一份配菜；若想吃蔬菜多一點，改 Bespoke Kitchen 午餐。"
+        ],
+        [
+          "晚餐 自備",
+          "剩餘青菜、蛋、麵或飯清冰箱，不另外購買大包裝鮮食。"
+        ]
+      ],
+      "notes": "目前皇后鎮成人公車 Bee Card NZ$2.50／趟、一般現金 NZ$4；機場站現金成人 NZ$10。車上不能用銀行卡直接付公車票。第15天 不需搭到機場站。",
+      "maps": [
+        "Queenstown Gardens",
+        "Fergburger Queenstown",
+        "Steamer Wharf Queenstown"
+      ],
+      "refs": [
+        "bus",
+        "fares",
+        "ferg"
+      ],
+      "id": "day-15",
+      "number": 15,
+      "catalogIds": [
+        "a35",
+        "f41"
+      ],
+      "photo": null
+    },
+    {
+      "title": "退房與前往皇后鎮機場",
+      "base": "離境",
+      "drive": "依乘車人數與行李量預約合適車型",
+      "walk": "不另安排景點",
+      "intro": "依實際班機時間倒推交通與報到時間，不在離境日臨時安排購物。",
+      "schedule": [
+        [
+          "起飛前 4 小時",
+          "起床、住宿吃早餐，清理廚房、處理剩餘食物與垃圾，確認護照及隨身藥品。"
+        ],
+        [
+          "起飛前約 3.5 小時",
+          "預約車到住宿接送，Frankton 區內仍須依地址抓交通時間。前一晚告知車行乘車人數與行李量，避免一般轎車裝不下。"
+        ],
+        [
+          "起飛前 3 小時",
+          "本行程建議抵達機場，辦理報到與托運；這是留裕量的建議，航空公司正式規定與截止時間優先。"
+        ],
+        [
+          "辦好報到後",
+          "再買咖啡或餐點；航班若先飛澳洲屬國際線，若先飛奧克蘭則先走國內線報到流程，依票券與櫃台指示。"
+        ]
+      ],
+      "meals": [
+        [
+          "早餐 自備",
+          "清掉最後的牛奶、麵包、蛋或優格。"
+        ],
+        [
+          "午餐 機場或機上",
+          "依報到後時間與航班供餐決定，列為額外彈性支出，不納入前 46 餐計算。"
+        ]
+      ],
+      "notes": "請以一張訂單或電子機票確認轉機、行李是否直掛及接駁航段；各航空公司的報到與行李規定應另外確認。出發前一天完成叫車與可帶行李數確認。",
+      "maps": [
+        "Queenstown Airport"
+      ],
+      "refs": [
+        "airport"
+      ],
+      "id": "day-16",
+      "number": 16,
+      "catalogIds": [
+        "f70"
+      ],
+      "photo": null
+    }
+  ]
+}
